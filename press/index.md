@@ -16,10 +16,10 @@ extra_js: ["press-fx.js"]
   <section class="press-hero" data-nav-marker="00" data-nav-label="Press" data-nav-colour="#FBBF24" aria-labelledby="press-title">
     <img
       class="press-hero__image"
-      src="{{ '/assets/img/gallery/portraits/studio-tuxedo-portrait.jpg' | relative_url }}"
-      alt="Valentine Golden Ghanem at an event venue"
-      width="1086"
-      height="1448"
+      src="{{ '/assets/img/press/valentine-ghanem-wikimedia-profile.jpg' | relative_url }}"
+      alt="Official professional portrait of Valentine Golden Ghanem"
+      width="719"
+      height="656"
       fetchpriority="high">
     <div class="press-hero__veil" aria-hidden="true"></div>
     <div class="press-shell press-hero__content">
@@ -46,9 +46,9 @@ extra_js: ["press-fx.js"]
       </dl>
     </div>
     <div class="press-hero__source">
-      <span>Public profile</span>
+      <span>Official profile portrait</span>
       <strong>Valentine Golden Ghanem</strong>
-      <small>Event venue</small>
+      <small>Creator-uploaded · CC0 1.0</small>
     </div>
     <div class="press-hero__outlets" aria-label="Publishers represented in the archive">
       <span class="press-hero__outlets-label">Publisher register</span>

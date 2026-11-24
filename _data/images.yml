@@ -1,9 +1,9 @@
 # Each entry becomes one ImageObject node in the JSON-LD graph, AND is
 # available to layouts for rendering <img> tags -- one source of truth.
 # Add more entries in the same shape to bring in the rest of your
-# Wikimedia Commons set. `id_url` is the page URL with the #image fragment
-# used as the node's @id; `page_url` and `content_url` are the file page and
-# the direct redirect-to-original link respectively.
+# Wikimedia Commons set. `id_url` is the stable image-entity URL used as the
+# node's @id; `page_url` preserves the public source page, and `content_url`
+# is the image file served by this site or its authorised source.
 - id_url: "https://www.valentineghanem.com/assets/img/knowledge-panel/valentine-golden-ghanem-official-portrait.jpg#image"
   page_url: "https://commons.wikimedia.org/wiki/File:Valentine_Golden_Ghanem_Ghanaian_medical_scientist_public_health_researcher_and_epidemiologist_Official_Portrait4.jpg"
   content_url: "/assets/img/knowledge-panel/valentine-golden-ghanem-official-portrait.jpg"
@@ -20,11 +20,11 @@
   width: 400
   height: 600
   representative: false
-- id_url: "https://commons.wikimedia.org/wiki/File:Valentine_Golden_Ghanem_Ghanaian_medical_scientist_public_health_researcher_and_epidemiologist_3.jpg#image"
+- id_url: "https://www.valentineghanem.com/assets/img/press/valentine-ghanem-wikimedia-profile.jpg#image"
   page_url: "https://commons.wikimedia.org/wiki/File:Valentine_Golden_Ghanem_Ghanaian_medical_scientist_public_health_researcher_and_epidemiologist_3.jpg"
-  content_url: "https://commons.wikimedia.org/wiki/Special:Redirect/file/Valentine_Golden_Ghanem_Ghanaian_medical_scientist_public_health_researcher_and_epidemiologist_3.jpg"
-  name: "Valentine Golden Ghanem professional photograph"
-  caption: "Professional photograph of Valentine Golden Ghanem."
+  content_url: "/assets/img/press/valentine-ghanem-wikimedia-profile.jpg"
+  name: "Official professional portrait of Valentine Golden Ghanem"
+  caption: "Official professional portrait of Valentine Golden Ghanem, published by the creator on Wikimedia Commons under CC0 1.0."
   width: 719
   height: 656
   representative: false
