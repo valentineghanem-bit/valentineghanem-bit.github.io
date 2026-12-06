@@ -14,9 +14,14 @@
   "about": { "@id": "{{ site.url }}/#person" },
   "creator": { "@id": "{{ site.url }}/#person" },
   "creditText": "Valentine Golden Ghanem",
+  {%- if img.source_type == "press" %}
+  "copyrightNotice": "Valentine Golden Ghanem",
+  "isBasedOn": {{ img.page_url | jsonify }}
+  {%- else %}
   "license": "https://creativecommons.org/publicdomain/zero/1.0/",
   "copyrightNotice": "Valentine Golden Ghanem. Dedicated to the public domain under CC0 1.0.",
-  "acquireLicensePage": {{ img.page_url | jsonify }}{% if img.representative %},
+  "acquireLicensePage": {{ img.page_url | jsonify }}
+  {%- endif %}{% if img.representative %},
   "representativeOfPage": true{% endif %}
 }{% unless forloop.last %},{% endunless %}
 {%- endfor -%}

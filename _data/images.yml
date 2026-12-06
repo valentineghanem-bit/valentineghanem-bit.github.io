@@ -4,6 +4,16 @@
 # Wikimedia Commons set. `id_url` is the stable image-entity URL used as the
 # node's @id; `page_url` preserves the public source page, and `content_url`
 # is the image file served by this site or its authorised source.
+- id_url: "https://www.valentineghanem.com/assets/img/knowledge-panel/press/valentine-golden-ghanem-navy-suit-portrait.jpg#image"
+  page_url: "https://yen.com.gh/ghana/313764-ghanaian-scientist-valentine-ghanem-registered-epidemiologist-a-netherlands/"
+  content_url: "/assets/img/knowledge-panel/press/valentine-golden-ghanem-navy-suit-portrait.jpg"
+  name: "Official portrait of Valentine Golden Ghanem"
+  caption: "Studio portrait of Valentine Golden Ghanem in a navy double-breasted suit, published with YEN.COM.GH coverage of his Epidemiologist A registration, October 2026."
+  width: 386
+  height: 675
+  representative: true
+  source_type: "press"
+  source_name: "YEN.COM.GH"
 - id_url: "https://www.valentineghanem.com/assets/img/knowledge-panel/valentine-golden-ghanem-official-portrait.jpg#image"
   page_url: "https://commons.wikimedia.org/wiki/File:Valentine_Golden_Ghanem_Ghanaian_medical_scientist_public_health_researcher_and_epidemiologist_Official_Portrait4.jpg"
   content_url: "/assets/img/knowledge-panel/valentine-golden-ghanem-official-portrait.jpg"
@@ -11,7 +21,7 @@
   caption: "Official professional portrait of Valentine Golden Ghanem."
   width: 810
   height: 810
-  representative: true
+  representative: false
 - id_url: "https://www.valentineghanem.com/assets/img/knowledge-panel/commons/valentine-golden-ghanem-portrait-2.jpg#image"
   page_url: "https://commons.wikimedia.org/wiki/File:Valentine_Golden_Ghanem_Ghanaian_medical_scientist_public_health_researcher_and_epidemiologist_2.jpg"
   content_url: "/assets/img/knowledge-panel/commons/valentine-golden-ghanem-portrait-2.jpg"
@@ -84,3 +94,23 @@
   width: 640
   height: 640
   representative: false
+- id_url: "https://www.valentineghanem.com/assets/img/knowledge-panel/press/valentine-golden-ghanem-green-shirt-portrait.jpg#image"
+  page_url: "https://yen.com.gh/ghana/313764-ghanaian-scientist-valentine-ghanem-registered-epidemiologist-a-netherlands/"
+  content_url: "/assets/img/knowledge-panel/press/valentine-golden-ghanem-green-shirt-portrait.jpg"
+  name: "Valentine Golden Ghanem in a sage green shirt"
+  caption: "Portrait of Valentine Golden Ghanem in a sage green shirt, published with YEN.COM.GH coverage of his Epidemiologist A registration, October 2026."
+  width: 386
+  height: 540
+  representative: false
+  source_type: "press"
+  source_name: "YEN.COM.GH"
+- id_url: "https://www.valentineghanem.com/assets/img/knowledge-panel/press/valentine-golden-ghanem-lavender-shirt-portrait.jpg#image"
+  page_url: "https://yen.com.gh/ghana/313764-ghanaian-scientist-valentine-ghanem-registered-epidemiologist-a-netherlands/"
+  content_url: "/assets/img/knowledge-panel/press/valentine-golden-ghanem-lavender-shirt-portrait.jpg"
+  name: "Valentine Golden Ghanem in a lavender patterned shirt"
+  caption: "Portrait of Valentine Golden Ghanem in a lavender patterned shirt, published with YEN.COM.GH coverage of his Epidemiologist A registration, October 2026."
+  width: 284
+  height: 627
+  representative: false
+  source_type: "press"
+  source_name: "YEN.COM.GH"
