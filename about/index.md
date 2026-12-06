@@ -393,6 +393,35 @@ extra_js: ["about-fx.js"]
       </div>
     </div>
   </section>
+
+  <section id="official-portraits" class="about-v3__section about-portraits" aria-labelledby="aboutPortraitsTitle" data-nav-marker="05" data-nav-label="Portraits" data-nav-colour="#A78BFA">
+    <div class="about-v3__inner">
+      <header class="about-v3__section-header reveal">
+        <span class="about-v3__ghost" aria-hidden="true">05</span>
+        <p>05 - Official portraits</p>
+        <h2 id="aboutPortraitsTitle">Photographs of Valentine Golden Ghanem</h2>
+        <span>Official portraits published by Valentine Golden Ghanem on Wikimedia Commons under CC0 1.0. Each image links to its source record.</span>
+      </header>
+
+      <ul class="about-portraits__grid" role="list">
+        {% for img in site.data.images %}
+        <li class="about-portraits__item">
+          <figure>
+            <a href="{{ img.page_url }}" rel="noopener" target="_blank">
+              <img src="{{ img.content_url | relative_url }}"
+                   alt="{{ img.name }}"
+                   width="{{ img.width }}"
+                   height="{{ img.height }}"
+                   loading="lazy"
+                   decoding="async">
+            </a>
+            <figcaption>{{ img.caption }}</figcaption>
+          </figure>
+        </li>
+        {% endfor %}
+      </ul>
+    </div>
+  </section>
 </main>
 
 {% include footer-v3.html %}

@@ -2,7 +2,7 @@
 # Add/remove lines here only -- the JSON-LD and the visible social icons
 # both read from this one list, so they can never drift out of sync.
 same_as:
-  - "https://web.facebook.com/valentine.ghanem"
+  - "https://www.facebook.com/valentine.ghanem"
   - "https://www.instagram.com/valentine_ghanem"
   - "https://x.com/ghanemvalentine"
   - "https://www.wikidata.org/wiki/Q137962236"
@@ -23,7 +23,7 @@ same_as:
 # Icons shown in the footer/nav (subset of same_as, with a label + icon key)
 icons:
   - label: "Facebook"
-    url: "https://web.facebook.com/valentine.ghanem"
+    url: "https://www.facebook.com/valentine.ghanem"
     icon: "facebook"
   - label: "Instagram"
     url: "https://www.instagram.com/valentine_ghanem"

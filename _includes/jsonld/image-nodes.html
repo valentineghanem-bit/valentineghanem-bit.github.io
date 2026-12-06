@@ -2,8 +2,9 @@
 {
   "@type": "ImageObject",
   "@id": {{ img.id_url | jsonify }},
-  "url": {{ img.page_url | jsonify }},
+  "url": {{ img.content_url | absolute_url | jsonify }},
   "contentUrl": {{ img.content_url | absolute_url | jsonify }},
+  "sameAs": {{ img.page_url | jsonify }},
   "name": {{ img.name | jsonify }},
   "caption": {{ img.caption | jsonify }},
   "description": {{ img.caption | jsonify }},
@@ -11,10 +12,10 @@
   "height": { "@type": "QuantitativeValue", "value": {{ img.height }}, "unitCode": "E37" },
   "encodingFormat": "image/jpeg",
   "about": { "@id": "{{ site.url }}/#person" },
-  "creator": { "@type": "Person", "name": {{ site.data.profile.name | jsonify }}, "@id": "{{ site.url }}/#person" },
-  "creditText": "Valentine Golden Ghanem / Wikimedia Commons",
+  "creator": { "@id": "{{ site.url }}/#person" },
+  "creditText": "Valentine Golden Ghanem",
   "license": "https://creativecommons.org/publicdomain/zero/1.0/",
-  "copyrightNotice": "Copyright {{ 'now' | date: '%Y' }} {{ site.data.profile.name }}. Released into the public domain under CC0 1.0.",
+  "copyrightNotice": "Valentine Golden Ghanem. Dedicated to the public domain under CC0 1.0.",
   "acquireLicensePage": {{ img.page_url | jsonify }}{% if img.representative %},
   "representativeOfPage": true{% endif %}
 }{% unless forloop.last %},{% endunless %}

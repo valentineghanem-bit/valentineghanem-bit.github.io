@@ -41,7 +41,7 @@
 
 <!-- Tailwind utilities are compiled into a static production stylesheet. -->
 <link rel="stylesheet" href="{{ '/assets/css/tailwind.generated.css?v=20260801-qa' | relative_url }}">
-{% if page.url == '/' %}<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>{% endif %}
+{% if page.url == '/' %}<script src="https://cdn.jsdelivr.net/npm/chart.js" defer></script>{% endif %}
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -70,9 +70,9 @@
      declared via front matter
      (extra_css: [...], extra_js: [...]) instead of duplicating the tags
      into every page body. -->
-{% if page.extra_css %}{% for f in page.extra_css %}<link rel="stylesheet" href="{{ '/assets/css/' | append: f | relative_url }}?v=20261025-g37">
+{% if page.extra_css %}{% for f in page.extra_css %}<link rel="stylesheet" href="{{ '/assets/css/' | append: f | relative_url }}?v=20261206-g38">
 {% endfor %}{% endif %}
-{% if page.extra_js %}{% for f in page.extra_js %}<script src="{{ '/assets/js/' | append: f | relative_url }}?v=20261025-g37" defer></script>
+{% if page.extra_js %}{% for f in page.extra_js %}<script src="{{ '/assets/js/' | append: f | relative_url }}?v=20261206-g38" defer></script>
 {% endfor %}{% endif %}
 
 {% if page.jsonld == "home" %}

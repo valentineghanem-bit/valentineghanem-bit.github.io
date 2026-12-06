@@ -6,7 +6,7 @@ platforms:
   - key: "facebook"
     label: "Facebook"
     icon: "fa-brands fa-facebook-f"
-    profile_url: "https://web.facebook.com/valentine.ghanem"
+    profile_url: "https://www.facebook.com/valentine.ghanem"
     posts: []
   - key: "instagram"
     label: "Instagram"

@@ -25,11 +25,14 @@ permalink: /image-sitemap.xml
   </url>
   <url>
     <loc>{{ '/about/' | absolute_url | xml_escape }}</loc>
+    {%- for img in site.data.images %}
     <image:image>
-      <image:loc>{{ representative.content_url | absolute_url | replace: " ", "%20" | xml_escape }}</image:loc>
-      <image:title>{{ representative.name | xml_escape }}</image:title>
-      <image:caption>{{ representative.caption | xml_escape }}</image:caption>
+      <image:loc>{{ img.content_url | absolute_url | replace: " ", "%20" | xml_escape }}</image:loc>
+      <image:title>{{ img.name | xml_escape }}</image:title>
+      <image:caption>{{ img.caption | xml_escape }}</image:caption>
+      <image:license>https://creativecommons.org/publicdomain/zero/1.0/</image:license>
     </image:image>
+    {%- endfor %}
   </url>
   <url>
     <loc>{{ '/community/' | absolute_url | xml_escape }}</loc>
