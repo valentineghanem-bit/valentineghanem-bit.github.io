@@ -209,9 +209,8 @@ html[data-v2-theme="dim"] .v3-scope .about-profile-hero__summary { color: #cbd5e
 .v3-scope .about-profile-hero__image {
   position: relative;
   min-height: 0;
-  display: grid;
-  place-items: end center;
-  padding: 54px 12px 0;
+  display: block;
+  padding: 0;
   border: 1px solid rgba(148, 163, 184, 0.32);
   border-radius: 8px 8px 0 0;
   background:
@@ -226,10 +225,13 @@ html[data-v2-theme="dim"] .v3-scope .about-profile-hero__summary { color: #cbd5e
 .v3-scope .about-profile-hero__image::before {
   content: "PROFESSIONAL PROFILE / ACCRA";
   position: absolute;
-  top: 18px;
-  left: 18px;
+  top: 16px;
+  left: 16px;
   z-index: 2;
-  color: #94a3b8;
+  padding: 6px 10px;
+  border-radius: 4px;
+  color: #e2e8f0;
+  background: rgba(15, 23, 42, 0.78);
   font-family: "Fira Code", monospace;
   font-size: 0.58rem;
   font-weight: 800;
@@ -237,18 +239,19 @@ html[data-v2-theme="dim"] .v3-scope .about-profile-hero__summary { color: #cbd5e
 }
 
 .v3-scope .about-profile-hero__image img {
+  display: block;
   width: 100%;
   height: auto;
-  aspect-ratio: 1;
-  object-fit: contain;
-  object-position: center bottom;
-  filter: saturate(1.04) contrast(1.02) drop-shadow(0 28px 44px rgba(2, 6, 23, 0.42));
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  object-position: center 12%;
+  filter: saturate(1.04) contrast(1.02);
   transition: transform 0.5s cubic-bezier(0.16, 1, 0.3, 1), filter 0.5s ease;
 }
 
 .v3-scope .about-profile-hero__portrait:hover .about-profile-hero__image img {
-  transform: translateY(-4px) scale(1.012);
-  filter: saturate(1.08) contrast(1.03) drop-shadow(0 34px 52px rgba(2, 6, 23, 0.52));
+  transform: scale(1.015);
+  filter: saturate(1.08) contrast(1.03);
 }
 
 .v3-scope .about-profile-hero__ruler { display: none; }
@@ -1416,8 +1419,8 @@ html[data-v2-theme="dim"] .v3-scope .about-profile-hero__summary { color: #cbd5e
   .v3-scope .about-profile-hero__summary { font-size: 0.96rem; line-height: 1.68; }
   .v3-scope .about-profile-hero__status { display: grid; }
   .v3-scope .about-profile-hero__status span { width: 100%; }
-  .v3-scope .about-profile-hero__image { min-height: 0; padding: 48px 6px 0; }
-  .v3-scope .about-profile-hero__image img { width: 100%; height: auto; }
+  .v3-scope .about-profile-hero__image { min-height: 0; padding: 0; }
+  .v3-scope .about-profile-hero__image img { width: 100%; height: auto; aspect-ratio: 4 / 5; }
   .v3-scope .about-profile-hero__portrait figcaption { grid-template-columns: 1fr; gap: 6px; }
   .v3-scope .about-profile-hero__portrait figcaption b { text-align: left; }
   .v3-scope .about-v3__section { padding: 70px 18px; }
@@ -1943,3 +1946,7 @@ html[data-v2-theme="dark"] .v3-scope .about-biography__copy a:hover,
 html[data-v2-theme="dim"] .v3-scope .about-biography__copy a:hover { color: #a5f3fc; }
 html[data-v2-theme="dark"] .v3-scope .about-biography__actions a,
 html[data-v2-theme="dim"] .v3-scope .about-biography__actions a { border-color: rgba(103, 232, 249, .65); }
+@media (prefers-reduced-motion: reduce) {
+  .v3-scope .about-profile-hero__image img { transition: none; }
+  .v3-scope .about-profile-hero__portrait:hover .about-profile-hero__image img { transform: none; }
+}
