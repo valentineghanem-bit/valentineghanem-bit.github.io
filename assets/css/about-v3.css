@@ -1933,3 +1933,10 @@ html[data-v2-theme="dim"] .v3-scope .about-biography__actions a { border-color: 
   .v3-scope .about-profile-hero__image img { transition: none; }
   .v3-scope .about-profile-hero__portrait:hover .about-profile-hero__image img { transform: none; }
 }
+
+.v3-scope .about-profile-hero__aka {
+  margin: -6px 0 18px;
+  color: #94a3b8;
+  font-size: 0.86rem;
+  line-height: 1.5;
+}
