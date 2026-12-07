@@ -200,7 +200,7 @@ html[data-v2-theme="dim"] .v3-scope .about-profile-hero__summary { color: #cbd5e
 .v3-scope .about-profile-hero__status span:nth-child(3) i { color: var(--about-violet); }
 
 .v3-scope .about-profile-hero__portrait {
-  width: min(100%, 600px);
+  width: min(100%, 460px);
   margin: 0 0 0 auto;
   min-width: 0;
   position: relative;
@@ -242,9 +242,8 @@ html[data-v2-theme="dim"] .v3-scope .about-profile-hero__summary { color: #cbd5e
   display: block;
   width: 100%;
   height: auto;
-  aspect-ratio: 4 / 5;
-  object-fit: cover;
-  object-position: center 12%;
+  aspect-ratio: auto;
+  object-fit: contain;
   filter: saturate(1.04) contrast(1.02);
   transition: transform 0.5s cubic-bezier(0.16, 1, 0.3, 1), filter 0.5s ease;
 }
@@ -1357,7 +1356,7 @@ html[data-v2-theme="dim"] .v3-scope .about-profile-hero__summary { color: #cbd5e
   .v3-scope .about-profile-hero { min-height: 0; padding: 96px 24px 64px; }
   .v3-scope .about-profile-hero__grid { grid-template-columns: 1fr; }
   .v3-scope .about-profile-hero h1 { max-width: 15ch; font-size: 3.25rem; }
-  .v3-scope .about-profile-hero__portrait { width: min(100%, 620px); margin-inline: auto; }
+  .v3-scope .about-profile-hero__portrait { width: min(100%, 460px); margin-inline: auto; }
   .v3-scope .about-v3__section { padding: 80px 24px; }
   .v3-scope .about-identity__header { margin-bottom: 38px; padding-left: 54px; }
   .v3-scope .about-identity__header h2 { font-size: 2.8rem; }
@@ -1420,7 +1419,7 @@ html[data-v2-theme="dim"] .v3-scope .about-profile-hero__summary { color: #cbd5e
   .v3-scope .about-profile-hero__status { display: grid; }
   .v3-scope .about-profile-hero__status span { width: 100%; }
   .v3-scope .about-profile-hero__image { min-height: 0; padding: 0; }
-  .v3-scope .about-profile-hero__image img { width: 100%; height: auto; aspect-ratio: 4 / 5; }
+  .v3-scope .about-profile-hero__image img { width: 100%; height: auto; aspect-ratio: auto; }
   .v3-scope .about-profile-hero__portrait figcaption { grid-template-columns: 1fr; gap: 6px; }
   .v3-scope .about-profile-hero__portrait figcaption b { text-align: left; }
   .v3-scope .about-v3__section { padding: 70px 18px; }

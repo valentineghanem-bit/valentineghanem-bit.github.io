@@ -93,7 +93,7 @@ extra_js: ["gallery-morph.js", "fan-carousel.js"]
         <div>
           <p class="gallery10-heading__kicker">01 &mdash; Professional Portraits</p>
           <h2 id="gallery10-portraits-title">Portraiture across laboratory and professional settings</h2>
-          <p>Browse 26 portraits with the fan deck, arrow keys or a swipe. Select the centred image to open the uncropped photograph.</p>
+          <p>Browse {{ site.data.gallery_portraits.size }} portraits with the fan deck, arrow keys or a swipe. Select the centred image to open the uncropped photograph.</p>
         </div>
       </header>
 

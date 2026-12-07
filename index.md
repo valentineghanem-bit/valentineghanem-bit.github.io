@@ -637,7 +637,7 @@ real _data/*.yml files, not the reference template's fabricated arrays. {%- endc
         </div>
         <p>These photographs document medical screening, laboratory practice and data review. The complete photographic record is available in the Gallery.</p>
       </div>
-      <a href="{{ '/gallery/' | relative_url }}">Open all 26 photographs <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+      <a href="{{ '/gallery/' | relative_url }}">Open all {{ site.data.gallery_portraits.size | plus: site.data.gallery_photos.size }} photographs <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
     </header>
 
     <div class="operations-stage reveal">

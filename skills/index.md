@@ -3,7 +3,7 @@ layout: v3
 permalink: /skills/
 title: "Skills, Methods and Technical Practice"
 browser_title: "Skills and Methods | Valentine Ghanem"
-description: "Applied public-health, data-science and cross-disciplinary medical-laboratory practice of Valentine Golden Ghanem, supported by documented methods, platforms and professional evidence."
+description: "Public health, data science and medical laboratory practice of Valentine Golden Ghanem, with the methods, platforms and evidence behind each skill."
 jsonld: skills
 extra_css: ["skills-v2.css"]
 extra_js: ["skills-v4.js"]

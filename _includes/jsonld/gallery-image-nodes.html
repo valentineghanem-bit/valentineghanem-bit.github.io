@@ -2,10 +2,11 @@
 {%- for img in site.data.gallery_portraits -%}{%- assign gallery_images = gallery_images | push: img -%}{%- endfor -%}
 {%- for img in site.data.gallery_photos -%}{%- assign gallery_images = gallery_images | push: img -%}{%- endfor -%}
 {%- for img in gallery_images -%}
+{%- assign kp = site.data.images | where: "content_url", img.url | first -%}
 {
   "@type": "ImageObject",
   "@id": {{ img.url | absolute_url | append: "#image" | jsonify }},
-  "url": {{ page.url | absolute_url | jsonify }},
+  "url": {{ img.url | absolute_url | jsonify }},
   "contentUrl": {{ img.url | absolute_url | jsonify }},
   "name": {{ img.caption | jsonify }},
   "caption": {{ img.caption | jsonify }},
@@ -17,9 +18,15 @@
   "creator": { "@type": "Person", "name": {{ site.data.profile.name | jsonify }}, "@id": "{{ site.url }}/#person" },
   "creditText": "Valentine Golden Ghanem",
   "copyrightHolder": { "@id": "{{ site.url }}/#person" },
+  {%- if kp and kp.source_type != "press" %}
+  "copyrightNotice": "Valentine Golden Ghanem. Dedicated to the public domain under CC0 1.0.",
+  "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "acquireLicensePage": {{ kp.page_url | jsonify }}
+  {%- else %}
   "copyrightNotice": "Copyright {{ 'now' | date: '%Y' }} {{ site.data.profile.name }}. All rights reserved.",
   "license": {{ site.url | append: "/gallery/#image-licensing" | jsonify }},
-  "acquireLicensePage": {{ site.url | append: "/gallery/#image-licensing" | jsonify }}{% if forloop.first %},
+  "acquireLicensePage": {{ site.url | append: "/gallery/#image-licensing" | jsonify }}
+  {%- endif %}{% if forloop.first %},
   "representativeOfPage": true{% endif %}
 }{% unless forloop.last %},{% endunless %}
 {%- endfor -%}
