@@ -24,8 +24,8 @@
           </article>
           {% endfor %}
         {% else %}
-          <div class="latest-posts__empty" aria-label="No {{ platform.label }} post previews listed">
-            <p>No {{ platform.label }} post previews are listed here yet. Visit the profile to see current updates.</p>
+          <div class="latest-posts__empty" aria-label="{{ platform.label }} profile">
+            <p>Recent updates from Valentine Golden Ghanem are on his {{ platform.label }} profile.</p>
             <a href="{{ platform.profile_url }}" target="_blank" rel="noopener noreferrer">Open {{ platform.label }} profile <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
           </div>
         {% endif %}
