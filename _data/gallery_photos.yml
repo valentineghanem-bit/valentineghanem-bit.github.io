@@ -11,11 +11,6 @@
   width: 678
   height: 960
   contain: true
-- url: "/assets/img/community/gamls-congress-2021/close-shot.jpg"
-  thumbnail_url: "/assets/img/gallery/thumbs/f03.webp"
-  caption: "Portrait at the GAMLS Congress venue."
-  width: 1080
-  height: 1080
 - url: "/assets/img/community/goaso-2024/with-ceo.jpg"
   thumbnail_url: "/assets/img/gallery/thumbs/f04.webp"
   caption: "With the Cocoa Clinic CEO during the Goaso outreach, 2024."
@@ -76,11 +71,6 @@
   caption: "Return trip from the Agona Swedru outreach, 2024."
   width: 720
   height: 720
-- url: "/assets/img/community/kofikrom-2023/ambulance.jpg"
-  thumbnail_url: "/assets/img/gallery/thumbs/f16.webp"
-  caption: "Cocoa Clinic ambulance on site, Kofikrom, Koforidua, 2023."
-  width: 600
-  height: 450
 - url: "/assets/img/community/kofikrom-2023/convoy.jpg"
   thumbnail_url: "/assets/img/gallery/thumbs/f17.webp"
   caption: "Outreach convoy arriving at Kofikrom, 2023."
@@ -102,11 +92,6 @@
   width: 693
   height: 1427
   contain: true
-- url: "/assets/img/community/youth-event-2016/talk-2.jpg"
-  thumbnail_url: "/assets/img/gallery/thumbs/f21.webp"
-  caption: "Speaking with students, Enable Ghana programme, 2016."
-  width: 960
-  height: 720
 - url: "/assets/img/community/gamls-congress-2021/congress-day-2.jpg"
   thumbnail_url: "/assets/img/gallery/thumbs/f22.webp"
   caption: "Second day of the GAMLS Annual National Congress, 2021."

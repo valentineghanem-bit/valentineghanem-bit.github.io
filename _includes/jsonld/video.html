@@ -21,7 +21,8 @@
       "name": {{ page.video_title | jsonify }},
       "description": {{ page.video_description | jsonify }},
       "thumbnailUrl": ["{{ page.video_thumbnail | absolute_url }}"],
-      "uploadDate": {{ page.video_upload_date | default: page.video_date | jsonify }},
+      {%- assign vud = page.video_upload_date | default: page.video_date -%}{%- unless vud contains "T" -%}{%- assign vud = vud | append: "T00:00:00+00:00" -%}{%- endunless %}
+      "uploadDate": {{ vud | jsonify }},
       "dateCreated": "{{ page.video_date }}",
       "duration": "{{ page.video_duration }}",
       "contentUrl": "{{ page.video_content | absolute_url }}",

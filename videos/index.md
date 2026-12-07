@@ -1,0 +1,35 @@
+---
+layout: v3
+permalink: /videos/
+title: "Videos"
+browser_title: "Videos | Valentine Ghanem"
+description: "Video records of Valentine Golden Ghanem: the 2026 UEL Industry of the Future Award, his UEL graduation, and Cocoa Clinic community health screenings in Ghana."
+jsonld: videos
+extra_css: ["video-watch.css"]
+---
+{%- assign videos = site.pages | where: "jsonld", "video" | sort: "video_date" | reverse -%}
+{% include nav-v3.html %}
+<main class="video-watch" id="main-content">
+  <div class="video-watch__shell">
+    <header class="video-watch__header">
+      <p class="video-watch__eyebrow">Video records / {{ videos.size }} recordings</p>
+      <h1>Videos</h1>
+      <p>Recognition, graduation and community health work by Valentine Golden Ghanem. Each recording has its own page with a summary and details.</p>
+    </header>
+    <ul class="video-index" role="list">
+      {% for v in videos %}
+      <li class="video-index__item">
+        <a href="{{ v.url | relative_url }}" class="video-index__link">
+          <span class="video-index__thumb">
+            <img src="{{ v.video_thumbnail | relative_url }}" alt="{{ v.video_thumbnail_caption }}" loading="{% if forloop.index <= 3 %}eager{% else %}lazy{% endif %}" decoding="async">
+            <span class="video-index__play" aria-hidden="true"><i class="fa-solid fa-play"></i></span>
+          </span>
+          <span class="video-index__meta">{{ v.video_date | date: "%-d %B %Y" }} &middot; {{ v.video_duration | remove: "PT" | replace: "M", " min " | replace: "S", " s" | strip }}</span>
+          <span class="video-index__title">{{ v.video_title }}</span>
+        </a>
+      </li>
+      {% endfor %}
+    </ul>
+  </div>
+</main>
+{% include footer-v3.html %}

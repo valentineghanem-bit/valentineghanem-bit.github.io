@@ -1,0 +1,32 @@
+{%- assign videos = site.pages | where: "jsonld", "video" | sort: "video_date" | reverse -%}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "CollectionPage",
+      "@id": "{{ page.url | absolute_url }}#webpage",
+      "url": "{{ page.url | absolute_url }}",
+      "name": {{ page.browser_title | default: page.title | jsonify }},
+      "description": {{ page.description | jsonify }},
+      "isPartOf": { "@id": "{{ site.url }}/#website" },
+      "about": { "@id": "{{ site.url }}/#person" },
+      "mainEntity": { "@id": "{{ page.url | absolute_url }}#video-list" },
+      "inLanguage": "en"
+    },
+    {
+      "@type": "ItemList",
+      "@id": "{{ page.url | absolute_url }}#video-list",
+      "name": "Video records of Valentine Golden Ghanem",
+      "numberOfItems": {{ videos.size }},
+      "itemListElement": [
+        {%- for v in videos -%}
+        { "@type": "ListItem", "position": {{ forloop.index }}, "url": {{ v.url | absolute_url | jsonify }}, "name": {{ v.video_title | jsonify }} }{% unless forloop.last %},{% endunless %}
+        {%- endfor -%}
+      ]
+    },
+    {% include jsonld/person-node.html %},
+    {% include jsonld/organization-node.html %}
+  ]
+}
+</script>

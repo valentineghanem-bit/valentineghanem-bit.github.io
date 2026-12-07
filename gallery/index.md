@@ -195,13 +195,7 @@ extra_js: ["gallery-morph.js", "fan-carousel.js"]
   <div class="gallery10-shell gallery10-rights__inner">
     <p class="gallery10-rights__eyebrow">Video</p>
     <h2 id="gallery10-videos-title">Video records</h2>
-    <p>
-      <a href="{{ '/videos/uel-alumni-award-2026/' | relative_url }}">UEL Industry of the Future Award, 2026</a> &middot;
-      <a href="{{ '/videos/uel-graduation-ceremony-2026/' | relative_url }}">UEL graduation ceremony, 2026</a> &middot;
-      <a href="{{ '/videos/uel-graduation-2026/' | relative_url }}">Outside the UEL Students' Union, 2026</a> &middot;
-      <a href="{{ '/community/videos/goaso-2024-screening/' | relative_url }}">Goaso medical screening, 2024</a> &middot;
-      <a href="{{ '/community/videos/agona-swedru-2024-screening/' | relative_url }}">Agona Swedru medical screening, 2024</a>
-    </p>
+    <p>Award, graduation and community screening recordings are collected on the <a href="{{ '/videos/' | relative_url }}">Videos page</a>.</p>
   </div>
 </section>
 

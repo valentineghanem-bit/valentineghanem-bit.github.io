@@ -13,20 +13,22 @@ video_content: "/assets/video/uel-alumni-award-2026.mp4"
 video_thumbnail: "/assets/img/videos/uel-alumni-award-2026-poster.jpg"
 video_thumbnail_caption: "Valentine Golden Ghanem, The Industry of the Future Award, UEL Alumni Achievement Awards 2026."
 video_date: "2026-10-15"
+video_width: 1280
+video_height: 720
 video_duration: "PT1M55S"
 video_duration_seconds: 115
 ---
 {% include nav-v3.html %}
 <main class="video-watch" id="main-content">
   <article class="video-watch__shell">
-    <p class="video-watch__breadcrumb"><a href="{{ '/gallery/#videos' | relative_url }}">Gallery</a> / Video</p>
+    <p class="video-watch__breadcrumb"><a href="{{ '/videos/' | relative_url }}">Videos</a> / {{ page.video_title }}</p>
     <header class="video-watch__header">
       <p class="video-watch__eyebrow">Royal Docks Centre for Sustainability, London / 15 October 2026</p>
       <h1>{{ page.video_title }}</h1>
       <p>{{ page.video_description }}</p>
     </header>
     <div class="video-watch__player">
-      <video controls preload="metadata" poster="{{ page.video_thumbnail | relative_url }}" aria-describedby="uel-alumni-award-2026-summary">
+      <video controls playsinline preload="metadata" width="{{ page.video_width }}" height="{{ page.video_height }}" style="--vw: {{ page.video_width }}; --vh: {{ page.video_height }};" poster="{{ page.video_thumbnail | relative_url }}" aria-describedby="uel-alumni-award-2026-summary">
         <source src="{{ page.video_content | relative_url }}" type="video/mp4">
         Your browser does not support embedded video.
       </video>

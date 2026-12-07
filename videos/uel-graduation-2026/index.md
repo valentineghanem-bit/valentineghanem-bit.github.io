@@ -13,20 +13,22 @@ video_content: "/assets/video/uel-graduation-2026.mp4"
 video_thumbnail: "/assets/img/videos/uel-graduation-2026-poster.jpg"
 video_thumbnail_caption: "Valentine Golden Ghanem in graduation gown outside the University of East London Students' Union, 2026."
 video_date: "2026-09-13"
+video_width: 576
+video_height: 576
 video_duration: "PT17S"
 video_duration_seconds: 17
 ---
 {% include nav-v3.html %}
 <main class="video-watch" id="main-content">
   <article class="video-watch__shell">
-    <p class="video-watch__breadcrumb"><a href="{{ '/gallery/#videos' | relative_url }}">Gallery</a> / Graduation video</p>
+    <p class="video-watch__breadcrumb"><a href="{{ '/videos/' | relative_url }}">Videos</a> / {{ page.video_title }}</p>
     <header class="video-watch__header">
       <p class="video-watch__eyebrow">University of East London, London / 2026</p>
       <h1>{{ page.video_title }}</h1>
       <p>{{ page.video_description }}</p>
     </header>
     <div class="video-watch__player">
-      <video controls preload="metadata" poster="{{ page.video_thumbnail | relative_url }}" aria-describedby="uel-video-transcript">
+      <video controls playsinline preload="metadata" width="{{ page.video_width }}" height="{{ page.video_height }}" style="--vw: {{ page.video_width }}; --vh: {{ page.video_height }};" poster="{{ page.video_thumbnail | relative_url }}" aria-describedby="uel-video-transcript">
         <source src="{{ page.video_content | relative_url }}" type="video/mp4">
         Your browser does not support embedded video.
       </video>

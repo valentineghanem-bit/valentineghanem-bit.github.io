@@ -44,12 +44,6 @@
   caption: "Portrait at a residential gate, light blue shirt, flowering shrubs behind him."
   width: 1536
   height: 1024
-- url: "/assets/img/gallery/portraits/lab-yellow-shirt-lis-samples.jpg"
-  thumbnail_url: "/assets/img/gallery/thumbs/p07.webp"
-  caption: "At the laboratory desk, yellow shirt, reviewing the Lab Information System's dashboard."
-  width: 1085
-  height: 1450
-  contain: true
 - url: "/assets/img/gallery/portraits/lab-biosafety-cabinet.jpg"
   thumbnail_url: "/assets/img/gallery/thumbs/p08.webp"
   caption: "At his desk with health-policy textbooks, red patterned shirt."
@@ -60,6 +54,7 @@
   caption: "Seated portrait, Ghana COCOBOD 70th Anniversary patterned shirt."
   width: 1254
   height: 1254
+  same_photo_as_knowledge_panel: true
 - url: "/assets/img/gallery/portraits/lab-coat-tablet-stool.jpg"
   thumbnail_url: "/assets/img/gallery/thumbs/p10.webp"
   caption: "On a lab stool, mint-green shirt, reviewing a tablet, coat draped behind him."
@@ -85,11 +80,6 @@
   caption: "As a conference participant, reviewing epidemiological data on screen."
   width: 1536
   height: 1024
-- url: "/assets/img/gallery/portraits/cocoa-clinic-locations-map.jpg"
-  thumbnail_url: "/assets/img/gallery/thumbs/p15.webp"
-  caption: "At his desk, arms resting beside health-policy texts, red patterned shirt."
-  width: 1536
-  height: 1024
 - url: "/assets/img/gallery/portraits/cocobod-70-seated-portrait.jpg"
   thumbnail_url: "/assets/img/gallery/thumbs/p16.webp"
   caption: "Portrait in an event hall, blue patterned shirt."
@@ -111,6 +101,7 @@
   width: 1081
   height: 1455
   contain: true
+  same_photo_as_knowledge_panel: true
 - url: "/assets/img/gallery/portraits/outdoor-portrait-green-pattern.jpg"
   thumbnail_url: "/assets/img/gallery/thumbs/p20.webp"
   caption: "Beside a laboratory analyser, mint-green shirt, reviewing a tablet."
@@ -163,11 +154,6 @@
   caption: "Standing in front of a Cocoa Clinic ambulance at a community health outreach, white T-shirt."
   width: 881
   height: 656
-- url: "/assets/img/knowledge-panel/commons/valentine-golden-ghanem-conference-participant.jpg"
-  thumbnail_url: "/assets/img/gallery/thumbs/p30.webp"
-  caption: "At the Ghana Association of Medical Laboratory Scientists Annual National Conference 2021, Bolgatanga, teal patterned shirt and delegate lanyard."
-  width: 678
-  height: 960
 - url: "/assets/img/knowledge-panel/commons/valentine-golden-ghanem-conference-portrait.jpg"
   thumbnail_url: "/assets/img/gallery/thumbs/p31.webp"
   caption: "Seated as a conference participant, blue patterned shirt and participant badge."

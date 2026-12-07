@@ -57,6 +57,9 @@
         <a href="{{ '/gallery/' | relative_url }}" class="v3-side-nav__link nav-link{% if page.url == '/gallery/' %} active-link{% endif %}">
           <i class="fa-solid fa-images" aria-hidden="true"></i><span>Gallery</span>
         </a>
+        <a href="{{ '/videos/' | relative_url }}" class="v3-side-nav__link nav-link{% if page.url contains '/videos/' %} active-link{% endif %}">
+          <i class="fa-solid fa-film" aria-hidden="true"></i><span>Videos</span>
+        </a>
       </div>
     </div>
 

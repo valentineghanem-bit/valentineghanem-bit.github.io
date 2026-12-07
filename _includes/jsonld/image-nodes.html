@@ -15,7 +15,9 @@
   "creator": { "@id": "{{ site.url }}/#person" },
   "creditText": "Valentine Golden Ghanem",
   {%- if img.source_type == "press" %}
-  "copyrightNotice": "Valentine Golden Ghanem",
+  "copyrightNotice": "Copyright Valentine Golden Ghanem. All rights reserved.",
+  "license": {{ site.url | append: "/gallery/#image-licensing" | jsonify }},
+  "acquireLicensePage": {{ site.url | append: "/gallery/#image-licensing" | jsonify }},
   "isBasedOn": {{ img.page_url | jsonify }}
   {%- else %}
   "license": "https://creativecommons.org/publicdomain/zero/1.0/",

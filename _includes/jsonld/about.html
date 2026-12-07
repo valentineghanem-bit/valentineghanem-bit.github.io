@@ -10,6 +10,7 @@
       "name": {{ page.browser_title | default: page.title | default: site.title | default: site.data.profile.name | jsonify }},
       "headline": "{{ site.data.profile.name }} - Professional Profile",
       "description": {{ site.data.profile.disambiguating_description | strip_newlines | jsonify }},
+      "dateCreated": "2026-07-17T00:00:00+00:00",
       "dateModified": {{ site.data.profile.profile_date_modified | jsonify }},
       "isPartOf": { "@id": "{{ site.url }}/#website" },
       "mainEntity": { "@id": "{{ site.url }}/#person" },
