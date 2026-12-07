@@ -222,22 +222,6 @@ html[data-v2-theme="dim"] .v3-scope .about-profile-hero__summary { color: #cbd5e
   overflow: hidden;
 }
 
-.v3-scope .about-profile-hero__image::before {
-  content: "PROFESSIONAL PROFILE / ACCRA";
-  position: absolute;
-  top: 16px;
-  left: 16px;
-  z-index: 2;
-  padding: 6px 10px;
-  border-radius: 4px;
-  color: #e2e8f0;
-  background: rgba(15, 23, 42, 0.78);
-  font-family: "Fira Code", monospace;
-  font-size: 0.58rem;
-  font-weight: 800;
-  letter-spacing: 0.1em;
-}
-
 .v3-scope .about-profile-hero__image img {
   display: block;
   width: 100%;
