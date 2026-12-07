@@ -191,6 +191,18 @@ extra_js: ["gallery-morph.js", "fan-carousel.js"]
     </div>
   </section>
 
+<section class="gallery10-rights" id="videos" aria-labelledby="gallery10-videos-title">
+  <div class="gallery10-shell gallery10-rights__inner">
+    <p class="gallery10-rights__eyebrow">Video</p>
+    <h2 id="gallery10-videos-title">Video records</h2>
+    <p>
+      <a href="{{ '/videos/uel-graduation-2026/' | relative_url }}">University of East London graduation, 2026</a> &middot;
+      <a href="{{ '/community/videos/goaso-2024-screening/' | relative_url }}">Goaso medical screening, 2024</a> &middot;
+      <a href="{{ '/community/videos/agona-swedru-2024-screening/' | relative_url }}">Agona Swedru medical screening, 2024</a>
+    </p>
+  </div>
+</section>
+
 <section class="gallery10-rights" id="image-licensing" aria-labelledby="gallery10-rights-title">
   <div class="gallery10-shell gallery10-rights__inner">
     <p class="gallery10-rights__eyebrow">Image rights</p>

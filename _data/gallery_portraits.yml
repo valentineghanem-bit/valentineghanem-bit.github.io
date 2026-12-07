@@ -203,3 +203,23 @@
   caption: "Portrait outdoors by a glass storefront, lavender patterned shirt."
   width: 284
   height: 627
+- url: "/assets/img/gallery/portraits/blue-suit-outdoor-portrait-2026.jpg"
+  thumbnail_url: "/assets/img/gallery/thumbs/p38.webp"
+  caption: "Outdoor portrait in a blue double-breasted suit and tie, October 2026."
+  width: 1440
+  height: 1919
+- url: "/assets/img/gallery/portraits/uel-graduation-gown-riverside-2026.jpg"
+  thumbnail_url: "/assets/img/gallery/thumbs/p39.webp"
+  caption: "In University of East London graduation gown beside the water at the Docklands campus, MSc Data Science graduation, 2026."
+  width: 1440
+  height: 1440
+- url: "/assets/img/gallery/portraits/uel-graduation-students-union-2026.jpg"
+  thumbnail_url: "/assets/img/gallery/thumbs/p40.webp"
+  caption: "In a dark suit outside the University of East London Students' Union, graduation day, 2026."
+  width: 1440
+  height: 1440
+- url: "/assets/img/gallery/portraits/uel-graduation-studio-portrait-2026.jpg"
+  thumbnail_url: "/assets/img/gallery/thumbs/p41.webp"
+  caption: "Official graduation portrait in University of East London gown and cap, holding his MSc Data Science scroll, 2026."
+  width: 1440
+  height: 1440
