@@ -142,28 +142,28 @@
 - url: "/assets/img/knowledge-panel/commons/valentine-golden-ghanem-portrait-2.jpg"
   thumbnail_url: "/assets/img/gallery/thumbs/p27.webp"
   caption: "Seated at a laboratory bench in a Cocoa Clinic lab coat, smiling beside a microscope."
-  width: 400
-  height: 600
+  width: 1200
+  height: 1800
 - url: "/assets/img/press/valentine-ghanem-wikimedia-profile.jpg"
   thumbnail_url: "/assets/img/gallery/thumbs/p28.webp"
   caption: "Head-and-shoulders portrait against a white background, blue patterned shirt."
-  width: 719
-  height: 656
+  width: 1200
+  height: 1095
 - url: "/assets/img/knowledge-panel/commons/valentine-golden-ghanem-community-health.jpg"
   thumbnail_url: "/assets/img/gallery/thumbs/p29.webp"
   caption: "Standing in front of a Cocoa Clinic ambulance at a community health outreach, white T-shirt."
-  width: 881
-  height: 656
+  width: 1200
+  height: 894
 - url: "/assets/img/knowledge-panel/commons/valentine-golden-ghanem-conference-portrait.jpg"
   thumbnail_url: "/assets/img/gallery/thumbs/p31.webp"
   caption: "Seated as a conference participant, blue patterned shirt and participant badge."
-  width: 1080
-  height: 1080
+  width: 1200
+  height: 1200
 - url: "/assets/img/knowledge-panel/commons/valentine-golden-ghanem-lab-portrait.jpg"
   thumbnail_url: "/assets/img/gallery/thumbs/p32.webp"
   caption: "In a white lab coat at a laboratory workstation, beside a microscope and monitor."
-  width: 810
-  height: 810
+  width: 1200
+  height: 1200
 - url: "/assets/img/knowledge-panel/commons/valentine-golden-ghanem-workstation.jpg"
   thumbnail_url: "/assets/img/gallery/thumbs/p33.webp"
   caption: "Smiling in a Cocoa Clinic lab coat, writing at a laboratory bench beside a microscope."
@@ -172,8 +172,8 @@
 - url: "/assets/img/knowledge-panel/commons/valentine-golden-ghanem-laboratory-workstation.jpg"
   thumbnail_url: "/assets/img/gallery/thumbs/p34.webp"
   caption: "In a Cocoa Clinic lab coat and yellow tie at a microscope bench."
-  width: 640
-  height: 640
+  width: 1200
+  height: 1200
 - url: "/assets/img/knowledge-panel/press/valentine-golden-ghanem-navy-suit-portrait.jpg"
   thumbnail_url: "/assets/img/gallery/thumbs/p35.webp"
   caption: "Studio portrait, navy double-breasted suit and patterned tie."
@@ -182,13 +182,13 @@
 - url: "/assets/img/knowledge-panel/press/valentine-golden-ghanem-green-shirt-portrait.jpg"
   thumbnail_url: "/assets/img/gallery/thumbs/p36.webp"
   caption: "Portrait in a cafe setting, sage green shirt."
-  width: 386
-  height: 540
+  width: 1200
+  height: 1679
 - url: "/assets/img/knowledge-panel/press/valentine-golden-ghanem-lavender-shirt-portrait.jpg"
   thumbnail_url: "/assets/img/gallery/thumbs/p37.webp"
   caption: "Portrait outdoors by a glass storefront, lavender patterned shirt."
-  width: 284
-  height: 627
+  width: 1200
+  height: 2649
 - url: "/assets/img/gallery/portraits/blue-suit-outdoor-portrait-2026.jpg"
   thumbnail_url: "/assets/img/gallery/thumbs/p38.webp"
   caption: "Outdoor portrait in a blue double-breasted suit and tie, October 2026."

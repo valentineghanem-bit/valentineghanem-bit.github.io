@@ -18,8 +18,8 @@ extra_js: ["press-fx.js"]
       class="press-hero__image"
       src="{{ '/assets/img/press/valentine-ghanem-wikimedia-profile.jpg' | relative_url }}"
       alt="Official professional portrait of Valentine Golden Ghanem"
-      width="719"
-      height="656"
+      width="1200"
+      height="1095"
       fetchpriority="high">
     <div class="press-hero__veil" aria-hidden="true"></div>
     <div class="press-shell press-hero__content">

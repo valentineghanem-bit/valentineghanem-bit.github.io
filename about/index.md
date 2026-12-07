@@ -6,8 +6,8 @@ title: "Biography — Valentine Golden Ghanem"
 browser_title: "Valentine Golden Ghanem | Biography"
 description: "Valentine Golden Ghanem (Valentine Ghanem) is an Accra-based Ghanaian medical laboratory scientist, epidemiologist and public-health researcher."
 social_image: "/assets/img/knowledge-panel/valentine-golden-ghanem-official-portrait.jpg"
-social_image_width: 810
-social_image_height: 810
+social_image_width: 1200
+social_image_height: 1200
 social_image_type: "image/jpeg"
 social_image_alt: "Official professional portrait of Valentine Golden Ghanem"
 extra_css: ["about-v3.css"]
