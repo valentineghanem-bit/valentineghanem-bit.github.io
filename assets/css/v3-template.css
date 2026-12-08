@@ -4221,3 +4221,17 @@ html[data-v2-theme="dim"] .v3-scope .section__ghost-wrap .section__ghost-num,
     margin-top: 0;
   }
 }
+
+/* ── Adinkra identity (Dwennimmen primary; Hwehwemudua, Mate Masie, Eban minor) ── */
+:root { --adinkra-gold: #D4AF37; }
+.v3-side-nav__brand .adinkra-glyph { width: 40px; height: 44px; color: #FFFFFF; }
+.v3-scope .site-footer__home-button .adinkra-glyph { width: 62px; height: 68px; color: #FFFFFF; }
+.adinkra-legend {
+  display: flex; flex-wrap: wrap; justify-content: center; gap: 12px 28px;
+  margin: 4px 0 10px; padding: 12px 0 0; list-style: none;
+  border-top: 2px dashed color-mix(in srgb, var(--adinkra-gold) 45%, transparent);
+}
+.adinkra-legend li { display: inline-flex; align-items: center; gap: 10px; color: #CBD5E1; font: 600 0.8125rem/1.3 "Plus Jakarta Sans", sans-serif; }
+.adinkra-legend li b { color: var(--adinkra-gold); font-weight: 700; margin-right: 4px; }
+.adinkra-legend .adinkra-glyph { width: 22px; height: 22px; flex: none; color: var(--adinkra-gold); }
+.adinkra-legend__lead .adinkra-glyph { width: 26px; height: 29px; color: #FFFFFF; }

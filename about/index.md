@@ -157,6 +157,36 @@ extra_js: ["about-fx.js"]
         <span>Career direction</span>
         <p>{{ site.data.profile.career_vision }}</p>
       </div>
+
+      <div class="about-adinkra reveal" aria-labelledby="aboutAdinkraTitle">
+        <div class="about-adinkra__intro">
+          <span>Visual identity</span>
+          <h3 id="aboutAdinkraTitle">Four Adinkra symbols of the Akan people of Ghana</h3>
+          <p>Dwennimmen leads the identity. The three minor symbols name the disciplines that leadership serves: laboratory quality, epidemiological evidence and the protection of population health.</p>
+        </div>
+        <ul class="about-adinkra__grid">
+          <li class="about-adinkra__card about-adinkra__card--lead">
+            {% include adinkra/dwennimmen.svg %}
+            <h4>Dwennimmen <small>ram's horns</small></h4>
+            <p><b>Leadership with humility.</b> Strength exercised through service and accountability rather than rank.</p>
+          </li>
+          <li class="about-adinkra__card">
+            {% include adinkra/hwehwemudua.svg %}
+            <h4>Hwehwemudua <small>measuring stick</small></h4>
+            <p><b>Quality assurance.</b> Evidence examined against explicit standards, as in accredited laboratory practice.</p>
+          </li>
+          <li class="about-adinkra__card">
+            {% include adinkra/mate-masie.svg %}
+            <h4>Mate Masie <small>"what I hear, I keep"</small></h4>
+            <p><b>Evidence and knowledge.</b> Careful listening, retained learning and the synthesis of research findings.</p>
+          </li>
+          <li class="about-adinkra__card">
+            {% include adinkra/eban.svg %}
+            <h4>Eban <small>fence</small></h4>
+            <p><b>Health protection.</b> Safeguarding populations through surveillance, prevention and equitable access to care.</p>
+          </li>
+        </ul>
+      </div>
     </div>
   </section>
 

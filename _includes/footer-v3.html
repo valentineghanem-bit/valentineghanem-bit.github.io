@@ -111,9 +111,15 @@
               onclick="scrollToTopV3(event)"
               aria-label="Return to the top of Valentine Golden Ghanem's website"
               title="Return to top">
-        <img src="{{ '/assets/img/brand/vgg-master-emblem-theme-transparent.png' | relative_url }}" alt="" aria-hidden="true">
+        {% include adinkra/dwennimmen.svg %}
         <span class="sr-only">Return to top</span>
       </button>
+      <ul class="adinkra-legend" aria-label="Adinkra symbols in this visual identity">
+        <li class="adinkra-legend__lead">{% include adinkra/dwennimmen.svg %}<span><b>Dwennimmen</b> Leadership with humility</span></li>
+        <li>{% include adinkra/hwehwemudua.svg %}<span><b>Hwehwemudua</b> Quality assurance</span></li>
+        <li>{% include adinkra/mate-masie.svg %}<span><b>Mate Masie</b> Evidence and knowledge</span></li>
+        <li>{% include adinkra/eban.svg %}<span><b>Eban</b> Health protection</span></li>
+      </ul>
       <p class="text-xs font-mono text-slate-500">&copy; {{ 'now' | date: "%Y" }} {{ site.data.profile.name }}, MLS (CORU), ACSLM, AHPC, FRSPH, Epidemiologist A (VvE). All rights reserved.</p>
       <p class="text-xs font-mono text-slate-500">{{ site.data.profile.name }} is also known as Valentine Ghanem and publishes as Valentine G. Ghanem (Ghanem VG).</p>
     </div>
