@@ -90,14 +90,15 @@
     { "@type": "PropertyValue", "propertyID": {{ ident.property_id | jsonify }}, "value": {{ ident.value | jsonify }}, "url": {{ ident.url | jsonify }} }{% unless forloop.last %},{% endunless %}
     {%- endfor -%}
   ],
+  {%- comment -%} Plain image URLs: each photo's licence details live in exactly one ImageObject (image-nodes / gallery-image-nodes), so no second, licence-less copy exists. {%- endcomment %}
   "image": [
-    { "@type": "ImageObject", "@id": {{ representative_image.id_url | jsonify }}, "url": {{ representative_image.content_url | absolute_url | jsonify }}, "contentUrl": {{ representative_image.content_url | absolute_url | jsonify }}, "caption": {{ representative_image.caption | jsonify }} }
+    {{ representative_image.content_url | absolute_url | jsonify }}
     {%- for img in site.data.images -%}{%- unless img.representative -%},
-    { "@type": "ImageObject", "@id": {{ img.id_url | jsonify }}, "url": {{ img.content_url | absolute_url | jsonify }}, "contentUrl": {{ img.content_url | absolute_url | jsonify }}, "caption": {{ img.caption | jsonify }} }
+    {{ img.content_url | absolute_url | jsonify }}
     {%- endunless -%}{%- endfor -%}
     {%- assign kp_urls = site.data.images | map: "content_url" -%}
     {%- for img in site.data.gallery_portraits -%}{%- unless kp_urls contains img.url or img.same_photo_as_knowledge_panel -%},
-    { "@type": "ImageObject", "@id": {{ img.url | absolute_url | append: "#image" | jsonify }}, "url": {{ img.url | absolute_url | jsonify }}, "contentUrl": {{ img.url | absolute_url | jsonify }}, "caption": {{ img.caption | prepend: "Valentine Golden Ghanem. " | jsonify }} }
+    {{ img.url | absolute_url | jsonify }}
     {%- endunless -%}{%- endfor %}
   ],
   "sameAs": {{ site.data.social.same_as | jsonify }}
