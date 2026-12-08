@@ -178,14 +178,14 @@ extra_js: ["about-fx.js"]
             <span><strong>{{ site.data.profile.licensure | size }}</strong> medical-scientist registrations</span>
             <span><strong>{{ site.data.profile.professional_registrations | size }}</strong> professional registrations</span>
             <span><strong>{{ site.data.profile.memberships | size }}</strong> memberships</span>
-            <span><strong>{{ site.data.profile.certifications_in_progress | size }}</strong> in progress</span>
+            {% if site.data.profile.certifications_in_progress.size > 0 %}<span><strong>{{ site.data.profile.certifications_in_progress | size }}</strong> in progress</span>{% endif %}
           </div>
           <div class="about-home-panel__controls" role="group" aria-label="Filter professional verification records">
             <button type="button" class="is-active" data-verify-filter="all" aria-pressed="true">All evidence</button>
             <button type="button" data-verify-filter="licensure" aria-pressed="false">Medical-scientist licences</button>
             <button type="button" data-verify-filter="professional-registration" aria-pressed="false">Professional registrations</button>
             <button type="button" data-verify-filter="membership" aria-pressed="false">Memberships</button>
-            <button type="button" data-verify-filter="pending" aria-pressed="false">In progress</button>
+            {% if site.data.profile.certifications_in_progress.size > 0 %}<button type="button" data-verify-filter="pending" aria-pressed="false">In progress</button>{% endif %}
             <button type="button" data-verify-filter="identifiers" aria-pressed="false">Identifiers</button>
           </div>
           <a class="about-verification__archive-link" href="{{ '/certificates/' | relative_url }}">
@@ -259,6 +259,7 @@ extra_js: ["about-fx.js"]
               </div>
             </section>
 
+            {% if site.data.profile.certifications_in_progress.size > 0 %}
             <section class="about-verification__group about-verification__group--pending" data-verify-group="pending" aria-labelledby="pendingHeading">
               <header>
                 <p>Status disclosure</p>
@@ -279,6 +280,7 @@ extra_js: ["about-fx.js"]
                 {% endfor %}
               </div>
             </section>
+            {% endif %}
           </div>
 
           <section class="about-identifiers" data-verify-group="identifiers" aria-label="Researcher profiles and identifiers">

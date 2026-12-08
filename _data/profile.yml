@@ -160,12 +160,7 @@ licensure:
     body: "CORU"
     abbreviation: "CORU"
     reg_no: "MS 063958"
-certifications_in_progress:
-  - name: "Certified in Public Health (CPH)"
-    body: "National Board of Public Health Examiners"
-    abbreviation: "NBPHE"
-    country: "United States"
-    note: "Examination preparation in progress."
+certifications_in_progress: []
 
 professional_registrations:
   - name: "Epidemiologist A"
