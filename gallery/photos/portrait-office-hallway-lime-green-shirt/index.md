@@ -2,7 +2,7 @@
 layout: v3
 permalink: /gallery/photos/portrait-office-hallway-lime-green-shirt/
 title: "Portrait in an office hallway, lime-green shirt"
-browser_title: "Valentine Ghanem: Portrait in an office hallway, lime-green shirt"
+browser_title: "Valentine Golden Ghanem: Portrait in an office hallway, lime-green shirt"
 description: "Valentine Golden Ghanem, Ghanaian epidemiologist and medical laboratory scientist: Portrait in an office hallway, lime-green shirt."
 jsonld: photo
 photo_set: gallery_portraits

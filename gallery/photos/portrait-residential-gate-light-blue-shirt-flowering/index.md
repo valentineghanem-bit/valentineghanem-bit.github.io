@@ -2,7 +2,7 @@
 layout: v3
 permalink: /gallery/photos/portrait-residential-gate-light-blue-shirt-flowering/
 title: "Portrait at a residential gate, light blue shirt, flowering shrubs behind him"
-browser_title: "Valentine Ghanem: Portrait at a residential gate"
+browser_title: "Valentine Golden Ghanem: Portrait at a residential gate"
 description: "Valentine Golden Ghanem, Ghanaian epidemiologist and medical laboratory scientist: Portrait at a residential gate, light blue shirt, flowering shrubs behind him."
 jsonld: photo
 photo_set: gallery_portraits

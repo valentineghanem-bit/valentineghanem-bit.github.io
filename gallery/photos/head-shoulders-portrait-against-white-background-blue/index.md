@@ -2,7 +2,7 @@
 layout: v3
 permalink: /gallery/photos/head-shoulders-portrait-against-white-background-blue/
 title: "Head-and-shoulders portrait against a white background, blue patterned shirt"
-browser_title: "Valentine Ghanem: Head-and-shoulders portrait, patterned shirt"
+browser_title: "Valentine Golden Ghanem: Head-and-shoulders portrait, patterned shirt"
 description: "Valentine Golden Ghanem, Ghanaian epidemiologist and medical laboratory scientist: Head-and-shoulders portrait against a white background, blue patterned shirt."
 jsonld: photo
 photo_set: gallery_portraits

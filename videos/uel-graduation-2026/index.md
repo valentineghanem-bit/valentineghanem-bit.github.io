@@ -2,7 +2,7 @@
 layout: v3
 permalink: /videos/uel-graduation-2026/
 title: "University of East London Graduation Video, 2026"
-browser_title: "UEL Graduation Video 2026 | Valentine Ghanem"
+browser_title: "UEL Graduation Video 2026 | Valentine Golden Ghanem"
 description: "Valentine Golden Ghanem outside the University of East London Students' Union on graduation day, MSc Data Science with Distinction, 2026."
 jsonld: video
 video_sitemap: standalone

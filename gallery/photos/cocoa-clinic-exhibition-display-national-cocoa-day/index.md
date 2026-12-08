@@ -2,7 +2,7 @@
 layout: v3
 permalink: /gallery/photos/cocoa-clinic-exhibition-display-national-cocoa-day/
 title: "Cocoa Clinic exhibition display, National Cocoa Day, 2018"
-browser_title: "Valentine Ghanem: Cocoa Clinic exhibition display"
+browser_title: "Valentine Golden Ghanem: Cocoa Clinic exhibition display"
 description: "Valentine Golden Ghanem, Ghanaian epidemiologist and medical laboratory scientist: Cocoa Clinic exhibition display, National Cocoa Day, 2018."
 jsonld: photo
 photo_set: gallery_photos

@@ -2,7 +2,7 @@
 layout: v3
 permalink: /gallery/photos/biosafety-cabinet-gloved-hands-white-lab-coat/
 title: "At a biosafety cabinet, gloved hands, white lab coat"
-browser_title: "Valentine Ghanem: At a biosafety cabinet, gloved hands"
+browser_title: "Valentine Golden Ghanem: At a biosafety cabinet, gloved hands"
 description: "Valentine Golden Ghanem, Ghanaian epidemiologist and medical laboratory scientist: At a biosafety cabinet, gloved hands, white lab coat."
 jsonld: photo
 photo_set: gallery_portraits

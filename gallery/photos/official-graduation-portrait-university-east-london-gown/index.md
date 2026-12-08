@@ -2,7 +2,7 @@
 layout: v3
 permalink: /gallery/photos/official-graduation-portrait-university-east-london-gown/
 title: "Official graduation portrait in University of East London gown and cap, holding his MSc Data Science scroll, 2026"
-browser_title: "Valentine Ghanem: UEL graduation portrait, MSc Data Science 2026"
+browser_title: "Valentine Golden Ghanem: UEL graduation portrait, MSc Data Science 2026"
 description: "Valentine Golden Ghanem: Official graduation portrait in University of East London gown and cap, holding his MSc Data Science scroll, 2026."
 jsonld: photo
 photo_set: gallery_portraits

@@ -2,7 +2,7 @@
 layout: v3
 permalink: /gallery/photos/white-lab-coat-laboratory-workstation-microscope-monitor/
 title: "In a white lab coat at a laboratory workstation, beside a microscope and monitor"
-browser_title: "Valentine Ghanem: White lab coat at a laboratory workstation"
+browser_title: "Valentine Golden Ghanem: White lab coat at a laboratory workstation"
 description: "Valentine Golden Ghanem, Ghanaian epidemiologist and medical laboratory scientist: In a white lab coat at a laboratory workstation, beside a microscope and monitor."
 jsonld: photo
 photo_set: gallery_portraits

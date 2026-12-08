@@ -2,7 +2,7 @@
 layout: v3
 permalink: /community/videos/agona-swedru-2024-screening/
 title: "Agona Swedru Medical Screening Video"
-browser_title: "Agona Swedru Medical Screening Video | Valentine Ghanem"
+browser_title: "Agona Swedru Medical Screening Video | Valentine Golden Ghanem"
 description: "Video record of Valentine Golden Ghanem supporting the Cocoa Clinic medical screening for staff and cocoa farmers in Agona Swedru, Ghana."
 jsonld: video
 extra_css: ["video-watch.css"]

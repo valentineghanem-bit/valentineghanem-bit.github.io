@@ -2,7 +2,7 @@
 layout: v3
 permalink: /gallery/photos/desk-health-policy-textbooks-red-patterned-shirt/
 title: "At his desk with health-policy textbooks, red patterned shirt"
-browser_title: "Valentine Ghanem: At his desk with health-policy textbooks"
+browser_title: "Valentine Golden Ghanem: At his desk with health-policy textbooks"
 description: "Valentine Golden Ghanem, Ghanaian epidemiologist and medical laboratory scientist: At his desk with health-policy textbooks, red patterned shirt."
 jsonld: photo
 photo_set: gallery_portraits

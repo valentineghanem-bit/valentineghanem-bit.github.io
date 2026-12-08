@@ -2,7 +2,7 @@
 layout: v3
 permalink: /gallery/
 title: "Gallery"
-browser_title: "Photographic Archive | Valentine Ghanem"
+browser_title: "Photographic Archive | Valentine Golden Ghanem"
 description: "A photographic archive of Valentine Golden Ghanem across clinical laboratory practice, public-health field work and professional life."
 jsonld: gallery
 extra_css: ["gallery-phase10.css"]

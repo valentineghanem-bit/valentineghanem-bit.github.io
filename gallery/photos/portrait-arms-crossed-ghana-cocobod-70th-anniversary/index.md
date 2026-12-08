@@ -2,7 +2,7 @@
 layout: v3
 permalink: /gallery/photos/portrait-arms-crossed-ghana-cocobod-70th-anniversary/
 title: "Portrait, arms crossed, Ghana COCOBOD 70th Anniversary patterned shirt"
-browser_title: "Valentine Ghanem: Arms-crossed portrait, COCOBOD 70th Anniversary"
+browser_title: "Valentine Golden Ghanem: Arms-crossed portrait, COCOBOD 70th Anniversary"
 description: "Valentine Golden Ghanem, Ghanaian epidemiologist and medical laboratory scientist: Portrait, arms crossed, Ghana COCOBOD 70th Anniversary patterned shirt."
 jsonld: photo
 photo_set: gallery_portraits

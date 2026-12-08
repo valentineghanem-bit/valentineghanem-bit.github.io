@@ -2,7 +2,7 @@
 layout: v3
 permalink: /gallery/photos/cocoa-clinic-ceo-goaso-outreach-2024/
 title: "With the Cocoa Clinic CEO during the Goaso outreach, 2024"
-browser_title: "Valentine Ghanem: With the Cocoa Clinic CEO, Goaso outreach 2024"
+browser_title: "Valentine Golden Ghanem: With the Cocoa Clinic CEO, Goaso outreach 2024"
 description: "Valentine Golden Ghanem, Ghanaian epidemiologist and medical laboratory scientist: With the Cocoa Clinic CEO during the Goaso outreach, 2024."
 jsonld: photo
 photo_set: gallery_photos

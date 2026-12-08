@@ -2,7 +2,7 @@
 layout: v3
 permalink: /gallery/photos/portrait-against-stone-wall-navy-patterned-shirt/
 title: "Portrait against a stone wall, navy patterned shirt, phone in hand"
-browser_title: "Valentine Ghanem: Portrait against a stone wall"
+browser_title: "Valentine Golden Ghanem: Portrait against a stone wall"
 description: "Valentine Golden Ghanem, Ghanaian epidemiologist and medical laboratory scientist: Portrait against a stone wall, navy patterned shirt, phone in hand."
 jsonld: photo
 photo_set: gallery_portraits

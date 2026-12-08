@@ -2,7 +2,7 @@
 layout: v3
 permalink: /gallery/photos/laboratory-analyser-mint-green-shirt-reviewing-tablet/
 title: "Beside a laboratory analyser, mint-green shirt, reviewing a tablet"
-browser_title: "Valentine Ghanem: Beside a laboratory analyser, mint-green shirt"
+browser_title: "Valentine Golden Ghanem: Beside a laboratory analyser, mint-green shirt"
 description: "Valentine Golden Ghanem, Ghanaian epidemiologist and medical laboratory scientist: Beside a laboratory analyser, mint-green shirt, reviewing a tablet."
 jsonld: photo
 photo_set: gallery_portraits

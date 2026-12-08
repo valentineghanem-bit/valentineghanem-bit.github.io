@@ -2,7 +2,7 @@
 layout: v3
 permalink: /gallery/photos/cocoa-farm-near-goaso/
 title: "On a cocoa farm near Goaso"
-browser_title: "Valentine Ghanem: On a cocoa farm near Goaso"
+browser_title: "Valentine Golden Ghanem: On a cocoa farm near Goaso"
 description: "Valentine Golden Ghanem, Ghanaian epidemiologist and medical laboratory scientist: On a cocoa farm near Goaso."
 jsonld: photo
 photo_set: gallery_photos

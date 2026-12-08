@@ -2,7 +2,7 @@
 layout: v3
 permalink: /community/
 title: "Community"
-browser_title: "Community Health | Valentine Ghanem"
+browser_title: "Community Health | Valentine Golden Ghanem"
 description: "A documented record of medical screening, technical training, scientific conferences and community health education by Valentine Golden Ghanem across Ghana."
 jsonld: community
 extra_css: ["community-v2.css"]

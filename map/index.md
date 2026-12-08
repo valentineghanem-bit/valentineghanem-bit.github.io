@@ -2,7 +2,7 @@
 layout: v3
 permalink: /map/
 title: "Ghana Health Map"
-browser_title: "Ghana Health Atlas | Valentine Ghanem"
+browser_title: "Ghana Health Atlas | Valentine Golden Ghanem"
 description: "Valentine Golden Ghanem's interactive atlas of population context, social determinants, health services and selected outcomes across Ghana's 16 regions and 261 districts."
 jsonld: map
 extra_css: ["map-phase9.css"]

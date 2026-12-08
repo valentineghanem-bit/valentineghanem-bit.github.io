@@ -2,7 +2,7 @@
 layout: v3
 permalink: /gallery/photos/enable-ghana-programme-team-2016/
 title: "With the Enable Ghana programme team, 2016"
-browser_title: "Valentine Ghanem: With the Enable Ghana programme team, 2016"
+browser_title: "Valentine Golden Ghanem: With the Enable Ghana programme team, 2016"
 description: "Valentine Golden Ghanem, Ghanaian epidemiologist and medical laboratory scientist: With the Enable Ghana programme team, 2016."
 jsonld: photo
 photo_set: gallery_photos

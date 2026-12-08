@@ -2,7 +2,7 @@
 layout: v3
 permalink: /gallery/photos/portrait-home-display-cabinet-navy-checkered-shirt/
 title: "Portrait at home, beside a display cabinet, navy checkered shirt"
-browser_title: "Valentine Ghanem: Portrait at home, beside a display cabinet"
+browser_title: "Valentine Golden Ghanem: Portrait at home, beside a display cabinet"
 description: "Valentine Golden Ghanem, Ghanaian epidemiologist and medical laboratory scientist: Portrait at home, beside a display cabinet, navy checkered shirt."
 jsonld: photo
 photo_set: gallery_portraits

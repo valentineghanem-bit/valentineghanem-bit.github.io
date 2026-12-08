@@ -2,7 +2,7 @@
 layout: v3
 permalink: /gallery/photos/point-care-screening-agona-swedru/
 title: "Point-of-care screening at Agona Swedru"
-browser_title: "Valentine Ghanem: Point-of-care screening at Agona Swedru"
+browser_title: "Valentine Golden Ghanem: Point-of-care screening at Agona Swedru"
 description: "Valentine Golden Ghanem, Ghanaian epidemiologist and medical laboratory scientist: Point-of-care screening at Agona Swedru."
 jsonld: photo
 photo_set: gallery_photos

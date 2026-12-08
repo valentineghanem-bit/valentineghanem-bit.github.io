@@ -2,7 +2,7 @@
 layout: v3
 permalink: /videos/uel-alumni-award-2026/
 title: "UEL Alumni Achievement Awards 2026: Industry of the Future Award"
-browser_title: "UEL Industry of the Future Award 2026 | Valentine Ghanem"
+browser_title: "UEL Industry of the Future Award 2026 | Valentine Golden Ghanem"
 description: "Presentation of The Industry of the Future Award to Valentine Golden Ghanem at the University of East London Alumni Achievement Awards, 15 October 2026."
 jsonld: video
 video_sitemap: standalone

@@ -2,7 +2,7 @@
 layout: v3
 permalink: /certificates/
 title: "Professional Development, Awards and Certificates"
-browser_title: "Awards, Professional Development and CPD | Valentine Ghanem"
+browser_title: "Awards, Professional Development and CPD | Valentine Golden Ghanem"
 description: "Academic awards and downloadable continuing professional development evidence for Valentine Golden Ghanem across laboratory medicine, public health and clinical practice."
 extra_css: ["certificates-v2.css", "authority-updates.css"]
 extra_js: ["certificates-fx.js"]

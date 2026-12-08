@@ -2,7 +2,7 @@
 layout: v3
 permalink: /community/videos/goaso-2024-screening/
 title: "Goaso Cocoa Farmers Medical Screening Video"
-browser_title: "Goaso Medical Screening Video | Valentine Ghanem"
+browser_title: "Goaso Medical Screening Video | Valentine Golden Ghanem"
 description: "Video record of Valentine Golden Ghanem and the Cocoa Clinic medical team during the 2024 medical screening for cocoa farmers in Goaso, Ghana."
 jsonld: video
 extra_css: ["video-watch.css"]

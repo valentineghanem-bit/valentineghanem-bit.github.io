@@ -2,7 +2,7 @@
 layout: v3
 permalink: /gallery/photos/medical-screening-exercise-kofikrom-koforidua-2023/
 title: "Medical screening exercise, Kofikrom, Koforidua, 2023"
-browser_title: "Valentine Ghanem: Medical screening exercise, Kofikrom, Koforidua"
+browser_title: "Valentine Golden Ghanem: Medical screening exercise, Kofikrom, Koforidua"
 description: "Valentine Golden Ghanem, Ghanaian epidemiologist and medical laboratory scientist: Medical screening exercise, Kofikrom, Koforidua, 2023."
 jsonld: photo
 photo_set: gallery_photos

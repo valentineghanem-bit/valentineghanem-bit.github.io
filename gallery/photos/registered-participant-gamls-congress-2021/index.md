@@ -2,7 +2,7 @@
 layout: v3
 permalink: /gallery/photos/registered-participant-gamls-congress-2021/
 title: "As a registered participant, GAMLS Congress 2021"
-browser_title: "Valentine Ghanem: As a registered participant"
+browser_title: "Valentine Golden Ghanem: As a registered participant"
 description: "Valentine Golden Ghanem, Ghanaian epidemiologist and medical laboratory scientist: As a registered participant, GAMLS Congress 2021."
 jsonld: photo
 photo_set: gallery_photos

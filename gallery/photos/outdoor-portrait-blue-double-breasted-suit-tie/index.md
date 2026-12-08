@@ -2,7 +2,7 @@
 layout: v3
 permalink: /gallery/photos/outdoor-portrait-blue-double-breasted-suit-tie/
 title: "Outdoor portrait in a blue double-breasted suit and tie, October 2026"
-browser_title: "Valentine Ghanem: Outdoor portrait, blue double-breasted suit"
+browser_title: "Valentine Golden Ghanem: Outdoor portrait, blue double-breasted suit"
 description: "Valentine Golden Ghanem, Ghanaian epidemiologist and medical laboratory scientist: Outdoor portrait in a blue double-breasted suit and tie, October 2026."
 jsonld: photo
 photo_set: gallery_portraits

@@ -2,7 +2,7 @@
 layout: v3
 permalink: /videos/uel-graduation-ceremony-2026/
 title: "University of East London Graduation Ceremony, 2026"
-browser_title: "UEL Graduation Ceremony 2026 | Valentine Ghanem"
+browser_title: "UEL Graduation Ceremony 2026 | Valentine Golden Ghanem"
 description: "Valentine Golden Ghanem crosses the stage at the University of East London graduation ceremony, MSc Data Science with Distinction, September 2026."
 jsonld: video
 video_sitemap: standalone

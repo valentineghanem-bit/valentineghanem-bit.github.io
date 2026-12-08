@@ -2,7 +2,7 @@
 layout: v3
 permalink: /publications/
 title: "Publications and Preprints"
-browser_title: "Publications and Preprints | Valentine Ghanem"
+browser_title: "Publications and Preprints | Valentine Golden Ghanem"
 description: "Peer-reviewed articles, preprints and reproducible research records by Valentine Golden Ghanem in public health, spatial epidemiology and health-data science."
 jsonld: publications
 extra_css: ["publications-v2.css"]

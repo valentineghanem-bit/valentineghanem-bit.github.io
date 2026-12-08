@@ -2,7 +2,7 @@
 layout: v3
 permalink: /gallery/photos/lab-stool-mint-green-shirt-reviewing-tablet/
 title: "On a lab stool, mint-green shirt, reviewing a tablet, coat draped behind him"
-browser_title: "Valentine Ghanem: On a lab stool, mint-green shirt"
+browser_title: "Valentine Golden Ghanem: On a lab stool, mint-green shirt"
 description: "Valentine Golden Ghanem, Ghanaian epidemiologist and medical laboratory scientist: On a lab stool, mint-green shirt, reviewing a tablet, coat draped behind him."
 jsonld: photo
 photo_set: gallery_portraits

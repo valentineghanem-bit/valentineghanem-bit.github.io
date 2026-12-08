@@ -2,7 +2,7 @@
 layout: v3
 permalink: /gallery/photos/dark-suit-outside-university-east-london-students/
 title: "In a dark suit outside the University of East London Students' Union, graduation day, 2026"
-browser_title: "Valentine Ghanem: Graduation day at the University of East London"
+browser_title: "Valentine Golden Ghanem: Graduation day at the University of East London"
 description: "Valentine Golden Ghanem: In a dark suit outside the University of East London Students' Union, graduation day, 2026."
 jsonld: photo
 photo_set: gallery_portraits

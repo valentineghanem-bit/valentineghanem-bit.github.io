@@ -2,7 +2,7 @@
 layout: v3
 permalink: /gallery/photos/outdoor-portrait-teal-patterned-shirt-green-shrubs/
 title: "Outdoor portrait, teal patterned shirt, green shrubs behind him"
-browser_title: "Valentine Ghanem: Outdoor portrait, teal patterned shirt"
+browser_title: "Valentine Golden Ghanem: Outdoor portrait, teal patterned shirt"
 description: "Valentine Golden Ghanem, Ghanaian epidemiologist and medical laboratory scientist: Outdoor portrait, teal patterned shirt, green shrubs behind him."
 jsonld: photo
 photo_set: gallery_portraits

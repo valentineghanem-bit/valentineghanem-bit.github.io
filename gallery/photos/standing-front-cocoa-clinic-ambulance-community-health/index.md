@@ -2,7 +2,7 @@
 layout: v3
 permalink: /gallery/photos/standing-front-cocoa-clinic-ambulance-community-health/
 title: "Standing in front of a Cocoa Clinic ambulance at a community health outreach, white T-shirt"
-browser_title: "Valentine Ghanem: Cocoa Clinic ambulance, community outreach"
+browser_title: "Valentine Golden Ghanem: Cocoa Clinic ambulance, community outreach"
 description: "Valentine Golden Ghanem: Standing in front of a Cocoa Clinic ambulance at a community health outreach, white T-shirt."
 jsonld: photo
 photo_set: gallery_portraits

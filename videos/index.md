@@ -2,7 +2,7 @@
 layout: v3
 permalink: /videos/
 title: "Videos"
-browser_title: "Videos | Valentine Ghanem"
+browser_title: "Videos | Valentine Golden Ghanem"
 description: "Video records of Valentine Golden Ghanem: the 2026 UEL Industry of the Future Award, his UEL graduation, and Cocoa Clinic community health screenings in Ghana."
 jsonld: videos
 extra_css: ["video-watch.css"]

@@ -2,7 +2,7 @@
 layout: v3
 permalink: /gallery/photos/seated-laboratory-bench-cocoa-clinic-lab-coat/
 title: "Seated at a laboratory bench in a Cocoa Clinic lab coat, smiling beside a microscope"
-browser_title: "Valentine Ghanem: Seated at a laboratory bench, Cocoa Clinic"
+browser_title: "Valentine Golden Ghanem: Seated at a laboratory bench, Cocoa Clinic"
 description: "Valentine Golden Ghanem: Seated at a laboratory bench in a Cocoa Clinic lab coat, smiling beside a microscope."
 jsonld: photo
 photo_set: gallery_portraits

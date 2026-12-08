@@ -2,7 +2,7 @@
 layout: v3
 permalink: /gallery/photos/second-day-gamls-annual-national-congress-2021/
 title: "Second day of the GAMLS Annual National Congress, 2021"
-browser_title: "Valentine Ghanem: Second day of the GAMLS National Congress 2021"
+browser_title: "Valentine Golden Ghanem: Second day of the GAMLS National Congress 2021"
 description: "Valentine Golden Ghanem, Ghanaian epidemiologist and medical laboratory scientist: Second day of the GAMLS Annual National Congress, 2021."
 jsonld: photo
 photo_set: gallery_photos

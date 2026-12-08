@@ -2,7 +2,7 @@
 layout: v3
 permalink: /gallery/photos/return-trip-agona-swedru-outreach-2024/
 title: "Return trip from the Agona Swedru outreach, 2024"
-browser_title: "Valentine Ghanem: Return trip from the Agona Swedru outreach"
+browser_title: "Valentine Golden Ghanem: Return trip from the Agona Swedru outreach"
 description: "Valentine Golden Ghanem, Ghanaian epidemiologist and medical laboratory scientist: Return trip from the Agona Swedru outreach, 2024."
 jsonld: photo
 photo_set: gallery_photos

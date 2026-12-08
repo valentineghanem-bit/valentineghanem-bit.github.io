@@ -2,7 +2,7 @@
 layout: v3
 permalink: /gallery/photos/studio-portrait-seated-red-patterned-shirt/
 title: "Studio portrait, seated, red patterned shirt"
-browser_title: "Valentine Ghanem: Studio portrait, seated, red patterned shirt"
+browser_title: "Valentine Golden Ghanem: Studio portrait, seated, red patterned shirt"
 description: "Valentine Golden Ghanem, Ghanaian epidemiologist and medical laboratory scientist: Studio portrait, seated, red patterned shirt."
 jsonld: photo
 photo_set: gallery_portraits
