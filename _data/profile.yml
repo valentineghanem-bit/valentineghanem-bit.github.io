@@ -15,6 +15,10 @@ alternate_names:
   - "Ghanem V G"
   - "V.G. Ghanem"
   - "Ghanem, Valentine Golden"
+  - "Ghanem, Valentine"
+  - "Ghanem, V. G."
+  - "Ghanem V"
+  - "V. Ghanem"
   - "valentine_ghanem"
   - "ghanemvalentine"
   - "valentine.ghanem"
@@ -167,10 +171,16 @@ professional_registrations:
     body: "Vereniging voor Epidemiologie"
     abbreviation: "VvE"
     country: "Netherlands"
-    reg_no: "1637"
+    reg_no: "1701"
+    reg_no_label: "Register of Epidemiologists A no."
+    membership_no: "1637"
     registered_on: "2026-09-22"
     registered_on_display: "22 September 2026"
     note: "Professional epidemiology registration."
+    certificate_image: "/assets/img/certificates/vve-epidemiologist-a-2026-certificate.webp"
+    certificate_width: 1080
+    certificate_height: 1500
+    certificate_alt: "Vereniging voor Epidemiologie certificate (Getuigschrift) confirming that V.G. Ghanem was entered in the Register of Epidemiologists A on 22 September 2026 under number 1701"
 religion: "Christianity"
 statement_of_purpose: >
   My work connects diagnostic medicine with public health practice. I interpret

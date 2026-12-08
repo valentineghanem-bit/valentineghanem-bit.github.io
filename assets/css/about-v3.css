@@ -1940,3 +1940,27 @@ html[data-v2-theme="dim"] .v3-scope .about-biography__actions a { border-color: 
   font-size: 0.86rem;
   line-height: 1.5;
 }
+
+/* Registration certificate thumbnail (VvE Epidemiologist A) */
+.v3-scope .about-verification__certificate {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 16px;
+  min-height: 44px;
+  color: var(--verify-colour);
+  font-family: "Fira Code", monospace;
+  font-size: 0.68rem;
+  font-weight: 800;
+  text-decoration: none;
+}
+.v3-scope .about-verification__certificate img {
+  width: 72px;
+  height: auto;
+  border: 1px solid rgba(148, 163, 184, 0.4);
+  border-radius: 4px;
+  background: #fff;
+}
+.v3-scope .about-verification__certificate:hover span,
+.v3-scope .about-verification__certificate:focus-visible span { text-decoration: underline; }
+.v3-scope .about-verification__certificate:focus-visible { outline: 2px solid var(--verify-colour); outline-offset: 3px; }

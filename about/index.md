@@ -232,7 +232,14 @@ extra_js: ["about-fx.js"]
                   <span class="about-verification__state">Registered {{ registration.registered_on_display }}</span>
                   <h4>{{ registration.name }}</h4>
                   <strong>{{ registration.body }} ({{ registration.abbreviation }})</strong>
-                  <code>Reference {{ registration.reg_no }}</code>
+                  <code>{{ registration.reg_no_label | default: "Reference" }} {{ registration.reg_no }}</code>
+                  {% if registration.membership_no %}<code>VvE membership no. {{ registration.membership_no }}</code>{% endif %}
+                  {% if registration.certificate_image %}
+                  <a class="about-verification__certificate" href="{{ registration.certificate_image | relative_url }}" target="_blank" rel="noopener">
+                    <img src="{{ registration.certificate_image | relative_url }}" alt="{{ registration.certificate_alt }}" width="{{ registration.certificate_width }}" height="{{ registration.certificate_height }}" loading="lazy" decoding="async">
+                    <span><i class="fa-solid fa-certificate" aria-hidden="true"></i> View registration certificate</span>
+                  </a>
+                  {% endif %}
                 </article>
                 {% endfor %}
               </div>
