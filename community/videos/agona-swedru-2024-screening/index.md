@@ -15,6 +15,7 @@ video_date: "2024-10-19"
 video_width: 720
 video_height: 1280
 video_duration: "PT32S"
+video_youtube_id: "yZq_dPUjXpo"
 ---
 {% include nav-v3.html %}
 <main class="video-watch" id="main-content">
@@ -36,6 +37,9 @@ video_duration: "PT32S"
         <h2 id="swedru-record-title">Record summary and transcript</h2>
         <p id="swedru-video-transcript">The field recording shows Valentine Golden Ghanem and the Cocoa Clinic team during the Agona Swedru medical screening. The programme covered malaria, diabetes, obesity, breast cancer, HIV and general health assessment, with physician consultation and medication where indicated. No identifiable participant health information is presented.</p>
         <p><a href="{{ '/community/#medical-screening' | relative_url }}">Read the complete field record</a></p>
+        {%- if page.video_youtube_id %}
+        <p><a href="https://www.youtube.com/watch?v={{ page.video_youtube_id }}" rel="noopener" target="_blank">Watch on YouTube</a> &middot; <a href="https://www.youtube.com/@ValentineGhanem" rel="noopener" target="_blank">YouTube channel</a></p>
+        {%- endif %}
       </div>
       <dl class="video-watch__facts">
         <div><dt>Activity</dt><dd>Public health medical screening</dd></div>

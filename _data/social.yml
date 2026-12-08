@@ -20,6 +20,8 @@ same_as:
   - "https://www.lens.org/lens/profile/692738672/scholar"
   - "https://www.cureus.com/users/1116835-valentine-g-ghanem"
   - "https://github.com/valentineghanem-bit"
+  - "https://www.youtube.com/@ValentineGhanem"
+  - "https://www.youtube.com/channel/UC-Wt9KfRIzsUxinSLs9PwtQ"
 
 # Icons shown in the footer/nav (subset of same_as, with a label + icon key)
 icons:
@@ -38,6 +40,9 @@ icons:
   - label: "GitHub"
     url: "https://github.com/valentineghanem-bit"
     icon: "github"
+  - label: "YouTube"
+    url: "https://www.youtube.com/@ValentineGhanem"
+    icon: "youtube"
   - label: "ORCID"
     url: "https://orcid.org/0009-0002-8332-0220"
     icon: "orcid"

@@ -15,6 +15,7 @@ video_date: "2024-11-06"
 video_width: 1280
 video_height: 720
 video_duration: "PT13S"
+video_youtube_id: "2OF4LGZLyD4"
 ---
 {% include nav-v3.html %}
 <main class="video-watch" id="main-content">
@@ -36,6 +37,9 @@ video_duration: "PT13S"
         <h2 id="goaso-record-title">Record summary and transcript</h2>
         <p id="goaso-video-transcript">The short field recording shows Valentine Golden Ghanem and members of the Cocoa Clinic medical team at the Goaso outreach site. It documents the setting and team involved in the cocoa farmers' medical screening. No clinical results or identifiable participant health information are presented.</p>
         <p><a href="{{ '/community/#medical-screening' | relative_url }}">Read the complete field record</a></p>
+        {%- if page.video_youtube_id %}
+        <p><a href="https://www.youtube.com/watch?v={{ page.video_youtube_id }}" rel="noopener" target="_blank">Watch on YouTube</a> &middot; <a href="https://www.youtube.com/@ValentineGhanem" rel="noopener" target="_blank">YouTube channel</a></p>
+        {%- endif %}
       </div>
       <dl class="video-watch__facts">
         <div><dt>Activity</dt><dd>Preventive medical screening</dd></div>

@@ -16,6 +16,7 @@ video_date: "2026-10-15"
 video_width: 1280
 video_height: 720
 video_duration: "PT1M55S"
+video_youtube_id: "LNBsHQEfKG8"
 video_duration_seconds: 115
 ---
 {% include nav-v3.html %}
@@ -39,6 +40,9 @@ video_duration_seconds: 115
         <p id="uel-alumni-award-2026-summary">A University of East London presenter reads the award citation at the lectern while portraits of Valentine Golden Ghanem appear on screen. The recording closes with his name card for The Industry of the Future Award, UEL Alumni Achievement Awards 2026.</p>
         <p>Recording: University of East London. Published with permission.</p>
         <p><a href="{{ '/certificates/#academic-awards' | relative_url }}">See his awards record</a></p>
+        {%- if page.video_youtube_id %}
+        <p><a href="https://www.youtube.com/watch?v={{ page.video_youtube_id }}" rel="noopener" target="_blank">Watch on YouTube</a> &middot; <a href="https://www.youtube.com/@ValentineGhanem" rel="noopener" target="_blank">YouTube channel</a></p>
+        {%- endif %}
       </div>
       <dl class="video-watch__facts">
         <div><dt>Award</dt><dd>The Industry of the Future Award</dd></div>

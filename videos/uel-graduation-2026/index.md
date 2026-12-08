@@ -16,6 +16,7 @@ video_date: "2026-09-13"
 video_width: 576
 video_height: 576
 video_duration: "PT17S"
+video_youtube_id: "YJwyqqXqKvg"
 video_duration_seconds: 17
 ---
 {% include nav-v3.html %}
@@ -38,6 +39,9 @@ video_duration_seconds: 17
         <h2 id="uel-record-title">Record summary</h2>
         <p id="uel-video-transcript">A short clip, without narration, of Valentine Golden Ghanem in academic dress outside the University of East London Students' Union on the day he graduated with an MSc in Data Science with Distinction.</p>
         <p><a href="{{ '/about/#academic-formation' | relative_url }}">Read his education record</a></p>
+        {%- if page.video_youtube_id %}
+        <p><a href="https://www.youtube.com/watch?v={{ page.video_youtube_id }}" rel="noopener" target="_blank">Watch on YouTube</a> &middot; <a href="https://www.youtube.com/@ValentineGhanem" rel="noopener" target="_blank">YouTube channel</a></p>
+        {%- endif %}
       </div>
       <dl class="video-watch__facts">
         <div><dt>Occasion</dt><dd>MSc Data Science graduation</dd></div>

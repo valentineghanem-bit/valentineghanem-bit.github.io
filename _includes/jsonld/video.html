@@ -26,6 +26,9 @@
       "dateCreated": "{{ page.video_date }}",
       "duration": "{{ page.video_duration }}",
       "contentUrl": "{{ page.video_content | absolute_url }}",
+      {%- if page.video_youtube_id %}
+      "sameAs": ["https://www.youtube.com/watch?v={{ page.video_youtube_id }}"],
+      {%- endif %}
       "isFamilyFriendly": true,
       "creator": { "@id": "{{ site.url }}/#person" },
       "publisher": { "@id": "{{ site.url }}/#person" },

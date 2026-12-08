@@ -16,6 +16,7 @@ video_date: "2026-09-25"
 video_width: 1280
 video_height: 720
 video_duration: "PT34S"
+video_youtube_id: "oI5vK-7WB6w"
 video_duration_seconds: 34
 ---
 {% include nav-v3.html %}
@@ -39,6 +40,9 @@ video_duration_seconds: 34
         <p id="uel-graduation-ceremony-2026-summary">Official ceremony footage shows Valentine Golden Ghanem, captioned MSc Data Science, crossing the stage in academic dress and shaking hands with the presiding officer at the University of East London graduation.</p>
         <p>Recording: ClipofMe for the University of East London. Published with permission.</p>
         <p><a href="{{ '/about/#academic-formation' | relative_url }}">Read his education record</a></p>
+        {%- if page.video_youtube_id %}
+        <p><a href="https://www.youtube.com/watch?v={{ page.video_youtube_id }}" rel="noopener" target="_blank">Watch on YouTube</a> &middot; <a href="https://www.youtube.com/@ValentineGhanem" rel="noopener" target="_blank">YouTube channel</a></p>
+        {%- endif %}
       </div>
       <dl class="video-watch__facts">
         <div><dt>Occasion</dt><dd>MSc Data Science graduation ceremony</dd></div>

@@ -14,7 +14,7 @@ extra_css: ["video-watch.css"]
     <header class="video-watch__header">
       <p class="video-watch__eyebrow">Video records / {{ videos.size }} recordings</p>
       <h1>Videos</h1>
-      <p>Recognition, graduation and community health work by Valentine Golden Ghanem. Each recording has its own page with a summary and details.</p>
+      <p>Recognition, graduation and community health work by Valentine Golden Ghanem. Each recording has its own page with a summary and details. All of them are also on <a href="https://www.youtube.com/@ValentineGhanem" rel="noopener" target="_blank">his YouTube channel</a>.</p>
     </header>
     <ul class="video-index" role="list">
       {% for v in videos %}
