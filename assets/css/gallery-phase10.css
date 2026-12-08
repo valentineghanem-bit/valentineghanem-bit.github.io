@@ -941,3 +941,70 @@ body.fan-lightbox-open {
     transition-duration: .01ms !important;
   }
 }
+
+/* Photo index: every gallery image as a crawlable link to its full-size file */
+.v3-scope .gallery10-index {
+  margin-top: 24px;
+  border-top: 1px solid color-mix(in srgb, currentColor 18%, transparent);
+  padding-top: 16px;
+}
+.v3-scope .gallery10-index summary {
+  cursor: pointer;
+  min-height: 44px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 600;
+  font-size: .95rem;
+  border-radius: 8px;
+}
+.v3-scope .gallery10-index summary span {
+  font-weight: 400;
+  opacity: .72;
+}
+.v3-scope .gallery10-index summary:focus-visible {
+  outline: 2px solid #7c3aed;
+  outline-offset: 4px;
+}
+.v3-scope .gallery10-index__list {
+  list-style: none;
+  margin: 16px 0 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 360px), 1fr));
+  gap: 16px 32px;
+}
+.v3-scope .gallery10-index__list li {
+  font-size: .875rem;
+  line-height: 1.45;
+}
+.v3-scope .gallery10-index__list a {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  min-height: 44px;
+  color: inherit;
+  text-decoration: underline;
+  text-decoration-color: color-mix(in srgb, currentColor 35%, transparent);
+  text-underline-offset: 3px;
+}
+.v3-scope .gallery10-index__list a:hover { text-decoration-color: currentColor; }
+.v3-scope .gallery10-index__list a:focus-visible {
+  outline: 2px solid #7c3aed;
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+.v3-scope .gallery10-index__list img {
+  width: 56px;
+  height: 56px;
+  flex: none;
+  object-fit: cover;
+  border-radius: 6px;
+}
+.v3-scope .gallery10-index__list small {
+  display: block;
+  margin-top: 2px;
+  opacity: .65;
+  text-decoration: none;
+  font-variant-numeric: tabular-nums;
+}

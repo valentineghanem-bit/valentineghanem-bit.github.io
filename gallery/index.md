@@ -3,7 +3,7 @@ layout: v3
 permalink: /gallery/
 title: "Gallery"
 browser_title: "Photographic Archive | Valentine Ghanem"
-description: "A 50-image photographic archive of Valentine Golden Ghanem across clinical laboratory practice, public-health field work and professional life."
+description: "A photographic archive of Valentine Golden Ghanem across clinical laboratory practice, public-health field work and professional life."
 jsonld: gallery
 extra_css: ["gallery-phase10.css"]
 extra_js: ["gallery-morph.js", "fan-carousel.js"]
@@ -133,6 +133,7 @@ extra_js: ["gallery-morph.js", "fan-carousel.js"]
         <div class="fan-carousel__dots" role="group" aria-label="Choose a professional portrait"></div>
         <p class="fan-carousel__caption" aria-live="polite"></p>
       </div>
+      {% include gallery-photo-index.html photos=site.data.gallery_portraits label="All professional portraits of Valentine Golden Ghanem" noun="portraits" %}
     </div>
   </section>
 
@@ -188,6 +189,7 @@ extra_js: ["gallery-morph.js", "fan-carousel.js"]
         <div class="fan-carousel__dots" role="group" aria-label="Choose a field photograph"></div>
         <p class="fan-carousel__caption" aria-live="polite"></p>
       </div>
+      {% include gallery-photo-index.html photos=site.data.gallery_photos label="All field and community photographs of Valentine Golden Ghanem" noun="field photographs" %}
     </div>
   </section>
 

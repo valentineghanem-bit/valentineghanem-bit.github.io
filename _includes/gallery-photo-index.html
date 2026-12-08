@@ -1,0 +1,19 @@
+{%- comment -%}
+Crawlable, accessible index of every photograph in a gallery set.
+Each caption links straight to the full-size JPEG, so search engines and
+non-carousel users can reach every original image from the page itself.
+Params: photos (array), label (string), noun (string, plural).
+{%- endcomment -%}
+<details class="gallery10-index">
+  <summary>List all {{ include.photos.size }} {{ include.noun }} <span>with links to the full-size files</span></summary>
+  <ol class="gallery10-index__list" aria-label="{{ include.label }}">
+    {%- for p in include.photos %}
+    <li>
+      <a href="{{ p.url | relative_url }}" type="image/jpeg">
+        <img src="{{ p.thumbnail_url | relative_url }}" alt="" width="56" height="56" loading="lazy" decoding="async">
+        <span>Valentine Golden Ghanem &mdash; {{ p.caption }}{% if p.width and p.height %}<small>Full size, {{ p.width }} &times; {{ p.height }} px</small>{% endif %}</span>
+      </a>
+    </li>
+    {%- endfor %}
+  </ol>
+</details>

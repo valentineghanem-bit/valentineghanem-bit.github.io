@@ -297,6 +297,11 @@ real _data/*.yml files, not the reference template's fabricated arrays. {%- endc
         </a>
       </div>
       <a class="home-authority-awards__archive" href="{{ '/certificates/#academic-awards' | relative_url }}">View award records and source links <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+      {%- assign award_video = site.data.awards | where_exp: "a", "a.video_url" | first %}
+      {%- if award_video %}
+      <a class="home-authority-awards__archive" href="{{ award_video.video_url | relative_url }}">Watch the {{ award_video.name }} presentation <i class="fa-solid fa-play" aria-hidden="true"></i></a>
+      <a class="home-authority-awards__archive" href="{{ '/videos/' | relative_url }}">All video records <i class="fa-solid fa-film" aria-hidden="true"></i></a>
+      {%- endif %}
     </section>
   </div>
 </section>
