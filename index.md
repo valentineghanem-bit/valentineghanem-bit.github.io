@@ -158,6 +158,7 @@ real _data/*.yml files, not the reference template's fabricated arrays. {%- endc
       </div>
 
       <div class="home-hero__credentials flex flex-wrap items-center gap-3 mb-4 text-xs font-mono font-bold text-slate-300" aria-label="Professional registrations and memberships">
+        <img class="home-hero__seal" src="{{ '/assets/img/brand/adinkra/seal-320.png' | relative_url }}" alt="" width="44" height="44">
         <span class="home-hero__identity-label">{{ site.data.profile.name | upcase }}</span>
         <span>&bull;</span>
         <span class="px-2.5 py-0.5 rounded bg-cyan-500/10 text-cyan-600 dark:text-cyan-400 border border-cyan-500/20">MLS (CORU)</span>
@@ -244,6 +245,7 @@ real _data/*.yml files, not the reference template's fabricated arrays. {%- endc
       </div>
     </div>
   </div>
+  {% include adinkra-strip.html %}
 </section>
 
 <section id="about" class="py-32 px-6 relative" data-nav-marker="01" data-nav-label="Identity" data-nav-colour="#22D3EE">

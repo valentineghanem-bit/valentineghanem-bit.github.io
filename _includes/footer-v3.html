@@ -104,22 +104,17 @@
       </ul>
     </div>
   </div>
-  <div class="border-t border-slate-800 py-5 px-6">
+  {% include adinkra-strip.html %}
+  <div class="py-5 px-6">
     <div class="max-w-7xl mx-auto flex flex-col items-center gap-2 text-center">
       <button type="button"
               class="site-footer__home-button"
               onclick="scrollToTopV3(event)"
               aria-label="Return to the top of Valentine Golden Ghanem's website"
               title="Return to top">
-        {% include adinkra/dwennimmen.svg %}
+        <img class="site-footer__seal" src="{{ '/assets/img/brand/adinkra/seal-320.png' | relative_url }}" alt="" width="72" height="72">
         <span class="sr-only">Return to top</span>
       </button>
-      <ul class="adinkra-legend" aria-label="Adinkra symbols in this visual identity">
-        <li class="adinkra-legend__lead">{% include adinkra/dwennimmen.svg %}<span><b>Dwennimmen</b> Leadership with humility</span></li>
-        <li>{% include adinkra/hwehwemudua.svg %}<span><b>Hwehwemudua</b> Quality assurance</span></li>
-        <li>{% include adinkra/mate-masie.svg %}<span><b>Mate Masie</b> Evidence and knowledge</span></li>
-        <li>{% include adinkra/eban.svg %}<span><b>Eban</b> Health protection</span></li>
-      </ul>
       <p class="text-xs font-mono text-slate-500">&copy; {{ 'now' | date: "%Y" }} {{ site.data.profile.name }}, MLS (CORU), ACSLM, AHPC, FRSPH, Epidemiologist A (VvE). All rights reserved.</p>
       <p class="text-xs font-mono text-slate-500">{{ site.data.profile.name }} is also known as Valentine Ghanem and publishes as Valentine G. Ghanem (Ghanem VG).</p>
     </div>
