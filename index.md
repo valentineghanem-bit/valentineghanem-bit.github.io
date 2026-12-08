@@ -691,8 +691,6 @@ real _data/*.yml files, not the reference template's fabricated arrays. {%- endc
   </div>
 </section>
 
-{% include social-posts-section.html %}
-
 </main>
 
 {% include footer-v3.html %}
