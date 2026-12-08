@@ -144,13 +144,6 @@
   width: 1023
   height: 1537
   contain: true
-- url: "/assets/img/gallery/portraits/mall-hallway-portrait.jpg"
-  slug: "wall-mounted-map-cocoa-clinic-locations-ghana"
-  thumbnail_url: "/assets/img/gallery/thumbs/p24.webp"
-  caption: "Beside a wall-mounted map of Cocoa Clinic locations, Ghana COCOBOD 70th Anniversary shirt."
-  width: 1023
-  height: 1537
-  contain: true
 - url: "/assets/img/gallery/portraits/wicker-chair-portrait.jpg"
   slug: "portrait-office-hallway-lime-green-shirt"
   thumbnail_url: "/assets/img/gallery/thumbs/p25.webp"
