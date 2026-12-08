@@ -76,4 +76,15 @@ permalink: /image-sitemap.xml
     </image:image>
     {%- endfor %}
   </url>
+  {%- assign photo_pages = site.data.gallery_portraits | concat: site.data.gallery_photos -%}
+  {%- for photo in photo_pages %}
+  <url>
+    <loc>{{ '/gallery/photos/' | append: photo.slug | append: '/' | absolute_url | xml_escape }}</loc>
+    <image:image>
+      <image:loc>{{ photo.url | absolute_url | replace: " ", "%20" | xml_escape }}</image:loc>
+      <image:title>{{ photo.caption | append: "|" | replace: ".|", "" | remove: "|" | prepend: "Valentine Golden Ghanem: " | xml_escape }}</image:title>
+      <image:caption>{{ photo.caption | append: " Photograph of Valentine Golden Ghanem." | xml_escape }}</image:caption>
+    </image:image>
+  </url>
+  {%- endfor %}
 </urlset>

@@ -70,9 +70,9 @@
      declared via front matter
      (extra_css: [...], extra_js: [...]) instead of duplicating the tags
      into every page body. -->
-{% if page.extra_css %}{% for f in page.extra_css %}<link rel="stylesheet" href="{{ '/assets/css/' | append: f | relative_url }}?v=20261208-g46">
+{% if page.extra_css %}{% for f in page.extra_css %}<link rel="stylesheet" href="{{ '/assets/css/' | append: f | relative_url }}?v=20261208-g48">
 {% endfor %}{% endif %}
-{% if page.extra_js %}{% for f in page.extra_js %}<script src="{{ '/assets/js/' | append: f | relative_url }}?v=20261208-g46" defer></script>
+{% if page.extra_js %}{% for f in page.extra_js %}<script src="{{ '/assets/js/' | append: f | relative_url }}?v=20261208-g48" defer></script>
 {% endfor %}{% endif %}
 
 {% if page.jsonld == "home" %}
@@ -97,6 +97,8 @@
   {% include jsonld/map.html %}
 {% elsif page.jsonld == "video" %}
   {% include jsonld/video.html %}
+{% elsif page.jsonld == "photo" %}
+  {% include jsonld/photo.html %}
 {% elsif page.jsonld == "videos" %}
   {% include jsonld/videos.html %}
 {% else %}

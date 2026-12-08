@@ -1,0 +1,61 @@
+{%- assign photos = site.data[page.photo_set] -%}
+{%- assign photo = photos | where: "slug", page.photo_slug | first -%}
+{%- assign kp = site.data.images | where: "content_url", photo.url | first -%}
+{%- assign img_id = photo.url | absolute_url | append: "#image" -%}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "ItemPage",
+      "@id": "{{ page.url | absolute_url }}#webpage",
+      "url": "{{ page.url | absolute_url }}",
+      "name": {{ page.browser_title | default: page.title | jsonify }},
+      "description": {{ page.description | jsonify }},
+      "isPartOf": { "@id": "{{ site.url }}/#website" },
+      "about": { "@id": "{{ site.url }}/#person" },
+      "primaryImageOfPage": { "@id": {{ img_id | jsonify }} },
+      "mainEntity": { "@id": {{ img_id | jsonify }} },
+      "breadcrumb": { "@id": "{{ page.url | absolute_url }}#breadcrumb" },
+      "inLanguage": "en"
+    },
+    {
+      "@type": "ImageObject",
+      "@id": {{ img_id | jsonify }},
+      "url": {{ photo.url | absolute_url | jsonify }},
+      "contentUrl": {{ photo.url | absolute_url | jsonify }},
+      "thumbnailUrl": {{ photo.thumbnail_url | absolute_url | jsonify }},
+      "name": {{ photo.caption | append: "|" | replace: ".|", "" | remove: "|" | prepend: "Valentine Golden Ghanem: " | jsonify }},
+      "caption": {{ photo.caption | jsonify }},
+      "description": {{ photo.caption | append: " Photograph of Valentine Golden Ghanem." | jsonify }},
+      "width": { "@type": "QuantitativeValue", "value": {{ photo.width }}, "unitCode": "E37" },
+      "height": { "@type": "QuantitativeValue", "value": {{ photo.height }}, "unitCode": "E37" },
+      "encodingFormat": "image/jpeg",
+      "representativeOfPage": true,
+      "about": { "@id": "{{ site.url }}/#person" },
+      "creator": { "@type": "Person", "name": {{ site.data.profile.name | jsonify }}, "@id": "{{ site.url }}/#person" },
+      "creditText": "Valentine Golden Ghanem",
+      "copyrightHolder": { "@id": "{{ site.url }}/#person" },
+      {%- if kp and kp.source_type != "press" %}
+      "copyrightNotice": "Valentine Golden Ghanem. Dedicated to the public domain under CC0 1.0.",
+      "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "acquireLicensePage": {{ kp.page_url | jsonify }}
+      {%- else %}
+      "copyrightNotice": "Copyright {{ 'now' | date: '%Y' }} {{ site.data.profile.name }}. All rights reserved.",
+      "license": {{ site.url | append: "/gallery/#image-licensing" | jsonify }},
+      "acquireLicensePage": {{ site.url | append: "/gallery/#image-licensing" | jsonify }}
+      {%- endif %}
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "{{ page.url | absolute_url }}#breadcrumb",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "{{ site.url }}/" },
+        { "@type": "ListItem", "position": 2, "name": "Gallery", "item": "{{ site.url }}/gallery/" },
+        { "@type": "ListItem", "position": 3, "name": {{ page.title | jsonify }}, "item": "{{ page.url | absolute_url }}" }
+      ]
+    },
+    {% include jsonld/person-node.html %}
+  ]
+}
+</script>

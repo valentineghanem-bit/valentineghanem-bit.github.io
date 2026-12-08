@@ -113,7 +113,8 @@
 @media (max-width: 760px) {
   .video-watch__shell {
     width: min(100% - 24px, 1184px);
-    padding-top: 88px;
+    /* Clears the fixed side-nav toggle (top-left, about 150px tall on phones). */
+    padding-top: 164px;
   }
 
   .video-watch__record {

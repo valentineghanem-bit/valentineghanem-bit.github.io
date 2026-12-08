@@ -14,88 +14,105 @@
 # unrelated design mood-board images, not a Sites export. If a Takeout
 # archive or export surfaces later, reconcile against it.
 - url: "/assets/img/gallery/portraits/studio-tuxedo-portrait.jpg"
+  slug: "portrait-event-venue-patterned-maroon-shirt-stage"
   thumbnail_url: "/assets/img/gallery/thumbs/p01.webp"
   caption: "Portrait at an event venue, patterned maroon shirt, stage screens behind him."
   width: 1086
   height: 1448
 - url: "/assets/img/gallery/portraits/desk-health-policy-books.jpg"
+  slug: "seated-hanging-wicker-chair-outdoors-navy-suit"
   thumbnail_url: "/assets/img/gallery/thumbs/p02.webp"
   caption: "Seated in a hanging wicker chair outdoors, navy suit, holding a magazine."
   width: 1200
   height: 895
 - url: "/assets/img/gallery/portraits/cocoa-clinic-map-wall.jpg"
+  slug: "briefing-cocoa-clinic-team-ambulance-outreach-tent"
   thumbnail_url: "/assets/img/gallery/thumbs/p03.webp"
   caption: "Briefing the Cocoa Clinic team beside the ambulance at an outreach tent."
   width: 1683
   height: 934
 - url: "/assets/img/gallery/portraits/policy-stakeholder-meeting.jpg"
+  slug: "portrait-arms-crossed-ghana-cocobod-70th-anniversary"
   thumbnail_url: "/assets/img/gallery/thumbs/p04.webp"
   caption: "Portrait, arms crossed, Ghana COCOBOD 70th Anniversary patterned shirt."
   width: 1086
   height: 1448
 - url: "/assets/img/gallery/portraits/conference-participant-screens.jpg"
+  slug: "laboratory-desk-yellow-shirt-reviewing-lab-information"
   thumbnail_url: "/assets/img/gallery/thumbs/p05.webp"
   caption: "At the laboratory desk, yellow shirt, reviewing the Lab Information System's sample list."
   width: 1085
   height: 1450
   contain: true
 - url: "/assets/img/gallery/portraits/lab-yellow-shirt-microscope.jpg"
+  slug: "portrait-residential-gate-light-blue-shirt-flowering"
   thumbnail_url: "/assets/img/gallery/thumbs/p06.webp"
   caption: "Portrait at a residential gate, light blue shirt, flowering shrubs behind him."
   width: 1536
   height: 1024
 - url: "/assets/img/gallery/portraits/lab-biosafety-cabinet.jpg"
+  slug: "desk-health-policy-textbooks-red-patterned-shirt"
   thumbnail_url: "/assets/img/gallery/thumbs/p08.webp"
   caption: "At his desk with health-policy textbooks, red patterned shirt."
   width: 1537
   height: 1023
 - url: "/assets/img/gallery/portraits/lab-coat-with-team.jpg"
+  slug: "seated-portrait-ghana-cocobod-70th-anniversary-patterned"
   thumbnail_url: "/assets/img/gallery/thumbs/p09.webp"
   caption: "Seated portrait, Ghana COCOBOD 70th Anniversary patterned shirt."
   width: 1254
   height: 1254
   same_photo_as_knowledge_panel: true
 - url: "/assets/img/gallery/portraits/lab-coat-tablet-stool.jpg"
+  slug: "lab-stool-mint-green-shirt-reviewing-tablet"
   thumbnail_url: "/assets/img/gallery/thumbs/p10.webp"
   caption: "On a lab stool, mint-green shirt, reviewing a tablet, coat draped behind him."
   width: 1086
   height: 1448
 - url: "/assets/img/gallery/portraits/lab-desk-checkered-shirt.jpg"
+  slug: "biosafety-cabinet-gloved-hands-white-lab-coat"
   thumbnail_url: "/assets/img/gallery/thumbs/p11.webp"
   caption: "At a biosafety cabinet, gloved hands, white lab coat."
   width: 534
   height: 611
 - url: "/assets/img/gallery/portraits/clinic-tablet-review.jpg"
+  slug: "laboratory-desk-checkered-shirt-microscope"
   thumbnail_url: "/assets/img/gallery/thumbs/p12.webp"
   caption: "At the laboratory desk, checkered shirt, beside the microscope."
   width: 1254
   height: 1254
 - url: "/assets/img/gallery/portraits/ambulance-heart-hands.jpg"
+  slug: "cocoa-clinic-ambulance-hands-forming-heart"
   thumbnail_url: "/assets/img/gallery/thumbs/p13.webp"
   caption: "Beside the Cocoa Clinic ambulance, hands forming a heart."
   width: 1448
   height: 1086
 - url: "/assets/img/gallery/portraits/medical-team-dispensing.jpg"
+  slug: "conference-participant-reviewing-epidemiological-data-screen"
   thumbnail_url: "/assets/img/gallery/thumbs/p14.webp"
   caption: "As a conference participant, reviewing epidemiological data on screen."
   width: 1536
   height: 1024
 - url: "/assets/img/gallery/portraits/cocobod-70-seated-portrait.jpg"
+  slug: "portrait-event-hall-blue-patterned-shirt"
   thumbnail_url: "/assets/img/gallery/thumbs/p16.webp"
   caption: "Portrait in an event hall, blue patterned shirt."
   width: 1122
   height: 1402
 - url: "/assets/img/gallery/portraits/cocobod-70-portrait-closeup.jpg"
+  slug: "outdoor-portrait-teal-patterned-shirt-green-shrubs"
   thumbnail_url: "/assets/img/gallery/thumbs/p17.webp"
   caption: "Outdoor portrait, teal patterned shirt, green shrubs behind him."
   width: 1254
   height: 1254
 - url: "/assets/img/gallery/portraits/venue-portrait-maroon-shirt.jpg"
+  slug: "portrait-mall-hallway-blue-shirt"
   thumbnail_url: "/assets/img/gallery/thumbs/p18.webp"
   caption: "Portrait in a mall hallway, blue shirt."
   width: 1122
   height: 1402
 - url: "/assets/img/gallery/portraits/hall-portrait-blue-pattern.jpg"
+  slug: "studio-portrait-seated-red-patterned-shirt"
   thumbnail_url: "/assets/img/gallery/thumbs/p19.webp"
   caption: "Studio portrait, seated, red patterned shirt."
   width: 1081
@@ -103,108 +120,129 @@
   contain: true
   same_photo_as_knowledge_panel: true
 - url: "/assets/img/gallery/portraits/outdoor-portrait-green-pattern.jpg"
+  slug: "laboratory-analyser-mint-green-shirt-reviewing-tablet"
   thumbnail_url: "/assets/img/gallery/thumbs/p20.webp"
   caption: "Beside a laboratory analyser, mint-green shirt, reviewing a tablet."
   width: 1448
   height: 1086
 - url: "/assets/img/gallery/portraits/street-portrait-blue-shirt.jpg"
+  slug: "portrait-residential-street-light-blue-shirt"
   thumbnail_url: "/assets/img/gallery/thumbs/p21.webp"
   caption: "Portrait on a residential street, light blue shirt."
   width: 1254
   height: 1254
 - url: "/assets/img/gallery/portraits/gate-portrait-blue-shirt.jpg"
+  slug: "portrait-home-display-cabinet-navy-checkered-shirt"
   thumbnail_url: "/assets/img/gallery/thumbs/p22.webp"
   caption: "Portrait at home, beside a display cabinet, navy checkered shirt."
   width: 1254
   height: 1254
 - url: "/assets/img/gallery/portraits/outdoor-portrait-blue-shirt-2.jpg"
+  slug: "studio-portrait-black-tuxedo-bow-tie"
   thumbnail_url: "/assets/img/gallery/thumbs/p23.webp"
   caption: "Studio portrait in a black tuxedo and bow tie."
   width: 1023
   height: 1537
   contain: true
 - url: "/assets/img/gallery/portraits/mall-hallway-portrait.jpg"
+  slug: "wall-mounted-map-cocoa-clinic-locations-ghana"
   thumbnail_url: "/assets/img/gallery/thumbs/p24.webp"
   caption: "Beside a wall-mounted map of Cocoa Clinic locations, Ghana COCOBOD 70th Anniversary shirt."
   width: 1023
   height: 1537
   contain: true
 - url: "/assets/img/gallery/portraits/wicker-chair-portrait.jpg"
+  slug: "portrait-office-hallway-lime-green-shirt"
   thumbnail_url: "/assets/img/gallery/thumbs/p25.webp"
   caption: "Portrait in an office hallway, lime-green shirt."
   width: 1230
   height: 1279
 - url: "/assets/img/gallery/portraits/living-room-portrait.jpg"
+  slug: "portrait-against-stone-wall-navy-patterned-shirt"
   thumbnail_url: "/assets/img/gallery/thumbs/p26.webp"
   caption: "Portrait against a stone wall, navy patterned shirt, phone in hand."
   width: 1254
   height: 1254
 - url: "/assets/img/knowledge-panel/commons/valentine-golden-ghanem-portrait-2.jpg"
+  slug: "seated-laboratory-bench-cocoa-clinic-lab-coat"
   thumbnail_url: "/assets/img/gallery/thumbs/p27.webp"
   caption: "Seated at a laboratory bench in a Cocoa Clinic lab coat, smiling beside a microscope."
   width: 1200
   height: 1800
 - url: "/assets/img/press/valentine-ghanem-wikimedia-profile.jpg"
+  slug: "head-shoulders-portrait-against-white-background-blue"
   thumbnail_url: "/assets/img/gallery/thumbs/p28.webp"
   caption: "Head-and-shoulders portrait against a white background, blue patterned shirt."
   width: 1200
   height: 1095
 - url: "/assets/img/knowledge-panel/commons/valentine-golden-ghanem-community-health.jpg"
+  slug: "standing-front-cocoa-clinic-ambulance-community-health"
   thumbnail_url: "/assets/img/gallery/thumbs/p29.webp"
   caption: "Standing in front of a Cocoa Clinic ambulance at a community health outreach, white T-shirt."
   width: 1200
   height: 894
 - url: "/assets/img/knowledge-panel/commons/valentine-golden-ghanem-conference-portrait.jpg"
+  slug: "seated-conference-participant-blue-patterned-shirt-participant"
   thumbnail_url: "/assets/img/gallery/thumbs/p31.webp"
   caption: "Seated as a conference participant, blue patterned shirt and participant badge."
   width: 1200
   height: 1200
 - url: "/assets/img/knowledge-panel/commons/valentine-golden-ghanem-lab-portrait.jpg"
+  slug: "white-lab-coat-laboratory-workstation-microscope-monitor"
   thumbnail_url: "/assets/img/gallery/thumbs/p32.webp"
   caption: "In a white lab coat at a laboratory workstation, beside a microscope and monitor."
   width: 1200
   height: 1200
 - url: "/assets/img/knowledge-panel/commons/valentine-golden-ghanem-workstation.jpg"
+  slug: "smiling-cocoa-clinic-lab-coat-writing-laboratory"
   thumbnail_url: "/assets/img/gallery/thumbs/p33.webp"
   caption: "Smiling in a Cocoa Clinic lab coat, writing at a laboratory bench beside a microscope."
   width: 1280
   height: 1920
 - url: "/assets/img/knowledge-panel/commons/valentine-golden-ghanem-laboratory-workstation.jpg"
+  slug: "cocoa-clinic-lab-coat-yellow-tie-microscope"
   thumbnail_url: "/assets/img/gallery/thumbs/p34.webp"
   caption: "In a Cocoa Clinic lab coat and yellow tie at a microscope bench."
   width: 1200
   height: 1200
 - url: "/assets/img/knowledge-panel/press/valentine-golden-ghanem-navy-suit-portrait.jpg"
+  slug: "studio-portrait-navy-double-breasted-suit-patterned"
   thumbnail_url: "/assets/img/gallery/thumbs/p35.webp"
   caption: "Studio portrait, navy double-breasted suit and patterned tie."
   width: 1200
   height: 2098
 - url: "/assets/img/knowledge-panel/press/valentine-golden-ghanem-green-shirt-portrait.jpg"
+  slug: "portrait-cafe-setting-sage-green-shirt"
   thumbnail_url: "/assets/img/gallery/thumbs/p36.webp"
   caption: "Portrait in a cafe setting, sage green shirt."
   width: 1200
   height: 1679
 - url: "/assets/img/knowledge-panel/press/valentine-golden-ghanem-lavender-shirt-portrait.jpg"
+  slug: "portrait-outdoors-glass-storefront-lavender-patterned-shirt"
   thumbnail_url: "/assets/img/gallery/thumbs/p37.webp"
   caption: "Portrait outdoors by a glass storefront, lavender patterned shirt."
   width: 1200
   height: 2649
 - url: "/assets/img/gallery/portraits/blue-suit-outdoor-portrait-2026.jpg"
+  slug: "outdoor-portrait-blue-double-breasted-suit-tie"
   thumbnail_url: "/assets/img/gallery/thumbs/p38.webp"
   caption: "Outdoor portrait in a blue double-breasted suit and tie, October 2026."
   width: 1440
   height: 1919
 - url: "/assets/img/gallery/portraits/uel-graduation-gown-riverside-2026.jpg"
+  slug: "university-east-london-graduation-gown-water-docklands"
   thumbnail_url: "/assets/img/gallery/thumbs/p39.webp"
   caption: "In University of East London graduation gown beside the water at the Docklands campus, MSc Data Science graduation, 2026."
   width: 1440
   height: 1440
 - url: "/assets/img/gallery/portraits/uel-graduation-students-union-2026.jpg"
+  slug: "dark-suit-outside-university-east-london-students"
   thumbnail_url: "/assets/img/gallery/thumbs/p40.webp"
   caption: "In a dark suit outside the University of East London Students' Union, graduation day, 2026."
   width: 1440
   height: 1440
 - url: "/assets/img/gallery/portraits/uel-graduation-studio-portrait-2026.jpg"
+  slug: "official-graduation-portrait-university-east-london-gown"
   thumbnail_url: "/assets/img/gallery/thumbs/p41.webp"
   caption: "Official graduation portrait in University of East London gown and cap, holding his MSc Data Science scroll, 2026."
   width: 1440

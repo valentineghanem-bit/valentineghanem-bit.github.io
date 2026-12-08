@@ -1,0 +1,62 @@
+{%- comment -%}
+Landing page for one gallery photograph. The page's front matter names the
+data set (photo_set) and the photo's stable slug (photo_slug); every visible
+detail is read from _data so captions stay in one place.
+{%- endcomment -%}
+{%- assign photos = site.data[page.photo_set] -%}
+{%- assign photo = photos | where: "slug", page.photo_slug | first -%}
+{%- assign photo_total = photos | size -%}
+{%- for p in photos -%}{%- if p.slug == page.photo_slug -%}{%- assign photo_index = forloop.index -%}{%- assign prev_i = forloop.index0 | minus: 1 -%}{%- assign next_i = forloop.index0 | plus: 1 -%}{%- endif -%}{%- endfor -%}
+{%- if prev_i < 0 -%}{%- assign prev_i = photo_total | minus: 1 -%}{%- endif -%}
+{%- if next_i >= photo_total -%}{%- assign next_i = 0 -%}{%- endif -%}
+{%- assign prev_photo = photos[prev_i] -%}
+{%- assign next_photo = photos[next_i] -%}
+{%- assign kp = site.data.images | where: "content_url", photo.url | first -%}
+{%- if page.photo_set == "gallery_portraits" -%}{%- assign set_name = "Professional portraits" -%}{%- assign set_noun = "portrait" -%}{%- else -%}{%- assign set_name = "Field photographs" -%}{%- assign set_noun = "field photograph" -%}{%- endif -%}
+{% include nav-v3.html %}
+<main class="video-watch photo-page" id="main-content">
+  <article class="video-watch__shell">
+    <nav class="video-watch__breadcrumb" aria-label="Breadcrumb"><a href="{{ '/' | relative_url }}">Home</a> / <a href="{{ '/gallery/' | relative_url }}">Gallery</a> / {{ set_name }}</nav>
+    <header class="video-watch__header photo-page__header">
+      <p class="video-watch__eyebrow">{{ set_name }} / {{ photo_index }} of {{ photo_total }}</p>
+      <h1>{{ photo.caption | append: "|" | replace: ".|", "" | remove: "|" }}</h1>
+      <p>Valentine Golden Ghanem, Ghanaian epidemiologist and medical laboratory scientist.</p>
+    </header>
+    <figure class="photo-page__figure">
+      <img src="{{ photo.url | relative_url }}"
+           alt="Valentine Golden Ghanem: {{ photo.caption | escape }}"
+           width="{{ photo.width }}" height="{{ photo.height }}"
+           style="--pw: {{ photo.width }}; --ph: {{ photo.height }};"
+           fetchpriority="high" decoding="async">
+      <figcaption>{{ photo.caption }} Photograph of Valentine Golden Ghanem.</figcaption>
+    </figure>
+    <section class="video-watch__record" aria-labelledby="photo-record-title">
+      <div>
+        <h2 id="photo-record-title">About this photograph</h2>
+        <p>This {{ set_noun }} is part of the photographic archive of Valentine Golden Ghanem, Principal Biomedical Scientist at Cocoa Clinic, Accra.</p>
+        {%- if kp and kp.source_type != "press" %}
+        <p>Dedicated to the public domain under <a href="https://creativecommons.org/publicdomain/zero/1.0/" rel="license">CC0 1.0</a>. Credit is appreciated: Valentine Golden Ghanem.</p>
+        {%- else %}
+        <p>&copy; {{ 'now' | date: '%Y' }} Valentine Golden Ghanem. For reuse, see <a href="{{ '/gallery/#image-licensing' | relative_url }}">image licensing</a>.</p>
+        {%- endif %}
+        <p><a href="{{ photo.url | relative_url }}" type="image/jpeg">Open the full-size image</a> &middot; <a href="{{ '/gallery/' | relative_url }}">Back to the gallery</a></p>
+      </div>
+      <dl class="video-watch__facts">
+        <div><dt>Subject</dt><dd>Valentine Golden Ghanem</dd></div>
+        <div><dt>Collection</dt><dd>{{ set_name }}</dd></div>
+        <div><dt>Dimensions</dt><dd>{{ photo.width }} &times; {{ photo.height }} px, JPEG</dd></div>
+      </dl>
+    </section>
+    <nav class="photo-page__pager" aria-label="More photographs">
+      <a href="{{ '/gallery/photos/' | append: prev_photo.slug | append: '/' | relative_url }}" rel="prev">
+        <img src="{{ prev_photo.thumbnail_url | relative_url }}" alt="" width="72" height="72" loading="lazy" decoding="async">
+        <span><small>Previous</small>{{ prev_photo.caption }}</span>
+      </a>
+      <a href="{{ '/gallery/photos/' | append: next_photo.slug | append: '/' | relative_url }}" rel="next">
+        <img src="{{ next_photo.thumbnail_url | relative_url }}" alt="" width="72" height="72" loading="lazy" decoding="async">
+        <span><small>Next</small>{{ next_photo.caption }}</span>
+      </a>
+    </nav>
+  </article>
+</main>
+{% include footer-v3.html %}

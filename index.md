@@ -629,8 +629,8 @@ real _data/*.yml files, not the reference template's fabricated arrays. {%- endc
 
 {% assign operation_lead = site.data.gallery_portraits[2] %}
 {% assign operation_lis = site.data.gallery_portraits[4] %}
-{% assign operation_biosafety = site.data.gallery_portraits[10] %}
-{% assign operation_data = site.data.gallery_portraits[13] %}
+{% assign operation_biosafety = site.data.gallery_portraits[9] %}
+{% assign operation_data = site.data.gallery_portraits[12] %}
 <section id="gallery" class="home-operations-section py-32 px-6 border-t" data-nav-marker="06" data-nav-label="Fieldwork" data-nav-colour="#22D3EE">
   <div class="max-w-[1600px] mx-auto">
     <header class="home-section-heading home-section-heading--split reveal">
@@ -682,6 +682,12 @@ real _data/*.yml files, not the reference template's fabricated arrays. {%- endc
         <span><b>04</b><strong>Epidemiological data review</strong><small>{{ operation_data.caption }}</small></span>
       </button>
     </div>
+    <p class="operations-photo-pages">Photo pages:
+      {%- assign operation_set = "" | split: "," | push: operation_lead | push: operation_biosafety | push: operation_lis | push: operation_data %}
+      {%- for op in operation_set %}
+      <a href="{{ '/gallery/photos/' | append: op.slug | append: '/' | relative_url }}">{{ op.caption | append: "|" | replace: ".|", "" | remove: "|" }}</a>{% unless forloop.last %} &middot;{% endunless %}
+      {%- endfor %}
+    </p>
   </div>
 </section>
 

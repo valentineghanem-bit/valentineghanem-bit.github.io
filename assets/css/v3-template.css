@@ -3852,6 +3852,18 @@ html[data-v2-theme="dark"] .v3-scope .geo-timeline__year::before, html[data-v2-t
   gap: 14px;
   margin-top: 14px;
 }
+.v3-scope .operations-photo-pages {
+  margin-top: 16px;
+  color: #64748B;
+  font-size: 0.8rem;
+  line-height: 1.9;
+}
+.v3-scope .operations-photo-pages a {
+  color: #0E7490;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.v3-scope .operations-photo-pages a:focus-visible { outline: 2px solid #7c3aed; outline-offset: 2px; }
 .v3-scope .operations-strip > button {
   display: grid;
   grid-template-columns: minmax(120px, 0.75fr) minmax(0, 1fr);

@@ -1,0 +1,102 @@
+/* Single-photo landing pages (/gallery/photos/<slug>/). Builds on video-watch.css. */
+.photo-page__header h1 {
+  font-size: clamp(1.75rem, 4vw, 3rem);
+  line-height: 1.1;
+}
+
+.photo-page__figure {
+  margin: 0;
+  display: grid;
+  justify-items: center;
+  gap: 16px;
+}
+
+/* The photo keeps its own proportions and never exceeds the viewport height. */
+.photo-page__figure img {
+  display: block;
+  aspect-ratio: var(--pw) / var(--ph);
+  width: min(100%, calc(var(--pw) * 1px), calc(82vh * var(--pw) / var(--ph)));
+  height: auto;
+  border: 1px solid #334155;
+  border-radius: 8px;
+  background: #020617;
+}
+
+.photo-page__figure figcaption {
+  max-width: 72ch;
+  color: #94a3b8;
+  font-size: 0.875rem;
+  line-height: 1.6;
+  text-align: center;
+}
+
+.photo-page__pager {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  margin-top: 48px;
+  padding-top: 24px;
+  border-top: 1px solid #334155;
+}
+
+.photo-page__pager a {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  min-height: 88px;
+  padding: 8px;
+  border: 1px solid #334155;
+  border-radius: 8px;
+  color: #e2e8f0;
+  text-decoration: none;
+  transition: border-color 160ms ease, background-color 160ms ease;
+}
+
+.photo-page__pager a[rel="next"] {
+  flex-direction: row-reverse;
+  text-align: right;
+}
+
+.photo-page__pager a:hover {
+  border-color: #63d2ff;
+  background: rgba(99, 210, 255, 0.06);
+}
+
+.photo-page__pager a:focus-visible {
+  outline: 2px solid #7c3aed;
+  outline-offset: 2px;
+}
+
+.photo-page__pager img {
+  flex: none;
+  width: 72px;
+  height: 72px;
+  object-fit: cover;
+  border-radius: 4px;
+}
+
+.photo-page__pager small {
+  display: block;
+  margin-bottom: 4px;
+  color: #a78bfa;
+  font-family: "Fira Code", monospace;
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+@media (max-width: 760px) {
+  .photo-page__pager {
+    grid-template-columns: 1fr;
+  }
+
+  .photo-page__figure img {
+    width: min(100%, calc(var(--pw) * 1px), calc(78vh * var(--pw) / var(--ph)));
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .photo-page__pager a {
+    transition: none;
+  }
+}
