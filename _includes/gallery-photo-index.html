@@ -11,7 +11,7 @@ Params: photos (array), label (string), noun (string, plural).
     {%- for p in include.photos %}
     <li>
       <a href="{{ '/gallery/photos/' | append: p.slug | append: '/' | relative_url }}">
-        <img src="{{ p.thumbnail_url | relative_url }}" alt="" width="56" height="56" loading="lazy" decoding="async">
+        <img src="{{ p.thumbnail_url | relative_url }}" alt="Valentine Golden Ghanem: {{ p.alt | default: p.caption | escape }}" width="56" height="56" loading="lazy" decoding="async">
         <span>Valentine Golden Ghanem &mdash; {{ p.caption }}{% if p.width and p.height %}<small>Full size, {{ p.width }} &times; {{ p.height }} px</small>{% endif %}</span>
       </a>
     </li>

@@ -92,7 +92,7 @@
       <div class="event-media__video{% if event.video_landscape %} event-media__video--landscape{% endif %}">
         {% if event.watch_url %}
         <a class="event-media__video-link" href="{{ event.watch_url | relative_url }}" aria-label="Watch {{ event.title | escape }} video">
-          {% if event.photos.first.url %}<img src="{{ event.photos.first.url | relative_url }}" alt="" loading="lazy">{% endif %}
+          {% if event.photos.first.url %}<img src="{{ event.photos.first.url | relative_url }}" alt="Video still, Valentine Golden Ghanem: {{ event.photos.first.alt | default: event.photos.first.caption | default: event.title | escape }}" loading="lazy">{% endif %}
           <span><i class="fa-solid fa-circle-play" aria-hidden="true"></i> Watch video record</span>
         </a>
         {% endif %}

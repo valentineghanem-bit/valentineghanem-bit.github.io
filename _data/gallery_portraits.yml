@@ -240,3 +240,33 @@
   caption: "Official graduation portrait in University of East London gown and cap, holding his MSc Data Science scroll, 2026."
   width: 1440
   height: 1440
+- url: "/assets/img/gallery/portraits/uel-graduation-gown-students-union-2026.jpg"
+  slug: "graduation-gown-outside-university-east-london-students-union"
+  thumbnail_url: "/assets/img/gallery/thumbs/p42.webp"
+  caption: "In graduation gown outside the University of East London Students' Union, Docklands campus, 2026."
+  width: 1200
+  height: 1600
+- url: "/assets/img/gallery/portraits/uel-graduation-riverside-railing-2026.jpg"
+  slug: "graduation-gown-cap-riverside-railing-docklands-campus"
+  thumbnail_url: "/assets/img/gallery/thumbs/p43.webp"
+  caption: "Leaning on the riverside railing in University of East London graduation gown and cap, Docklands campus, 2026."
+  width: 1200
+  height: 1600
+- url: "/assets/img/gallery/portraits/uel-graduation-riverside-with-guest-2026.jpg"
+  slug: "graduation-gown-guest-docklands-riverside-2026"
+  thumbnail_url: "/assets/img/gallery/thumbs/p44.webp"
+  caption: "In graduation gown and cap with a guest on the Docklands riverside, University of East London graduation day, 2026."
+  width: 1200
+  height: 1600
+- url: "/assets/img/gallery/portraits/uel-graduation-studio-with-guest-2026.jpg"
+  slug: "studio-graduation-portrait-with-guest-university-east-london"
+  thumbnail_url: "/assets/img/gallery/thumbs/p45.webp"
+  caption: "Studio graduation portrait with a guest, University of East London MSc Data Science graduation, 2026."
+  width: 842
+  height: 1264
+- url: "/assets/img/gallery/portraits/uel-graduation-studio-with-guest-scroll-2026.jpg"
+  slug: "studio-graduation-portrait-guest-holding-scroll-2026"
+  thumbnail_url: "/assets/img/gallery/thumbs/p46.webp"
+  caption: "Studio graduation portrait with a guest, holding the MSc Data Science scroll, 2026."
+  width: 842
+  height: 1264

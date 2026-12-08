@@ -49,11 +49,11 @@ detail is read from _data so captions stay in one place.
     </section>
     <nav class="photo-page__pager" aria-label="More photographs">
       <a href="{{ '/gallery/photos/' | append: prev_photo.slug | append: '/' | relative_url }}" rel="prev">
-        <img src="{{ prev_photo.thumbnail_url | relative_url }}" alt="" width="72" height="72" loading="lazy" decoding="async">
+        <img src="{{ prev_photo.thumbnail_url | relative_url }}" alt="Previous photograph of Valentine Golden Ghanem: {{ prev_photo.alt | default: prev_photo.caption | escape }}" width="72" height="72" loading="lazy" decoding="async">
         <span><small>Previous</small>{{ prev_photo.caption }}</span>
       </a>
       <a href="{{ '/gallery/photos/' | append: next_photo.slug | append: '/' | relative_url }}" rel="next">
-        <img src="{{ next_photo.thumbnail_url | relative_url }}" alt="" width="72" height="72" loading="lazy" decoding="async">
+        <img src="{{ next_photo.thumbnail_url | relative_url }}" alt="Next photograph of Valentine Golden Ghanem: {{ next_photo.alt | default: next_photo.caption | escape }}" width="72" height="72" loading="lazy" decoding="async">
         <span><small>Next</small>{{ next_photo.caption }}</span>
       </a>
     </nav>
