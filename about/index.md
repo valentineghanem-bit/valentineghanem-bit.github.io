@@ -4,7 +4,7 @@ permalink: /about/
 jsonld: about
 title: "Biography — Valentine Golden Ghanem"
 browser_title: "Valentine Golden Ghanem | Biography"
-description: "Valentine Golden Ghanem (Valentine Ghanem) is an Accra-based Ghanaian epidemiologist and medical laboratory scientist working in public-health research."
+description: "Valentine Golden Ghanem (Valentine Ghanem) is an Accra-based Ghanaian Epidemiologist and Medical Laboratory Scientist working in public-health research."
 social_image: "/assets/img/knowledge-panel/valentine-golden-ghanem-official-portrait.jpg"
 social_image_width: 1200
 social_image_height: 1200
@@ -67,7 +67,7 @@ extra_js: ["about-fx.js"]
       </header>
       <div class="about-biography__copy reveal">
         <h3 class="about-biography__subheading">Professional Profile</h3>
-        <p>Valentine Golden Ghanem was born in Accra, Ghana, on 25 April 1987. He is a Ghanaian epidemiologist and medical laboratory scientist whose work spans clinical laboratory science, epidemiology, data science and health-systems research. As Principal Biomedical Scientist at Cocoa Clinic, Ghana Cocoa Board, in Accra, he connects quality-assured diagnostic services and laboratory quality management with evidence-informed improvements in healthcare.</p>
+        <p>Valentine Golden Ghanem was born in Accra, Ghana, on 25 April 1987. He is a Ghanaian Epidemiologist and Medical Laboratory Scientist whose work spans clinical laboratory science, epidemiology, data science and health-systems research. As Principal Biomedical Scientist at Cocoa Clinic, Ghana Cocoa Board, in Accra, he connects quality-assured diagnostic services and laboratory quality management with evidence-informed improvements in healthcare.</p>
         <h3 class="about-biography__subheading">Education and Current Legal Studies</h3>
         <p>Valentine holds a Bachelor of Science in Medical Laboratory Science from the University of Ghana (2013), an MSc in Public Health with Merit from the University of Suffolk, and an MSc in Data Science with Distinction from the University of East London, where recordings of his <a href="{{ '/videos/uel-graduation-2026/' | relative_url }}">2026 graduation</a> and <a href="{{ '/videos/uel-graduation-ceremony-2026/' | relative_url }}">graduation ceremony</a> are on his <a href="{{ '/videos/' | relative_url }}">Videos</a> page. He is pursuing a Master of Laws (LLM) in International Law at Liverpool John Moores University. The LLM is in progress; his research examines pathogen-data sovereignty, One Health surveillance and international health-security law, with attention to Ghana’s and other countries’ responsibilities in global pathogen-data governance.</p>
         <h3 class="about-biography__subheading">Research Focus and Publications</h3>
