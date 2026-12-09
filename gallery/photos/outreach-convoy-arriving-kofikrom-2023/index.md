@@ -3,7 +3,7 @@ layout: v3
 permalink: /gallery/photos/outreach-convoy-arriving-kofikrom-2023/
 title: "Outreach convoy arriving at Kofikrom, 2023"
 browser_title: "Valentine Golden Ghanem: Outreach convoy arriving at Kofikrom, 2023"
-description: "Valentine Golden Ghanem, Ghanaian epidemiologist and medical laboratory scientist: Outreach convoy arriving at Kofikrom, 2023."
+description: "Valentine Golden Ghanem, Ghanaian Epidemiologist and Medical Laboratory Scientist: Outreach convoy arriving at Kofikrom, 2023."
 jsonld: photo
 photo_set: gallery_photos
 photo_slug: outreach-convoy-arriving-kofikrom-2023

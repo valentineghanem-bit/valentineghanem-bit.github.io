@@ -3,7 +3,7 @@ layout: v3
 permalink: /gallery/photos/cocoa-clinic-ambulance-hands-forming-heart/
 title: "Beside the Cocoa Clinic ambulance, hands forming a heart"
 browser_title: "Valentine Golden Ghanem: Beside the Cocoa Clinic ambulance"
-description: "Valentine Golden Ghanem, Ghanaian epidemiologist and medical laboratory scientist: Beside the Cocoa Clinic ambulance, hands forming a heart."
+description: "Valentine Golden Ghanem, Ghanaian Epidemiologist and Medical Laboratory Scientist: Beside the Cocoa Clinic ambulance, hands forming a heart."
 jsonld: photo
 photo_set: gallery_portraits
 photo_slug: cocoa-clinic-ambulance-hands-forming-heart

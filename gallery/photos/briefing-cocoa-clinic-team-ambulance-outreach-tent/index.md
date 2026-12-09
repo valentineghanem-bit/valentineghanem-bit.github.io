@@ -3,7 +3,7 @@ layout: v3
 permalink: /gallery/photos/briefing-cocoa-clinic-team-ambulance-outreach-tent/
 title: "Briefing the Cocoa Clinic team beside the ambulance at an outreach tent"
 browser_title: "Valentine Golden Ghanem: Briefing the Cocoa Clinic outreach team"
-description: "Valentine Golden Ghanem, Ghanaian epidemiologist and medical laboratory scientist: Briefing the Cocoa Clinic team beside the ambulance at an outreach tent."
+description: "Valentine Golden Ghanem, Ghanaian Epidemiologist and Medical Laboratory Scientist: Briefing the Cocoa Clinic team beside the ambulance at an outreach tent."
 jsonld: photo
 photo_set: gallery_portraits
 photo_slug: briefing-cocoa-clinic-team-ambulance-outreach-tent

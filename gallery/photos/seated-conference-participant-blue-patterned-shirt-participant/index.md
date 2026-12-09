@@ -3,7 +3,7 @@ layout: v3
 permalink: /gallery/photos/seated-conference-participant-blue-patterned-shirt-participant/
 title: "Seated as a conference participant, blue patterned shirt and participant badge"
 browser_title: "Valentine Golden Ghanem: Seated as a conference participant"
-description: "Valentine Golden Ghanem, Ghanaian epidemiologist and medical laboratory scientist: Seated as a conference participant, blue patterned shirt and participant badge."
+description: "Valentine Golden Ghanem, Ghanaian Epidemiologist and Medical Laboratory Scientist: Seated as a conference participant, blue patterned shirt and participant badge."
 jsonld: photo
 photo_set: gallery_portraits
 photo_slug: seated-conference-participant-blue-patterned-shirt-participant

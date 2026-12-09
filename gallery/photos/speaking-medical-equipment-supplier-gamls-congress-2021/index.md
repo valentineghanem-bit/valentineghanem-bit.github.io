@@ -3,7 +3,7 @@ layout: v3
 permalink: /gallery/photos/speaking-medical-equipment-supplier-gamls-congress-2021/
 title: "Speaking with a medical-equipment supplier, GAMLS Congress 2021"
 browser_title: "Valentine Golden Ghanem: Speaking with a medical-equipment supplier"
-description: "Valentine Golden Ghanem, Ghanaian epidemiologist and medical laboratory scientist: Speaking with a medical-equipment supplier, GAMLS Congress 2021."
+description: "Valentine Golden Ghanem, Ghanaian Epidemiologist and Medical Laboratory Scientist: Speaking with a medical-equipment supplier, GAMLS Congress 2021."
 jsonld: photo
 photo_set: gallery_photos
 photo_slug: speaking-medical-equipment-supplier-gamls-congress-2021

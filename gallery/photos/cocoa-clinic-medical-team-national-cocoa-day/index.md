@@ -3,7 +3,7 @@ layout: v3
 permalink: /gallery/photos/cocoa-clinic-medical-team-national-cocoa-day/
 title: "Cocoa Clinic medical team, National Cocoa Day, 2018"
 browser_title: "Valentine Golden Ghanem: Cocoa Clinic medical team, National Cocoa Day"
-description: "Valentine Golden Ghanem, Ghanaian epidemiologist and medical laboratory scientist: Cocoa Clinic medical team, National Cocoa Day, 2018."
+description: "Valentine Golden Ghanem, Ghanaian Epidemiologist and Medical Laboratory Scientist: Cocoa Clinic medical team, National Cocoa Day, 2018."
 jsonld: photo
 photo_set: gallery_photos
 photo_slug: cocoa-clinic-medical-team-national-cocoa-day

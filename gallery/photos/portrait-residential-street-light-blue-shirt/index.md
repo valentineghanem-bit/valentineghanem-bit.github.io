@@ -3,7 +3,7 @@ layout: v3
 permalink: /gallery/photos/portrait-residential-street-light-blue-shirt/
 title: "Portrait on a residential street, light blue shirt"
 browser_title: "Valentine Golden Ghanem: Portrait on a residential street"
-description: "Valentine Golden Ghanem, Ghanaian epidemiologist and medical laboratory scientist: Portrait on a residential street, light blue shirt."
+description: "Valentine Golden Ghanem, Ghanaian Epidemiologist and Medical Laboratory Scientist: Portrait on a residential street, light blue shirt."
 jsonld: photo
 photo_set: gallery_portraits
 photo_slug: portrait-residential-street-light-blue-shirt

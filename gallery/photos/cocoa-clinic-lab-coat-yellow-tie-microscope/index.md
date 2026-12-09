@@ -3,7 +3,7 @@ layout: v3
 permalink: /gallery/photos/cocoa-clinic-lab-coat-yellow-tie-microscope/
 title: "In a Cocoa Clinic lab coat and yellow tie at a microscope bench"
 browser_title: "Valentine Golden Ghanem: Cocoa Clinic lab coat at a microscope bench"
-description: "Valentine Golden Ghanem, Ghanaian epidemiologist and medical laboratory scientist: In a Cocoa Clinic lab coat and yellow tie at a microscope bench."
+description: "Valentine Golden Ghanem, Ghanaian Epidemiologist and Medical Laboratory Scientist: In a Cocoa Clinic lab coat and yellow tie at a microscope bench."
 jsonld: photo
 photo_set: gallery_portraits
 photo_slug: cocoa-clinic-lab-coat-yellow-tie-microscope

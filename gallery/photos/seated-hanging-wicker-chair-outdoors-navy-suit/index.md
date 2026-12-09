@@ -3,7 +3,7 @@ layout: v3
 permalink: /gallery/photos/seated-hanging-wicker-chair-outdoors-navy-suit/
 title: "Seated in a hanging wicker chair outdoors, navy suit, holding a magazine"
 browser_title: "Valentine Golden Ghanem: Seated in a wicker chair, navy suit"
-description: "Valentine Golden Ghanem, Ghanaian epidemiologist and medical laboratory scientist: Seated in a hanging wicker chair outdoors, navy suit, holding a magazine."
+description: "Valentine Golden Ghanem, Ghanaian Epidemiologist and Medical Laboratory Scientist: Seated in a hanging wicker chair outdoors, navy suit, holding a magazine."
 jsonld: photo
 photo_set: gallery_portraits
 photo_slug: seated-hanging-wicker-chair-outdoors-navy-suit

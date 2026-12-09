@@ -3,7 +3,7 @@ layout: v3
 permalink: /gallery/photos/national-tb-control-training-accra-2020/
 title: "National TB Control training, Accra, 2020"
 browser_title: "Valentine Golden Ghanem: National TB Control training, Accra, 2020"
-description: "Valentine Golden Ghanem, Ghanaian epidemiologist and medical laboratory scientist: National TB Control training, Accra, 2020."
+description: "Valentine Golden Ghanem, Ghanaian Epidemiologist and Medical Laboratory Scientist: National TB Control training, Accra, 2020."
 jsonld: photo
 photo_set: gallery_photos
 photo_slug: national-tb-control-training-accra-2020

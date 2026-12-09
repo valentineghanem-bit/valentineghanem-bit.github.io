@@ -3,7 +3,7 @@ layout: v3
 permalink: /gallery/photos/studio-portrait-navy-double-breasted-suit-patterned/
 title: "Studio portrait, navy double-breasted suit and patterned tie"
 browser_title: "Valentine Golden Ghanem: Studio portrait, navy double-breasted suit"
-description: "Valentine Golden Ghanem, Ghanaian epidemiologist and medical laboratory scientist: Studio portrait, navy double-breasted suit and patterned tie."
+description: "Valentine Golden Ghanem, Ghanaian Epidemiologist and Medical Laboratory Scientist: Studio portrait, navy double-breasted suit and patterned tie."
 jsonld: photo
 photo_set: gallery_portraits
 photo_slug: studio-portrait-navy-double-breasted-suit-patterned

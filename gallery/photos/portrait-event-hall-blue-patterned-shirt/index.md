@@ -3,7 +3,7 @@ layout: v3
 permalink: /gallery/photos/portrait-event-hall-blue-patterned-shirt/
 title: "Portrait in an event hall, blue patterned shirt"
 browser_title: "Valentine Golden Ghanem: Portrait in an event hall, blue patterned shirt"
-description: "Valentine Golden Ghanem, Ghanaian epidemiologist and medical laboratory scientist: Portrait in an event hall, blue patterned shirt."
+description: "Valentine Golden Ghanem, Ghanaian Epidemiologist and Medical Laboratory Scientist: Portrait in an event hall, blue patterned shirt."
 jsonld: photo
 photo_set: gallery_portraits
 photo_slug: portrait-event-hall-blue-patterned-shirt

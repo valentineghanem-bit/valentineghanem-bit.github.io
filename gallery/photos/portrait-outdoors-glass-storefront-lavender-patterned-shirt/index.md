@@ -3,7 +3,7 @@ layout: v3
 permalink: /gallery/photos/portrait-outdoors-glass-storefront-lavender-patterned-shirt/
 title: "Portrait outdoors by a glass storefront, lavender patterned shirt"
 browser_title: "Valentine Golden Ghanem: Portrait outdoors by a glass storefront"
-description: "Valentine Golden Ghanem, Ghanaian epidemiologist and medical laboratory scientist: Portrait outdoors by a glass storefront, lavender patterned shirt."
+description: "Valentine Golden Ghanem, Ghanaian Epidemiologist and Medical Laboratory Scientist: Portrait outdoors by a glass storefront, lavender patterned shirt."
 jsonld: photo
 photo_set: gallery_portraits
 photo_slug: portrait-outdoors-glass-storefront-lavender-patterned-shirt

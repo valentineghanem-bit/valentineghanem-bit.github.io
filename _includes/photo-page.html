@@ -20,7 +20,7 @@ detail is read from _data so captions stay in one place.
     <header class="video-watch__header photo-page__header">
       <p class="video-watch__eyebrow">{{ set_name }} / {{ photo_index }} of {{ photo_total }}</p>
       <h1>{{ photo.caption | append: "|" | replace: ".|", "" | remove: "|" }}</h1>
-      <p>Valentine Golden Ghanem, Ghanaian epidemiologist and medical laboratory scientist.</p>
+      <p>Valentine Golden Ghanem, Ghanaian Epidemiologist and Medical Laboratory Scientist.</p>
     </header>
     <figure class="photo-page__figure">
       <img src="{{ photo.url | relative_url }}"

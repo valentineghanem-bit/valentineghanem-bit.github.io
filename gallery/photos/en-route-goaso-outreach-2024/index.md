@@ -3,7 +3,7 @@ layout: v3
 permalink: /gallery/photos/en-route-goaso-outreach-2024/
 title: "En route to the Goaso outreach, 2024"
 browser_title: "Valentine Golden Ghanem: En route to the Goaso outreach, 2024"
-description: "Valentine Golden Ghanem, Ghanaian epidemiologist and medical laboratory scientist: En route to the Goaso outreach, 2024."
+description: "Valentine Golden Ghanem, Ghanaian Epidemiologist and Medical Laboratory Scientist: En route to the Goaso outreach, 2024."
 jsonld: photo
 photo_set: gallery_photos
 photo_slug: en-route-goaso-outreach-2024

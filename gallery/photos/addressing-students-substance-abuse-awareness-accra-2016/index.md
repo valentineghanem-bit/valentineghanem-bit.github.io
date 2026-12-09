@@ -3,7 +3,7 @@ layout: v3
 permalink: /gallery/photos/addressing-students-substance-abuse-awareness-accra-2016/
 title: "Addressing students on substance-abuse awareness, Accra, 2016"
 browser_title: "Valentine Golden Ghanem: Substance-abuse awareness talk, Accra 2016"
-description: "Valentine Golden Ghanem, Ghanaian epidemiologist and medical laboratory scientist: Addressing students on substance-abuse awareness, Accra, 2016."
+description: "Valentine Golden Ghanem, Ghanaian Epidemiologist and Medical Laboratory Scientist: Addressing students on substance-abuse awareness, Accra, 2016."
 jsonld: photo
 photo_set: gallery_photos
 photo_slug: addressing-students-substance-abuse-awareness-accra-2016

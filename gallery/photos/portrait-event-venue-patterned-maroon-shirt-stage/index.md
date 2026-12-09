@@ -3,7 +3,7 @@ layout: v3
 permalink: /gallery/photos/portrait-event-venue-patterned-maroon-shirt-stage/
 title: "Portrait at an event venue, patterned maroon shirt, stage screens behind him"
 browser_title: "Valentine Golden Ghanem: Portrait at an event venue"
-description: "Valentine Golden Ghanem, Ghanaian epidemiologist and medical laboratory scientist: Portrait at an event venue, patterned maroon shirt, stage screens behind him."
+description: "Valentine Golden Ghanem, Ghanaian Epidemiologist and Medical Laboratory Scientist: Portrait at an event venue, patterned maroon shirt, stage screens behind him."
 jsonld: photo
 photo_set: gallery_portraits
 photo_slug: portrait-event-venue-patterned-maroon-shirt-stage

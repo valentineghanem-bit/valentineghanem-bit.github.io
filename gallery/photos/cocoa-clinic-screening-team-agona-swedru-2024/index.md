@@ -3,7 +3,7 @@ layout: v3
 permalink: /gallery/photos/cocoa-clinic-screening-team-agona-swedru-2024/
 title: "Cocoa Clinic screening team, Agona Swedru, 2024"
 browser_title: "Valentine Golden Ghanem: Cocoa Clinic screening team, Agona Swedru, 2024"
-description: "Valentine Golden Ghanem, Ghanaian epidemiologist and medical laboratory scientist: Cocoa Clinic screening team, Agona Swedru, 2024."
+description: "Valentine Golden Ghanem, Ghanaian Epidemiologist and Medical Laboratory Scientist: Cocoa Clinic screening team, Agona Swedru, 2024."
 jsonld: photo
 photo_set: gallery_photos
 photo_slug: cocoa-clinic-screening-team-agona-swedru-2024
