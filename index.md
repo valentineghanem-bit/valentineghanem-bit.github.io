@@ -170,7 +170,7 @@ real _data/*.yml files, not the reference template's fabricated arrays. {%- endc
       <p class="home-hero__role home-hero__identity-label mb-4 break-words" aria-hidden="true">
         <span data-typed-text data-words="{{ site.data.profile.job_titles | jsonify | escape }}"></span><span class="typed-cursor"></span>
       </p>
-      <span class="sr-only">Principal Biomedical Scientist, epidemiologist and public health researcher</span>
+      <span class="sr-only">Principal Biomedical Scientist, Epidemiologist and Public Health Researcher</span>
 
       <h1 class="home-hero__title text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-black font-heading tracking-tight leading-[1.05] mb-6 text-white max-w-full">
         I use laboratory and field data to <br class="hidden sm:inline">
@@ -210,7 +210,7 @@ real _data/*.yml files, not the reference template's fabricated arrays. {%- endc
     <div class="home-hero__portrait lg:col-span-5 reveal relative flex flex-col items-center lg:items-end lg:self-end h-[420px] sm:h-[600px] lg:h-[78vh] lg:min-h-[600px] lg:max-h-[860px] w-full min-w-0">
       <div class="home-hero__portrait-frame flex-1 min-h-0 w-full flex items-end justify-center lg:justify-end">
         <img src="{{ '/assets/img/gallery/portraits/hero-green-shirt-cutout.png' | relative_url }}"
-             alt="Portrait of Valentine Golden Ghanem, Principal Biomedical Scientist, epidemiologist and public health researcher"
+             alt="Portrait of Valentine Golden Ghanem, Principal Biomedical Scientist, Epidemiologist and Public Health Researcher"
              class="h-full w-auto max-w-full lg:max-w-none object-contain object-bottom drop-shadow-[0_30px_60px_rgba(6,182,212,0.25)]">
       </div>
       <div class="home-hero__workplace mt-4 flex items-center gap-2.5 px-4 py-2 glass-card rounded-full border border-cyan-500/30 text-xs font-mono backdrop-blur-xl shadow-2xl whitespace-nowrap">
