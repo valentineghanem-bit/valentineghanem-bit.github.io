@@ -4254,12 +4254,6 @@ html[data-v2-theme="dim"] .v3-scope .section__ghost-wrap .section__ghost-num,
 
 /* Adinkra identity: one restrained gold accent replaces the multicolour chips and rules */
 :root { --adinkra-gold-ink: #A47F12; }
-.home-hero__credentials > span[class*="px-"],
-.home-hero__profiles > a[class*="px-"] {
-  background: rgba(212,175,55,.08); color: #E2C25A; border-color: rgba(212,175,55,.42);
-}
-.home-hero__profiles > a[class*="px-"]:hover { background: rgba(212,175,55,.18); color: #F1D57A; }
-.home-hero__profiles > a[class*="px-"]:focus-visible { outline: 2px solid #D4AF37; outline-offset: 2px; }
 .v3-side-nav__identity .v3-side-nav__postnominals b:nth-of-type(n) { color: #C9A227; }
 .v3-side-nav__name span { color: #D4AF37; }
 .v3-side-nav__rule { grid-template-columns: 1fr; height: 2px; background: #C9A227; }
