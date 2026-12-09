@@ -4258,3 +4258,8 @@ html[data-v2-theme="dim"] .v3-scope .section__ghost-wrap .section__ghost-num,
 .v3-side-nav__name span { color: #D4AF37; }
 .v3-side-nav__rule { grid-template-columns: 1fr; height: 2px; background: #C9A227; }
 .v3-side-nav__rule i { display: none; }
+@media (max-width: 640px) {
+  .v3-scope .home-hero__availability { display: grid !important; grid-template-columns: auto 1fr; align-items: center; column-gap: 10px; row-gap: 4px; border-radius: 16px; }
+  .v3-scope .home-hero__availability > span:nth-child(3) { display: none; }
+  .v3-scope .home-hero__availability > span:nth-child(4) { grid-column: 2; }
+}
