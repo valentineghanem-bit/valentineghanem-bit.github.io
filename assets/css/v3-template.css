@@ -4224,7 +4224,8 @@ html[data-v2-theme="dim"] .v3-scope .section__ghost-wrap .section__ghost-num,
 
 /* ── Adinkra identity (Dwennimmen primary; Hwehwemudua, Mate Masie, Eban minor) ── */
 :root { --adinkra-gold: #D4AF37; }
-.v3-side-nav__brand .adinkra-glyph { width: 40px; height: 44px; color: #FFFFFF; }
+.v3-side-nav__brand { background: #0F2236; border: 1px solid rgba(212,175,55,.55); }
+.v3-side-nav__brand .adinkra-glyph { width: 38px; height: 42px; color: #D4AF37; }
 .v3-scope .site-footer__home-button .adinkra-glyph { width: 62px; height: 68px; color: #FFFFFF; }
 .adinkra-legend {
   display: flex; flex-wrap: wrap; justify-content: center; gap: 12px 28px;
@@ -4250,3 +4251,16 @@ html[data-v2-theme="dim"] .v3-scope .section__ghost-wrap .section__ghost-num,
 .home-hero .adinkra-strip { position: relative; z-index: 10; margin-top: 56px; }
 .site-footer__seal { width: 88px; height: 88px; display: block; filter: drop-shadow(0 0 14px rgba(212,175,55,.22)); }
 .v3-scope .site-footer__home-button .site-footer__seal { width: 80px; height: 80px; max-width: none; }
+
+/* Adinkra identity: one restrained gold accent replaces the multicolour chips and rules */
+:root { --adinkra-gold-ink: #A47F12; }
+.home-hero__credentials > span[class*="px-"],
+.home-hero__profiles > a[class*="px-"] {
+  background: rgba(212,175,55,.08); color: #E2C25A; border-color: rgba(212,175,55,.42);
+}
+.home-hero__profiles > a[class*="px-"]:hover { background: rgba(212,175,55,.18); color: #F1D57A; }
+.home-hero__profiles > a[class*="px-"]:focus-visible { outline: 2px solid #D4AF37; outline-offset: 2px; }
+.v3-side-nav__identity .v3-side-nav__postnominals b:nth-of-type(n) { color: #C9A227; }
+.v3-side-nav__name span { color: #D4AF37; }
+.v3-side-nav__rule { grid-template-columns: 1fr; height: 2px; background: #C9A227; }
+.v3-side-nav__rule i { display: none; }
