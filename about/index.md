@@ -5,7 +5,7 @@ jsonld: about
 title: "Biography — Valentine Golden Ghanem"
 browser_title: "Valentine Golden Ghanem | Biography"
 description: "Valentine Golden Ghanem (Valentine Ghanem) is an Accra-based Ghanaian Epidemiologist and Medical Laboratory Scientist working in public-health research."
-social_image: "/assets/img/knowledge-panel/valentine-golden-ghanem-official-portrait.jpg"
+social_image: "/assets/img/knowledge-panel/portrait-navy-suit-square.jpg"
 social_image_width: 1200
 social_image_height: 1200
 social_image_type: "image/jpeg"

@@ -5,15 +5,15 @@
 # node's @id; `page_url` preserves the public source page, and `content_url`
 # is the image file served by this site or its authorised source.
 - id_url: "https://www.valentineghanem.com/assets/img/knowledge-panel/press/valentine-golden-ghanem-navy-suit-portrait.jpg#image"
-  page_url: "https://yen.com.gh/ghana/313764-ghanaian-scientist-valentine-ghanem-registered-epidemiologist-a-netherlands/"
+  page_url: "https://commons.wikimedia.org/wiki/File:Valentine_Golden_Ghanem_Ghanaian_medical_scientist_public_health_researcher_and_epidemiologist_Official_Portrait_Navy_Suit.jpg"
   content_url: "/assets/img/knowledge-panel/press/valentine-golden-ghanem-navy-suit-portrait.jpg"
   name: "Official portrait of Valentine Golden Ghanem"
   caption: "Valentine Golden Ghanem, Principal Biomedical Scientist, Epidemiologist and Public Health Researcher."
   width: 1200
   height: 2098
   representative: true
-  source_type: "press"
-  source_name: "YEN.COM.GH"
+  source_type: "commons"
+  source_name: "Wikimedia Commons (CC0 1.0)"
 - id_url: "https://www.valentineghanem.com/assets/img/knowledge-panel/valentine-golden-ghanem-official-portrait.jpg#image"
   page_url: "https://commons.wikimedia.org/wiki/File:Valentine_Golden_Ghanem_Ghanaian_medical_scientist_public_health_researcher_and_epidemiologist_Official_Portrait4.jpg"
   content_url: "/assets/img/knowledge-panel/valentine-golden-ghanem-official-portrait.jpg"
