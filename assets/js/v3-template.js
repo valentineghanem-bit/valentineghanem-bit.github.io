@@ -501,7 +501,7 @@
     toggle.addEventListener('click', function () {
       if (nav.classList.contains('is-open') && pinned) {
         setOpen(false, false);
-      } else if (!nav.classList.contains('is-peek')) {
+      } else if (!nav.classList.contains('is-peek') && !mobileQuery.matches) {
         setPeek(true);
       } else {
         setOpen(true, true);

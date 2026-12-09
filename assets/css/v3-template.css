@@ -4262,3 +4262,17 @@ html[data-v2-theme="dim"] .v3-scope .section__ghost-wrap .section__ghost-num,
   .v3-scope .home-hero__availability > span:nth-child(3) { display: none; }
   .v3-scope .home-hero__availability > span:nth-child(4) { grid-column: 2; }
 }
+/* Mobile: closed side badge becomes a compact bottom-left icon button so it never covers body text */
+@media (max-width: 767px) {
+  .v3-side-nav:not(.is-open) .v3-side-nav__toggle {
+    top: auto; bottom: 16px; left: calc(var(--side-nav-width) + 22px);
+    width: 52px; height: 52px; padding: 4px; grid-template-rows: 1fr;
+    border-radius: 14px; border-color: rgba(212,175,55,.45);
+    background: #0F2236;
+  }
+  .v3-side-nav:not(.is-open) .v3-side-nav__toggle .v3-side-nav__section,
+  .v3-side-nav:not(.is-open) .v3-side-nav__toggle .v3-side-nav__chevron,
+  .v3-side-nav:not(.is-open) .v3-side-nav__toggle::after { display: none; }
+  .v3-side-nav:not(.is-open) .v3-side-nav__toggle img { width: 42px; height: 42px; border-radius: 10px; }
+  .v3-side-nav:not(.is-open) .v3-side-nav__toggle:hover img { transform: none; }
+}
