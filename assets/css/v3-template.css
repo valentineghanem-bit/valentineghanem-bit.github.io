@@ -4249,5 +4249,4 @@ html[data-v2-theme="dim"] .v3-scope .section__ghost-wrap .section__ghost-num,
   .adinkra-strip__tile:nth-child(3) { border-left: 0; } .adinkra-strip__tile:nth-child(n+3) { border-top: 1px solid rgba(212,175,55,.28); } }
 .home-hero .adinkra-strip { position: relative; z-index: 10; margin-top: 56px; }
 .site-footer__seal { width: 88px; height: 88px; display: block; filter: drop-shadow(0 0 14px rgba(212,175,55,.22)); }
-.home-hero__seal { width: 64px; height: 64px; flex: none; filter: drop-shadow(0 0 10px rgba(212,175,55,.25)); }
 .v3-scope .site-footer__home-button .site-footer__seal { width: 80px; height: 80px; max-width: none; }
