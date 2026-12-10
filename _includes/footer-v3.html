@@ -70,26 +70,29 @@
     </div>
     <div class="reveal">
       <ul class="site-footer__icons md:justify-self-end" aria-label="Social and contact profiles">
+        {%- assign icon_count = site.data.social.icons | size -%}
         {%- for icon in site.data.social.icons -%}
-        {%- assign icon_bg = "" -%}
+        {%- comment -%} Every icon is a filled brand disc with a white (or brand) glyph, so the tray reads as one set. {%- endcomment -%}
         {%- assign is_svg = false -%}
+        {%- assign glyph = "#FFFFFF" -%}
+        {%- assign glow = "rgba(148,163,184,0.55)" -%}
         {%- case icon.icon -%}
-          {%- when "linkedin" -%}{%- assign fa_class = "fa-brands fa-linkedin-in" -%}{%- assign native_color = "#0A66C2" -%}
-          {%- when "github" -%}{%- assign fa_class = "fa-brands fa-github" -%}{%- assign native_color = "#F0F6FC" -%}
-          {%- when "youtube" -%}{%- assign fa_class = "fa-brands fa-youtube" -%}{%- assign native_color = "#FFFFFF" -%}{%- assign icon_bg = "#FF0000" -%}
-          {%- when "orcid" -%}{%- assign fa_class = "fa-brands fa-orcid" -%}{%- assign native_color = "#A6CE39" -%}
-          {%- when "x" -%}{%- assign fa_class = "fa-brands fa-x-twitter" -%}{%- assign native_color = "#FFFFFF" -%}{%- assign icon_bg = "#000000" -%}
-          {%- when "instagram" -%}{%- assign fa_class = "fa-brands fa-instagram" -%}{%- assign native_color = "#FFFFFF" -%}{%- assign icon_bg = "linear-gradient(135deg,#F58529 0%,#FEDA77 22%,#DD2A7B 48%,#8134AF 74%,#515BD4 100%)" -%}
-          {%- when "threads" -%}{%- assign fa_class = "fa-brands fa-threads" -%}{%- assign native_color = "#FFFFFF" -%}{%- assign icon_bg = "#000000" -%}
-          {%- when "tiktok" -%}{%- assign fa_class = "fa-brands fa-tiktok" -%}{%- assign native_color = "#FFFFFF" -%}{%- assign icon_bg = "#010101" -%}
-          {%- when "facebook" -%}{%- assign fa_class = "fa-brands fa-facebook-f" -%}{%- assign native_color = "#FFFFFF" -%}{%- assign icon_bg = "#1877F2" -%}
-          {%- when "email" -%}{%- assign is_svg = true -%}{%- assign icon_bg = "#FFFFFF" -%}
-          {%- when "phone" -%}{%- assign fa_class = "fa-solid fa-phone" -%}{%- assign native_color = "#3B82F6" -%}
-          {%- when "whatsapp" -%}{%- assign fa_class = "fa-brands fa-whatsapp" -%}{%- assign native_color = "#25D366" -%}
-          {%- else -%}{%- assign fa_class = "fa-solid fa-link" -%}{%- assign native_color = "#94A3B8" -%}
+          {%- when "facebook" -%}{%- assign fa_class = "fa-brands fa-facebook-f" -%}{%- assign disc = "#1877F2" -%}{%- assign glow = "rgba(24,119,242,0.6)" -%}
+          {%- when "instagram" -%}{%- assign fa_class = "fa-brands fa-instagram" -%}{%- assign disc = "radial-gradient(circle at 30% 107%,#FDF497 0%,#FDF497 5%,#FD5949 45%,#D6249F 60%,#285AEB 90%)" -%}{%- assign glow = "rgba(214,36,159,0.6)" -%}
+          {%- when "x" -%}{%- assign fa_class = "fa-brands fa-x-twitter" -%}{%- assign disc = "#000000" -%}
+          {%- when "threads" -%}{%- assign fa_class = "fa-brands fa-threads" -%}{%- assign disc = "#000000" -%}
+          {%- when "tiktok" -%}{%- assign fa_class = "fa-brands fa-tiktok" -%}{%- assign disc = "#000000" -%}{%- assign glow = "rgba(37,244,238,0.5)" -%}
+          {%- when "linkedin" -%}{%- assign fa_class = "fa-brands fa-linkedin-in" -%}{%- assign disc = "#0A66C2" -%}{%- assign glow = "rgba(10,102,194,0.6)" -%}
+          {%- when "github" -%}{%- assign fa_class = "fa-brands fa-github" -%}{%- assign disc = "#24292F" -%}
+          {%- when "youtube" -%}{%- assign fa_class = "fa-brands fa-youtube" -%}{%- assign disc = "#FF0000" -%}{%- assign glow = "rgba(255,0,0,0.55)" -%}
+          {%- when "orcid" -%}{%- assign fa_class = "fa-brands fa-orcid" -%}{%- assign disc = "#A6CE39" -%}{%- assign glow = "rgba(166,206,57,0.55)" -%}
+          {%- when "email" -%}{%- assign is_svg = true -%}{%- assign disc = "#FFFFFF" -%}{%- assign glyph = "#EA4335" -%}{%- assign glow = "rgba(234,67,53,0.5)" -%}
+          {%- when "phone" -%}{%- assign fa_class = "fa-solid fa-phone" -%}{%- assign disc = "#0EA5B7" -%}{%- assign glow = "rgba(14,165,183,0.6)" -%}
+          {%- when "whatsapp" -%}{%- assign fa_class = "fa-brands fa-whatsapp" -%}{%- assign disc = "#25D366" -%}{%- assign glow = "rgba(37,211,102,0.55)" -%}
+          {%- else -%}{%- assign fa_class = "fa-solid fa-link" -%}{%- assign disc = "#475569" -%}
         {%- endcase -%}
         <li>
-          <a href="{{ icon.url }}" target="_blank" rel="noopener" aria-label="{{ icon.label }}, Valentine Golden Ghanem" title="{{ icon.label }}" style="color: {{ native_color }};{% if icon_bg != "" %} background: {{ icon_bg }};{% if icon.icon == 'instagram' %} border-color: rgba(221,42,123,0.82);{% else %} border-color: {{ icon_bg }};{% endif %}{% endif %}">
+          <a href="{{ icon.url }}" target="_blank" rel="noopener" aria-label="{{ icon.label }}, Valentine Golden Ghanem" title="{{ icon.label }}" data-icon="{{ icon.icon }}" style="--i: {{ forloop.index0 }}; --n: {{ icon_count }}; --disc: {{ disc }}; --glyph: {{ glyph }}; --glow: {{ glow }};">
             {%- if is_svg -%}
             <svg width="21" height="21" viewBox="0 0 24 24" aria-hidden="true">
               <path fill="#4285F4" d="M20.5 5.25 12 11.65 3.5 5.25 5.2 3 12 8.1 18.8 3z"/>
