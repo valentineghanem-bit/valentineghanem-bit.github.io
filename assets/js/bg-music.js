@@ -1,9 +1,20 @@
 /* Background piano music shared by every page template (Dec 2026).
  *
- * Plays /assets/audio/piano-instrumental.mp3, re-encoded at 112 kbps from
- * apalonbeats-piano-instrumental-597106.mp3 (supplied by Valentine, Dec 2026). This replaces the two
- * Web Audio synth engines that used to live in v3-template.js and
- * v2-toolbar.js.
+ * Plays /assets/audio/piano-instrumental.mp3, made from
+ * apalonbeats-piano-instrumental-597106.mp3 (supplied by Valentine, Dec 2026).
+ * This replaces the two Web Audio synth engines that used to live in
+ * v3-template.js and v2-toolbar.js.
+ *
+ * Loudness (fixed 11 Dec 2026, "music far too quiet"):
+ *  - The source master is quiet: -20.3 LUFS integrated, peaks -1.5 dBTP.
+ *    The asset is now +4.5 dB with a 5 ms lookahead limiter catching the
+ *    few piano hammer peaks (0.045% of samples, max 4.6 dB), measured at
+ *    -16.0 LUFS / -1.7 dBTP / LRA 9.9 LU, encoded 128 kbps from the original.
+ *  - TARGET_VOLUME was 0.32, a further -9.9 dB, so playback sat near
+ *    -30 LUFS. It is now 0.85 (-1.4 dB): about -17.4 LUFS, comfortably
+ *    audible, with headroom left so the device volume keys stay in charge.
+ *  - iOS Safari ignores element.volume (always 1.0); there the asset's own
+ *    -16 LUFS level applies and the fades are skipped, which is fine.
  *
  * Behaviour kept from the old engines:
  *  - the mute choice persists under the same localStorage key;
@@ -24,10 +35,10 @@
 (function () {
   'use strict';
 
-  var SRC = '/assets/audio/piano-instrumental.mp3';
+  var SRC = '/assets/audio/piano-instrumental.mp3?v=20261211-lufs16';
   var MUTE_KEY = 'vg-v2-audio-muted';
   var POSITION_KEY = 'vg-bg-music-position';
-  var TARGET_VOLUME = 0.32;
+  var TARGET_VOLUME = 0.85;
   var FADE_IN_MS = 1200;
   var FADE_OUT_MS = 700;
   var LOOP_FADE_SECONDS = 2.5;

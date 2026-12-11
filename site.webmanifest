@@ -1,35 +1,17 @@
 {
+  "id": "/",
   "name": "Valentine Golden Ghanem",
   "short_name": "VGG",
-  "icons": [
-    {
-      "src": "/favicon-192x192.png?v=seal1",
-      "sizes": "192x192",
-      "type": "image/png"
-    },
-    {
-      "src": "/assets/icons/icon-192x192.png?v=seal1",
-      "sizes": "192x192",
-      "type": "image/png"
-    },
-    {
-      "src": "/assets/icons/icon-512x512.png?v=seal1",
-      "sizes": "512x512",
-      "type": "image/png"
-    },
-    {
-      "src": "/assets/icons/android-chrome-512x512.png?v=seal1",
-      "sizes": "512x512",
-      "type": "image/png"
-    },
-    {
-      "src": "/assets/icons/maskable-icon-512x512.png?v=seal1",
-      "sizes": "512x512",
-      "type": "image/png",
-      "purpose": "maskable"
-    }
-  ],
+  "description": "Ghanaian Epidemiologist and Medical Laboratory Scientist.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
   "theme_color": "#0B1120",
   "background_color": "#0B1120",
-  "display": "standalone"
+  "icons": [
+    { "src": "/favicon.svg?v=seal3", "sizes": "any", "type": "image/svg+xml" },
+    { "src": "/assets/icons/icon-192x192.png?v=seal3", "sizes": "192x192", "type": "image/png" },
+    { "src": "/assets/icons/icon-512x512.png?v=seal3", "sizes": "512x512", "type": "image/png" },
+    { "src": "/assets/icons/maskable-icon-512x512.png?v=seal3", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
 }
