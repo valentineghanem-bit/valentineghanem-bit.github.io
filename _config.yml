@@ -5,6 +5,10 @@ baseurl: ""
 # Only files/dirs Jekyll should ignore when building
 exclude:
   - README.md
+  - AGENTS.md
+  - scripts
+  - tailwind.config.cjs
+  - graphify-out
   - Gemfile
   - Gemfile.lock
   - vendor
