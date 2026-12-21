@@ -439,3 +439,85 @@ html:not(#vl) .v3-scope .gallery10-rights .gallery10-rights__eyebrow { color: va
 html:is([data-v2-theme="dark"], [data-v2-theme="dim"]) .v3-scope .community-record__category { color: var(--vl-mint) !important; }
 
 html:is([data-v2-theme="dark"], [data-v2-theme="dim"]) .v3-scope :is(.publications-search label, .publications-controls__status) { color: #94A3B8 !important; }
+
+/* ---- Scroll progress bar (assets/js/vl-motion.js) ----------------------- */
+.vl-progress {
+  position: fixed;
+  inset: 0 0 auto 0;
+  height: 3px;
+  z-index: 10050;
+  pointer-events: none;
+  background: color-mix(in srgb, var(--vl-emerald) 14%, transparent);
+}
+.vl-progress__fill {
+  display: block;
+  height: 100%;
+  transform: scaleX(0);
+  transform-origin: 0 50%;
+  background: linear-gradient(90deg, var(--vl-emerald) 0%, var(--vl-emerald-hi, #0F7B64) 55%, var(--vl-mint) 100%);
+  box-shadow: 0 0 10px color-mix(in srgb, var(--vl-mint) 55%, transparent);
+  will-change: transform;
+}
+@media print { .vl-progress { display: none; } }
+
+/* ---- Hero-to-section seam ----------------------------------------------- */
+.v3-scope .vl-hero-seam { position: relative; }
+.v3-scope .vl-hero-seam__fade {
+  position: absolute;
+  inset: auto 0 0 0;
+  height: clamp(72px, 12vh, 140px);
+  z-index: 1;
+  pointer-events: none;
+  background: linear-gradient(180deg,
+    transparent 0%,
+    color-mix(in srgb, var(--vl-seam, transparent) 55%, transparent) 55%,
+    var(--vl-seam, transparent) 100%);
+}
+/* section joins: painted above the section's own background, under its content */
+.v3-scope .vl-seam-host { isolation: isolate; }
+.v3-scope .vl-seam {
+  position: absolute;
+  inset: auto 0 0 0;
+  height: clamp(32px, 5vh, 64px);
+  z-index: -1;
+  pointer-events: none;
+  background: linear-gradient(180deg, transparent 0%,
+    color-mix(in srgb, var(--vl-seam, transparent) 40%, transparent) 60%,
+    var(--vl-seam, transparent) 100%);
+}
+/* light<->dark joins: crisp edge, mint hairline fading out at both ends */
+.v3-scope .vl-edge {
+  position: absolute;
+  inset: 0 0 auto 0;
+  height: 1px;
+  z-index: 3;
+  pointer-events: none;
+  background: linear-gradient(90deg, transparent 0%,
+    color-mix(in srgb, var(--vl-mint) 55%, transparent) 20%,
+    color-mix(in srgb, var(--vl-mint) 55%, transparent) 80%, transparent 100%);
+}
+.v3-scope .vl-edge[data-on="light"] {
+  background: linear-gradient(90deg, transparent 0%,
+    color-mix(in srgb, var(--vl-emerald) 45%, transparent) 20%,
+    color-mix(in srgb, var(--vl-emerald) 45%, transparent) 80%, transparent 100%);
+}
+/* bar on light themes: emerald all the way so the leading tip stays visible */
+html:not([data-v2-theme="dark"]):not([data-v2-theme="dim"]) .vl-progress__fill {
+  background: linear-gradient(90deg, var(--vl-emerald), var(--vl-emerald-hi, #0F7B64));
+  box-shadow: none;
+}
+/* light<->dark joins: the lower section rises over the upper as a rounded sheet */
+.v3-scope .vl-sheet,
+footer#contact.vl-sheet {
+  margin-top: -28px !important;
+  border-top-left-radius: 28px;
+  border-top-right-radius: 28px;
+  z-index: 2;
+  box-shadow: 0 -14px 32px rgba(4, 12, 9, 0.16);
+}
+.v3-scope .vl-sheet.vl-sheet--on-dark,
+footer#contact.vl-sheet.vl-sheet--on-dark { box-shadow: 0 -1px 0 color-mix(in srgb, var(--vl-mint) 22%, transparent); }
+.vl-sheet > .vl-edge { display: none; }
+@media (max-width: 640px) {
+  .v3-scope .vl-sheet, footer#contact.vl-sheet { margin-top: -20px !important; border-top-left-radius: 20px; border-top-right-radius: 20px; }
+}
