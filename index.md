@@ -11,7 +11,7 @@ social_image_height: 1200
 social_image_type: "image/jpeg"
 social_image_alt: "Official professional portrait of Valentine Golden Ghanem"
 extra_js: ["vendor/echarts.min.js", "home-district-engine.js"]
-extra_css: ["authority-updates.css"]
+extra_css: ["authority-updates.css", "home-hero-v4.css"]
 ---
 {%- assign home_peer_reviewed = site.data.publications | where: "record_type", "peer_reviewed" -%}
 {%- assign home_preprints = site.data.publications | where: "record_type", "preprint" -%}
@@ -142,14 +142,22 @@ real _data/*.yml files, not the reference template's fabricated arrays. {%- endc
 
 <main id="main-content">
 
-<section id="hero" class="home-hero min-h-screen pt-36 pb-20 flex flex-col justify-center items-center px-6 relative overflow-hidden" data-nav-marker="00" data-nav-label="Top" data-nav-colour="#22D3EE">
-  <div class="absolute inset-0 z-0 overflow-hidden pointer-events-none">
-    <div class="absolute inset-0 graded-hero-overlay"></div>
-    <div class="absolute inset-0 bg-gradient-to-r from-slate-950/95 via-slate-950/70 to-slate-950/90 dark:from-slate-950/95 dark:via-slate-950/75 dark:to-slate-950/95"></div>
+<section id="hero" class="home-hero home-hero--portrait min-h-screen pt-36 pb-20 flex flex-col justify-center items-center px-6 relative overflow-hidden" data-nav-marker="00" data-nav-label="Top" data-nav-colour="#7CDCC3">
+  {%- assign hero_p = site.data.profile -%}
+  <div class="home-hero__bleed">
+    <picture>
+      <source type="image/webp"
+              srcset="{{ '/assets/img/hero/navy-suit-portrait-768.webp' | relative_url }} 768w, {{ '/assets/img/hero/navy-suit-portrait-1536.webp' | relative_url }} 1536w"
+              sizes="(min-width: 1024px) 58vw, 100vw">
+    <img src="{{ '/assets/img/knowledge-panel/press/valentine-golden-ghanem-navy-suit-portrait.jpg' | relative_url }}"
+         alt="Valentine Golden Ghanem in a navy double-breasted suit"
+         width="1200" height="2098" fetchpriority="high" decoding="async">
+    </picture>
+    <div class="home-hero__scrim" aria-hidden="true"></div>
   </div>
 
-  <div class="home-hero__main max-w-[1800px] mx-auto w-full grid lg:grid-cols-12 gap-x-8 gap-y-12 items-center relative z-10 px-2 lg:px-4">
-    <div class="home-hero__content lg:col-span-7 reveal text-left min-w-0 w-full">
+  <div class="home-hero__main max-w-[1800px] mx-auto w-full relative z-10 px-2 lg:px-4">
+    <div class="home-hero__content reveal text-left min-w-0 w-full">
       <div class="home-hero__availability inline-flex max-w-full flex-wrap items-center gap-2.5 px-4 py-1.5 border border-slate-300 dark:border-slate-700 rounded-full text-xs font-mono font-semibold tracking-wider mb-6 bg-white/70 dark:bg-slate-900/70 shadow-sm backdrop-blur-md">
         <span class="w-2.5 h-2.5 rounded-full bg-emerald-500 animate-pulse"></span>
         <span class="text-emerald-600 dark:text-emerald-400 font-bold">OPEN TO RESEARCH COLLABORATION &amp; ADVISORY</span>
@@ -157,66 +165,81 @@ real _data/*.yml files, not the reference template's fabricated arrays. {%- endc
         <span class="text-slate-600 dark:text-slate-300">ACCRA, GHANA</span>
       </div>
 
-      <div class="home-hero__credentials flex flex-wrap items-center gap-3 mb-4 text-xs font-mono font-bold text-slate-300" aria-label="Professional registrations and memberships">
-        <span class="home-hero__identity-label">{{ site.data.profile.name | upcase }}</span>
-        <span>&bull;</span>
-        <span class="px-2.5 py-0.5 rounded bg-cyan-500/10 text-cyan-600 dark:text-cyan-400 border border-cyan-500/20">MLS (CORU)</span>
-        <span class="px-2.5 py-0.5 rounded bg-emerald-500/10 text-emerald-600 dark:text-emerald-400 border border-emerald-500/20">ACSLM</span>
-        <span class="px-2.5 py-0.5 rounded bg-amber-500/10 text-amber-600 dark:text-amber-400 border border-amber-500/20">AHPC</span>
-        <span class="px-2.5 py-0.5 rounded bg-red-500/10 text-red-600 dark:text-red-400 border border-red-500/20">FRSPH</span>
-        <span class="px-2.5 py-0.5 rounded bg-violet-500/10 text-violet-600 dark:text-violet-400 border border-violet-500/20">Epidemiologist A (VvE)</span>
-      </div>
-
-      <p class="home-hero__role home-hero__identity-label mb-4 break-words" aria-hidden="true">
-        <span data-typed-text data-words="{{ site.data.profile.job_titles | jsonify | escape }}"></span><span class="typed-cursor"></span>
-      </p>
-      <span class="sr-only">Principal Biomedical Scientist, Epidemiologist and Public Health Researcher</span>
-
-      <h1 class="home-hero__title text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-black font-heading tracking-tight leading-[1.05] mb-6 text-white max-w-full">
-        I use laboratory and field data to <br class="hidden sm:inline">
-        <span class="text-transparent bg-clip-text bg-gradient-to-r from-emerald-400 via-cyan-400 to-violet-400">strengthen outbreak surveillance and response</span>
+      <h1 class="home-hero__name">
+        <span class="home-hero__name-given">{{ hero_p.given_name }}</span>
+        <span class="home-hero__name-family">{{ hero_p.additional_name }} {{ hero_p.family_name }}</span>
       </h1>
 
-      <p class="home-hero__summary text-lg sm:text-xl font-light text-slate-300 max-w-2xl leading-relaxed mb-8">
-        {{ site.data.profile.homepage_bio | strip_newlines }}
+      <p class="home-hero__role">Principal Biomedical Scientist, Epidemiologist and Public Health Researcher</p>
+
+      <ul class="home-hero__registrations" aria-label="Professional registrations and fellowship">
+        <li>{{ hero_p.licensure[1].abbreviation }} ({{ hero_p.licensure[1].jurisdiction }}) {{ hero_p.licensure[1].reg_no }}</li>
+        <li>{{ hero_p.licensure[0].abbreviation }} ({{ hero_p.licensure[0].jurisdiction }}) {{ hero_p.licensure[0].reg_no }}</li>
+        <li>{{ hero_p.professional_registrations[0].abbreviation }} {{ hero_p.professional_registrations[0].name }}, Reg. {{ hero_p.professional_registrations[0].reg_no }}</li>
+        <li>{{ hero_p.memberships[0].abbreviation }} (UK) {{ hero_p.memberships[0].reg_no }}</li>
+      </ul>
+
+      <p class="home-hero__lede">I use laboratory and field data to <strong>strengthen outbreak surveillance and response</strong>.</p>
+
+      <div class="home-hero__sign">
+        <div class="sig-container" role="img" aria-label="Signature of Valentine Golden Ghanem">
+          <canvas class="sig-canvas" width="880" height="466" aria-hidden="true"
+                  data-sig-ink="{{ '/assets/img/sig-ink.png' | relative_url }}"
+                  data-sig-light="{{ '/assets/img/sig-light.png' | relative_url }}"></canvas>
+          <div class="sig-overlay" aria-hidden="true"></div>
+        </div>
+      </div>
+      <script>
+        /* Signature: drawn onto a canvas (no <img> to save), theme-aware,
+           right-click, drag and selection disabled. Web size only. */
+        (function () {
+          var box = document.querySelector('.sig-container');
+          if (!box) return;
+          var canvas = box.querySelector('canvas');
+          var ctx = canvas.getContext('2d');
+          var cache = {};
+          function isDark() {
+            var t = document.documentElement.getAttribute('data-v2-theme');
+            return t === 'dark' || t === 'dim';
+          }
+          function draw() {
+            var url = canvas.getAttribute(isDark() ? 'data-sig-light' : 'data-sig-ink');
+            var img = cache[url];
+            if (!img) {
+              img = cache[url] = new Image();
+              img.decoding = 'async';
+              img.onload = draw;
+              img.src = url;
+              return;
+            }
+            if (!img.complete) return;
+            ctx.clearRect(0, 0, canvas.width, canvas.height);
+            ctx.drawImage(img, 0, 0, canvas.width, canvas.height);
+          }
+          ['contextmenu', 'dragstart', 'selectstart'].forEach(function (type) {
+            box.addEventListener(type, function (event) { event.preventDefault(); });
+          });
+          new MutationObserver(draw).observe(document.documentElement, { attributes: true, attributeFilter: ['data-v2-theme'] });
+          draw();
+        })();
+      </script>
+
+      <div class="home-hero__actions">
+        <a href="#fieldmap" class="home-hero__btn home-hero__btn--primary">
+          <i class="fa-solid fa-chart-area" aria-hidden="true"></i> Explore District Data
+        </a>
+        <a href="{{ '/publications/' | relative_url }}" class="home-hero__btn home-hero__btn--outline">
+          <i class="fa-solid fa-book-open" aria-hidden="true"></i> Publications
+        </a>
+        <a href="#contact" class="home-hero__btn home-hero__btn--outline">
+          <i class="fa-solid fa-envelope" aria-hidden="true"></i> Contact
+        </a>
+      </div>
+
+      <p class="home-hero__workplace">
+        <span class="home-hero__workplace-dot" aria-hidden="true"></span>
+        {{ site.data.organization.cocoa_clinic.name }}, {{ site.data.organization.cocoa_clinic.parent_organization.name }}
       </p>
-
-      <div class="home-hero__actions flex flex-wrap items-center gap-4 mb-10">
-        <a href="#fieldmap" class="magnetic-btn px-7 py-3.5 bg-gradient-to-r from-cyan-500 to-emerald-500 text-slate-950 font-black text-xs uppercase tracking-widest rounded-lg hover:shadow-xl hover:shadow-cyan-500/25 transition-all hover:scale-105 flex items-center gap-2" style="transform: translate(var(--mx, 0px), var(--my, 0px))">
-          <i class="fa-solid fa-chart-area text-sm"></i> Explore District Data
-        </a>
-        <a href="{{ '/map/' | relative_url }}" class="magnetic-btn px-7 py-3.5 glass-card text-slate-800 dark:text-slate-200 font-black text-xs uppercase tracking-widest rounded-lg hover:border-cyan-500 transition-all flex items-center gap-2" style="transform: translate(var(--mx, 0px), var(--my, 0px))">
-          <i class="fa-solid fa-map-location-dot text-cyan-500"></i> Surveillance Map
-        </a>
-      </div>
-
-      <div class="home-hero__profiles pt-6 border-t border-white/15 flex flex-wrap items-center gap-3 text-xs font-mono">
-        <span class="text-slate-400 font-semibold uppercase text-[11px] tracking-wider">Research Profiles</span>
-        <a href="{{ site.data.profile.identifiers[1].url }}" target="_blank" rel="noopener" class="px-3 py-1 bg-emerald-500/10 text-emerald-600 dark:text-emerald-400 border border-emerald-500/20 rounded-full hover:bg-emerald-500/20 transition-colors flex items-center gap-1.5">
-          <i class="fa-brands fa-orcid"></i> ORCID
-        </a>
-        <a href="{{ site.data.profile.identifiers[3].url }}" target="_blank" rel="noopener" class="px-3 py-1 bg-cyan-500/10 text-cyan-600 dark:text-cyan-400 border border-cyan-500/20 rounded-full hover:bg-cyan-500/20 transition-colors flex items-center gap-1.5">
-          <i class="fa-solid fa-graduation-cap"></i> Google Scholar
-        </a>
-        <a href="{{ site.data.profile.identifiers[4].url }}" target="_blank" rel="noopener" class="px-3 py-1 bg-amber-500/10 text-amber-600 dark:text-amber-400 border border-amber-500/20 rounded-full hover:bg-amber-500/20 transition-colors flex items-center gap-1.5">
-          <i class="fa-solid fa-magnifying-glass"></i> Web of Science
-        </a>
-        <a href="{{ site.data.profile.identifiers[5].url }}" target="_blank" rel="noopener" class="px-3 py-1 bg-violet-500/10 text-violet-600 dark:text-violet-400 border border-violet-500/20 rounded-full hover:bg-violet-500/20 transition-colors flex items-center gap-1.5">
-          <i class="fa-solid fa-id-card-clip"></i> SciProfiles
-        </a>
-      </div>
-    </div>
-
-    <div class="home-hero__portrait lg:col-span-5 reveal relative flex flex-col items-center lg:items-end lg:self-end h-[420px] sm:h-[600px] lg:h-[78vh] lg:min-h-[600px] lg:max-h-[860px] w-full min-w-0">
-      <div class="home-hero__portrait-frame flex-1 min-h-0 w-full flex items-end justify-center lg:justify-end">
-        <img src="{{ '/assets/img/gallery/portraits/hero-green-shirt-cutout.png' | relative_url }}"
-             alt="Portrait of Valentine Golden Ghanem, Principal Biomedical Scientist, Epidemiologist and Public Health Researcher"
-             class="h-full w-auto max-w-full lg:max-w-none object-contain object-bottom drop-shadow-[0_30px_60px_rgba(6,182,212,0.25)]">
-      </div>
-      <div class="home-hero__workplace mt-4 flex items-center gap-2.5 px-4 py-2 glass-card rounded-full border border-cyan-500/30 text-xs font-mono backdrop-blur-xl shadow-2xl whitespace-nowrap">
-        <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
-        <span class="text-slate-700 dark:text-slate-200 font-semibold">{{ site.data.organization.cocoa_clinic.name }}, {{ site.data.organization.cocoa_clinic.parent_organization.name }}</span>
-      </div>
     </div>
   </div>
 
@@ -244,10 +267,55 @@ real _data/*.yml files, not the reference template's fabricated arrays. {%- endc
       </div>
     </div>
   </div>
+  <div class="home-ids reveal relative z-10" role="group" aria-labelledby="homeIdsLabel">
+    <p id="homeIdsLabel" class="home-ids__label">Verified identifiers</p>
+    <ul class="home-ids__list">
+      <li><a href="{{ site.data.profile.identifiers[1].url }}" target="_blank" rel="noopener"><i class="fa-brands fa-orcid" aria-hidden="true"></i> ORCID <span>{{ site.data.profile.identifiers[1].value }}</span></a></li>
+      <li><a href="{{ site.data.profile.identifiers[4].url }}" target="_blank" rel="noopener"><i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i> Web of Science <span>{{ site.data.profile.identifiers[4].value }}</span></a></li>
+      <li><a href="{{ site.data.profile.identifiers[2].url }}" target="_blank" rel="noopener"><i class="fa-solid fa-fingerprint" aria-hidden="true"></i> ISNI <span>{{ site.data.profile.identifiers[2].value }}</span></a></li>
+      <li><a href="{{ site.data.profile.identifiers[3].url }}" target="_blank" rel="noopener"><i class="fa-solid fa-graduation-cap" aria-hidden="true"></i> Google Scholar</a></li>
+      <li><a href="{{ site.data.profile.identifiers[5].url }}" target="_blank" rel="noopener"><i class="fa-solid fa-id-card-clip" aria-hidden="true"></i> SciProfiles</a></li>
+      <li><button type="button" class="home-ids__copy" data-copy-url="{{ '/' | absolute_url }}"><i class="fa-regular fa-copy" aria-hidden="true"></i> <span>Copy profile link</span></button></li>
+    </ul>
+    <span class="sr-only" role="status" aria-live="polite" data-copy-status></span>
+  </div>
   {% include adinkra-strip.html %}
 </section>
 
-<section id="about" class="py-32 px-6 relative" data-nav-marker="01" data-nav-label="Identity" data-nav-colour="#22D3EE">
+<script>
+  (function () {
+    var btn = document.querySelector('[data-copy-url]');
+    var status = document.querySelector('[data-copy-status]');
+    if (!btn) return;
+    var label = btn.querySelector('span');
+    function done(ok) {
+      btn.setAttribute('data-copied', ok ? 'true' : 'false');
+      label.textContent = ok ? 'Link copied' : 'Copy failed';
+      if (status) status.textContent = ok ? 'Profile link copied to clipboard.' : 'Could not copy the link.';
+      setTimeout(function () { btn.removeAttribute('data-copied'); label.textContent = 'Copy profile link'; }, 2200);
+    }
+    function fallbackCopy(url) {
+      var t = document.createElement('textarea');
+      t.value = url; t.setAttribute('readonly', ''); t.style.position = 'absolute'; t.style.left = '-9999px';
+      document.body.appendChild(t); t.select();
+      var ok = false;
+      try { ok = document.execCommand('copy'); } catch (e) { ok = false; }
+      document.body.removeChild(t);
+      btn.focus();
+      done(ok);
+    }
+    btn.addEventListener('click', function () {
+      var url = btn.getAttribute('data-copy-url');
+      if (navigator.clipboard && window.isSecureContext) {
+        navigator.clipboard.writeText(url).then(function () { done(true); }, function () { fallbackCopy(url); });
+        return;
+      }
+      fallbackCopy(url);
+    });
+  })();
+</script>
+
+<section id="about" class="py-32 px-6 relative" data-nav-marker="01" data-nav-label="Identity" data-nav-colour="#7CDCC3">
   <div class="max-w-[1600px] mx-auto">
     <div class="reveal text-center max-w-3xl mx-auto mb-16">
       <div class="section__ghost-wrap">
@@ -255,7 +323,8 @@ real _data/*.yml files, not the reference template's fabricated arrays. {%- endc
         <h2 class="text-xs font-black uppercase tracking-[0.4em] text-cyan-500 mb-4">01 &mdash; Professional Practice</h2>
         <h3 class="text-4xl sm:text-5xl font-black font-heading">Clinical Laboratory Science and Public Health Analysis</h3>
       </div>
-      <p class="text-slate-600 dark:text-slate-400 mt-4 text-base">Valentine Golden Ghanem combines quality-assured laboratory practice with spatial epidemiology and machine learning to strengthen disease surveillance. Further detail is available on the <a href="{{ '/about/' | relative_url }}" class="text-cyan-500 hover:underline">About page</a>.</p>
+      <p class="home-bio">{{ site.data.profile.homepage_bio | strip_newlines }}</p>
+      <p class="text-slate-600 dark:text-slate-400 mt-4 text-base">Further detail is available on the <a href="{{ '/about/' | relative_url }}" class="text-cyan-500 hover:underline">About page</a>.</p>
     </div>
     <div class="reveal glass-card home-identity-panel rounded-[32px] p-6 sm:p-10 border">
       <div class="grid lg:grid-cols-[1fr_auto] gap-8 items-center">
@@ -307,7 +376,7 @@ real _data/*.yml files, not the reference template's fabricated arrays. {%- endc
   </div>
 </section>
 
-<section id="research" class="home-expertise-section py-32 bg-slate-900 text-white relative overflow-hidden" data-nav-marker="02" data-nav-label="Expertise" data-nav-colour="#FBBF24">
+<section id="research" class="home-expertise-section py-32 bg-slate-900 text-white relative overflow-hidden" data-nav-marker="02" data-nav-label="Expertise" data-nav-colour="#F0B68D">
   <div class="blob w-[500px] h-[500px] bg-amber-500/10 top-0 right-0 pointer-events-none"></div>
   <div class="home-expertise-section__inner max-w-[1600px] mx-auto px-6">
     <div class="home-expertise-section__header text-center mb-20 reveal">
@@ -329,13 +398,13 @@ real _data/*.yml files, not the reference template's fabricated arrays. {%- endc
             <canvas id="radarChart" aria-label="Radar chart showing Valentine Golden Ghanem's relative emphasis across laboratory quality, public health, surveillance, spatial GIS, predictive modelling, quality systems and clinical data"></canvas>
           </div>
           <div id="radarLegend" class="home-radar-legend" aria-label="Interactive radar component legend">
-            <button type="button" class="home-radar-legend__item is-active" data-radar-index="0" style="--legend-color:#22D3EE" aria-pressed="true"><i></i><b>01 Lab Quality</b><em>92</em></button>
-            <button type="button" class="home-radar-legend__item" data-radar-index="1" style="--legend-color:#34D399" aria-pressed="false"><i></i><b>02 Public Health</b><em>90</em></button>
-            <button type="button" class="home-radar-legend__item" data-radar-index="2" style="--legend-color:#FBBF24" aria-pressed="false"><i></i><b>03 Surveillance</b><em>88</em></button>
-            <button type="button" class="home-radar-legend__item" data-radar-index="3" style="--legend-color:#8B5CF6" aria-pressed="false"><i></i><b>04 Spatial GIS</b><em>88</em></button>
-            <button type="button" class="home-radar-legend__item" data-radar-index="4" style="--legend-color:#EF4444" aria-pressed="false"><i></i><b>05 Predictive ML</b><em>86</em></button>
-            <button type="button" class="home-radar-legend__item" data-radar-index="5" style="--legend-color:#14B8A6" aria-pressed="false"><i></i><b>06 Quality Systems</b><em>89</em></button>
-            <button type="button" class="home-radar-legend__item" data-radar-index="6" style="--legend-color:#A78BFA" aria-pressed="false"><i></i><b>07 Clinical Data</b><em>84</em></button>
+            <button type="button" class="home-radar-legend__item is-active" data-radar-index="0" style="--legend-color:#7CDCC3" aria-pressed="true"><i></i><b>01 Lab Quality</b><em>92</em></button>
+            <button type="button" class="home-radar-legend__item" data-radar-index="1" style="--legend-color:#4FBF97" aria-pressed="false"><i></i><b>02 Public Health</b><em>90</em></button>
+            <button type="button" class="home-radar-legend__item" data-radar-index="2" style="--legend-color:#F0B68D" aria-pressed="false"><i></i><b>03 Surveillance</b><em>88</em></button>
+            <button type="button" class="home-radar-legend__item" data-radar-index="3" style="--legend-color:#8F6E3B" aria-pressed="false"><i></i><b>04 Spatial GIS</b><em>88</em></button>
+            <button type="button" class="home-radar-legend__item" data-radar-index="4" style="--legend-color:#B85D2B" aria-pressed="false"><i></i><b>05 Predictive ML</b><em>86</em></button>
+            <button type="button" class="home-radar-legend__item" data-radar-index="5" style="--legend-color:#0F7B64" aria-pressed="false"><i></i><b>06 Quality Systems</b><em>89</em></button>
+            <button type="button" class="home-radar-legend__item" data-radar-index="6" style="--legend-color:#D9C9A3" aria-pressed="false"><i></i><b>07 Clinical Data</b><em>84</em></button>
           </div>
           <div class="home-radar-inspector" id="radarInspector" aria-live="polite">
             <div>
@@ -407,7 +476,7 @@ real _data/*.yml files, not the reference template's fabricated arrays. {%- endc
   </div>
 </section>
 
-<section id="fieldmap" class="district-intelligence-section py-32 px-6 relative" data-nav-marker="03" data-nav-label="Atlas" data-nav-colour="#A78BFA">
+<section id="fieldmap" class="district-intelligence-section py-32 px-6 relative" data-nav-marker="03" data-nav-label="Atlas" data-nav-colour="#D9C9A3">
   <div class="max-w-[1600px] mx-auto">
     <div class="reveal text-center max-w-4xl mx-auto mb-12">
       <div class="section__ghost-wrap">
@@ -519,7 +588,7 @@ real _data/*.yml files, not the reference template's fabricated arrays. {%- endc
   </div>
 </section>
 
-<section id="publications" class="home-academic-section py-32 px-6 border-t" data-nav-marker="04" data-nav-label="Research" data-nav-colour="#F87171">
+<section id="publications" class="home-academic-section py-32 px-6 border-t" data-nav-marker="04" data-nav-label="Research" data-nav-colour="#E8957A">
   <div class="max-w-[1600px] mx-auto">
     <header class="home-section-heading reveal">
       <div class="section__ghost-wrap">
@@ -585,7 +654,7 @@ real _data/*.yml files, not the reference template's fabricated arrays. {%- endc
   </div>
 </section>
 
-<section id="portfolio" class="home-portfolio-section py-32 px-6" data-nav-marker="05" data-nav-label="Portfolio" data-nav-colour="#34D399">
+<section id="portfolio" class="home-portfolio-section py-32 px-6" data-nav-marker="05" data-nav-label="Portfolio" data-nav-colour="#4FBF97">
   <div class="max-w-[1600px] mx-auto">
     <header class="home-section-heading home-section-heading--split reveal">
       <div>
@@ -632,7 +701,7 @@ real _data/*.yml files, not the reference template's fabricated arrays. {%- endc
 {% assign operation_lis = site.data.gallery_portraits[4] %}
 {% assign operation_biosafety = site.data.gallery_portraits[9] %}
 {% assign operation_data = site.data.gallery_portraits[12] %}
-<section id="gallery" class="home-operations-section py-32 px-6 border-t" data-nav-marker="06" data-nav-label="Fieldwork" data-nav-colour="#22D3EE">
+<section id="gallery" class="home-operations-section py-32 px-6 border-t" data-nav-marker="06" data-nav-label="Fieldwork" data-nav-colour="#7CDCC3">
   <div class="max-w-[1600px] mx-auto">
     <header class="home-section-heading home-section-heading--split reveal">
       <div>

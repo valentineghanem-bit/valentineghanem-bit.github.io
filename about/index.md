@@ -18,7 +18,7 @@ extra_js: ["about-fx.js"]
 {%- assign first_credential = site.data.profile.credentials | first -%}
 
 <main class="about-v3" id="main-content">
-  <section class="about-profile-hero" aria-labelledby="aboutTitle" data-nav-marker="00" data-nav-label="Top" data-nav-colour="#22D3EE">
+  <section class="about-profile-hero" aria-labelledby="aboutTitle" data-nav-marker="00" data-nav-label="Top" data-nav-colour="#7CDCC3">
     <div class="about-profile-hero__grid">
       <div class="about-profile-hero__copy reveal">
         <p class="about-v3__breadcrumb"><a href="{{ '/' | relative_url }}">Home</a><span>/</span>About</p>
@@ -41,16 +41,18 @@ extra_js: ["about-fx.js"]
       <figure class="about-profile-hero__portrait reveal">
         <div class="about-profile-hero__image">
           <span class="about-profile-hero__ruler" aria-hidden="true"></span>
-          <img src="{{ rep_img.content_url }}"
-               alt="{{ rep_img.name }}"
-               width="{{ rep_img.width }}"
-               height="{{ rep_img.height }}"
+          <img src="{{ '/assets/img/hero/about-cocobod-70-portrait-1086.webp' | relative_url }}"
+               srcset="{{ '/assets/img/hero/about-cocobod-70-portrait-640.webp' | relative_url }} 640w, {{ '/assets/img/hero/about-cocobod-70-portrait-1086.webp' | relative_url }} 1086w"
+               sizes="(min-width: 1024px) 36vw, 100vw"
+               alt="Valentine Golden Ghanem, arms crossed, in a Ghana COCOBOD 70th Anniversary patterned shirt"
+               width="1086"
+               height="1448"
                loading="eager"
                fetchpriority="high"
                onerror="this.closest('figure').style.display='none'">
         </div>
         <figcaption>
-          <span>{{ rep_img.caption }}</span>
+          <span>Valentine Golden Ghanem, Principal Biomedical Scientist, Epidemiologist and Public Health Researcher</span>
           <b>Cocoa Clinic, Ghana COCOBOD</b>
         </figcaption>
       </figure>
@@ -90,7 +92,7 @@ extra_js: ["about-fx.js"]
     </div>
   </section>
 
-  <section id="professional-remit" class="about-v3__section about-identity" aria-labelledby="aboutRemitTitle" data-nav-marker="01" data-nav-label="Identity" data-nav-colour="#34D399">
+  <section id="professional-remit" class="about-v3__section about-identity" aria-labelledby="aboutRemitTitle" data-nav-marker="01" data-nav-label="Identity" data-nav-colour="#4FBF97">
     <div class="about-v3__inner">
       <header class="about-identity__header reveal">
         <span class="about-v3__ghost" aria-hidden="true">01</span>
@@ -104,7 +106,7 @@ extra_js: ["about-fx.js"]
       <div class="about-identity__pathway reveal" data-identity-pathway>
         <div class="about-identity__tabs" role="tablist" aria-label="Professional identity pathway">
           <button id="identity-step-evidence" type="button" role="tab" aria-selected="true" aria-controls="identityInspector" tabindex="0"
-                  class="about-identity__tab is-active" style="--identity-colour:#22D3EE"
+                  class="about-identity__tab is-active" style="--identity-colour:#7CDCC3"
                   data-identity-number="01" data-identity-kicker="Clinical foundation"
                   data-identity-title="Diagnostic evidence"
                   data-identity-copy="Clinical laboratory services produce quality-assured evidence for clinical and public health decision-making."
@@ -112,7 +114,7 @@ extra_js: ["about-fx.js"]
             <span>01</span><i class="fa-solid fa-flask-vial" aria-hidden="true"></i><strong>Evidence</strong>
           </button>
           <button id="identity-step-population" type="button" role="tab" aria-selected="false" aria-controls="identityInspector" tabindex="-1"
-                  class="about-identity__tab" style="--identity-colour:#34D399"
+                  class="about-identity__tab" style="--identity-colour:#4FBF97"
                   data-identity-number="02" data-identity-kicker="Population health context"
                   data-identity-title="Epidemiology and surveillance"
                   data-identity-copy="Epidemiological and field data place clinical findings within patterns of population exposure, service access and disease distribution."
@@ -120,7 +122,7 @@ extra_js: ["about-fx.js"]
             <span>02</span><i class="fa-solid fa-people-group" aria-hidden="true"></i><strong>Population</strong>
           </button>
           <button id="identity-step-decisions" type="button" role="tab" aria-selected="false" aria-controls="identityInspector" tabindex="-1"
-                  class="about-identity__tab" style="--identity-colour:#A78BFA"
+                  class="about-identity__tab" style="--identity-colour:#D9C9A3"
                   data-identity-number="03" data-identity-kicker="Analytical methods"
                   data-identity-title="Spatial and data science"
                   data-identity-copy="Spatial analysis, statistical modelling and interactive systems support the interpretation of population-level patterns."
@@ -129,7 +131,7 @@ extra_js: ["about-fx.js"]
           </button>
         </div>
 
-        <article id="identityInspector" class="about-identity__inspector" role="tabpanel" aria-labelledby="identity-step-evidence" tabindex="0" style="--identity-colour:#22D3EE">
+        <article id="identityInspector" class="about-identity__inspector" role="tabpanel" aria-labelledby="identity-step-evidence" tabindex="0" style="--identity-colour:#7CDCC3">
           <div class="about-identity__signal" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
           <p data-identity-kicker>Clinical foundation</p>
           <div class="about-identity__inspector-title">
@@ -190,7 +192,7 @@ extra_js: ["about-fx.js"]
     </div>
   </section>
 
-  <section id="professional-verification" class="about-v3__section about-verification" aria-labelledby="aboutVerificationTitle" data-nav-marker="02" data-nav-label="Verified" data-nav-colour="#FBBF24">
+  <section id="professional-verification" class="about-v3__section about-verification" aria-labelledby="aboutVerificationTitle" data-nav-marker="02" data-nav-label="Verified" data-nav-colour="#F0B68D">
     <div class="about-v3__inner">
       <header class="about-v3__section-header reveal">
         <span class="about-v3__ghost" aria-hidden="true">02</span>
@@ -338,7 +340,7 @@ extra_js: ["about-fx.js"]
     </div>
   </section>
 
-  <section id="academic-formation" class="about-v3__section about-education" aria-labelledby="aboutEducationTitle" data-nav-marker="03" data-nav-label="Education" data-nav-colour="#F87171">
+  <section id="academic-formation" class="about-v3__section about-education" aria-labelledby="aboutEducationTitle" data-nav-marker="03" data-nav-label="Education" data-nav-colour="#E8957A">
     <div class="about-v3__inner">
       <header class="about-v3__section-header reveal">
         <span class="about-v3__ghost" aria-hidden="true">03</span>
@@ -397,7 +399,7 @@ extra_js: ["about-fx.js"]
     </div>
   </section>
 
-  <section id="career-record" class="about-v3__section about-record" aria-labelledby="aboutRecordTitle" data-nav-marker="04" data-nav-label="Career" data-nav-colour="#22D3EE">
+  <section id="career-record" class="about-v3__section about-record" aria-labelledby="aboutRecordTitle" data-nav-marker="04" data-nav-label="Career" data-nav-colour="#7CDCC3">
     <div class="about-v3__inner">
       <header class="about-v3__section-header reveal">
         <span class="about-v3__ghost" aria-hidden="true">04</span>

@@ -17,11 +17,6 @@ permalink: /image-sitemap.xml
       <image:title>{{ representative.name | xml_escape }}</image:title>
       <image:caption>{{ representative.caption | xml_escape }}</image:caption>
     </image:image>
-    <image:image>
-      <image:loc>{{ '/assets/img/gallery/portraits/hero-green-shirt-cutout.png' | absolute_url | replace: " ", "%20" | xml_escape }}</image:loc>
-      <image:title>Valentine Golden Ghanem, medical scientist and epidemiologist</image:title>
-      <image:caption>Portrait of Valentine Golden Ghanem, Principal Biomedical Scientist, epidemiologist and public health researcher.</image:caption>
-    </image:image>
   </url>
   <url>
     <loc>{{ '/about/' | absolute_url | xml_escape }}</loc>
@@ -29,6 +24,11 @@ permalink: /image-sitemap.xml
       <image:loc>{{ representative.content_url | absolute_url | replace: " ", "%20" | xml_escape }}</image:loc>
       <image:title>{{ representative.name | xml_escape }}</image:title>
       <image:caption>{{ representative.caption | xml_escape }}</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>{{ '/assets/img/hero/about-cocobod-70-portrait-1086.webp' | absolute_url | xml_escape }}</image:loc>
+      <image:title>Valentine Golden Ghanem</image:title>
+      <image:caption>Valentine Golden Ghanem, arms crossed, in a Ghana COCOBOD 70th Anniversary patterned shirt.</image:caption>
     </image:image>
   </url>
   <url>
@@ -54,9 +54,9 @@ permalink: /image-sitemap.xml
   <url>
     <loc>{{ '/map/' | absolute_url | xml_escape }}</loc>
     <image:image>
-      <image:loc>{{ '/assets/img/community/goaso-2024/with-ceo.jpg' | absolute_url | replace: " ", "%20" | xml_escape }}</image:loc>
-      <image:title>Valentine Golden Ghanem at the 2024 Goaso medical screening</image:title>
-      <image:caption>Valentine Golden Ghanem with the Cocoa Clinic medical team and cocoa-sector community members during the 2024 Goaso health screening.</image:caption>
+      <image:loc>{{ '/assets/img/hero/map-street-portrait-1440.webp' | absolute_url | xml_escape }}</image:loc>
+      <image:title>Valentine Golden Ghanem, epidemiologist</image:title>
+      <image:caption>Valentine Golden Ghanem in a blue shirt and tie on a residential street.</image:caption>
     </image:image>
   </url>
   <url>

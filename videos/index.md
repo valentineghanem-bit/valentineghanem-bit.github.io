@@ -11,11 +11,20 @@ extra_css: ["video-watch.css"]
 {% include nav-v3.html %}
 <main class="video-watch" id="main-content">
   <div class="video-watch__shell">
+    <div class="video-watch__hero">
+    <figure class="video-watch__portrait">
+      <img src="{{ '/assets/img/hero/videos-tuxedo-portrait-1023.webp' | relative_url }}"
+           srcset="{{ '/assets/img/hero/videos-tuxedo-portrait-640.webp' | relative_url }} 640w, {{ '/assets/img/hero/videos-tuxedo-portrait-1023.webp' | relative_url }} 1023w"
+           sizes="(min-width: 900px) 34vw, 100vw"
+           alt="Valentine Golden Ghanem in a black tuxedo and bow tie, studio portrait"
+           width="1023" height="1537" fetchpriority="high">
+    </figure>
     <header class="video-watch__header">
       <p class="video-watch__eyebrow">Video records / {{ videos.size }} recordings</p>
-      <h1>Videos</h1>
+      <h1>Video <span>records.</span></h1>
       <p>Recognition, graduation and community health work by Valentine Golden Ghanem. Each recording has its own page with a summary and details. All of them are also on <a href="https://www.youtube.com/@ValentineGhanem" rel="noopener" target="_blank">his YouTube channel</a>.</p>
     </header>
+    </div>
     <ul class="video-index" role="list">
       {% for v in videos %}
       <li class="video-index__item">

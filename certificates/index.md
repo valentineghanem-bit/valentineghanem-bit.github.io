@@ -25,23 +25,16 @@ jsonld: "certificates"
            id="certificates-top"
            data-nav-marker="00"
            data-nav-label="CPD"
-           data-nav-colour="#F87171"
+           data-nav-colour="#E8957A"
            aria-labelledby="certificatesHeroTitle">
-    <a class="certificates-hero__document"
-       href="{{ '/assets/files/cpd/2026-gamls-greater-accra-categories-abc.pdf' | relative_url }}"
-       target="_blank"
-       rel="noopener"
-       aria-label="Open the 2026 GAMLS Greater Accra continuing professional development certificate awarded to Valentine Golden Ghanem">
-      <img src="{{ '/assets/img/certificates/gamls-greater-accra-2026-cpd-certificate.webp' | relative_url }}"
-           alt="Twenty-three-point 2026 continuing professional development certificate awarded to Valentine Golden Ghanem by the Ghana Association of Medical Laboratory Scientists, Greater Accra Region"
-           width="1400"
-           height="788"
-           fetchpriority="high">
-      <span class="certificates-hero__document-caption">
-        <b>Source document</b>
-        <span>GAMLS Greater Accra / 2026 / 23 CPD points</span>
-      </span>
-    </a>
+    <img class="certificates-hero__portrait"
+         src="{{ '/assets/img/hero/certificates-graduation-portrait-1440.webp' | relative_url }}"
+         srcset="{{ '/assets/img/hero/certificates-graduation-portrait-800.webp' | relative_url }} 800w, {{ '/assets/img/hero/certificates-graduation-portrait-1440.webp' | relative_url }} 1440w"
+         sizes="(min-width: 1024px) 50vw, 100vw"
+         alt="Valentine Golden Ghanem in academic dress holding his degree scroll, University of East London graduation, 2026"
+         width="1440"
+         height="1440"
+         fetchpriority="high">
 
     <div class="certificates-shell certificates-hero__inner">
       <div class="certificates-hero__copy">
@@ -111,7 +104,7 @@ jsonld: "certificates"
            id="cpd-register"
            data-nav-marker="01"
            data-nav-label="Archive"
-           data-nav-colour="#A78BFA"
+           data-nav-colour="#D9C9A3"
            aria-labelledby="cpdArchiveTitle">
     <div class="certificates-shell">
       <div class="section__ghost-wrap">

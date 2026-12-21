@@ -25,7 +25,7 @@ extra_js: ["community-fx.js"]
            id="community-top"
            data-nav-marker="00"
            data-nav-label="Community"
-           data-nav-colour="#34D399"
+           data-nav-colour="#4FBF97"
            aria-labelledby="community-title">
     <div class="community-shell community-hero__layout">
       <div class="community-hero__copy">
@@ -56,10 +56,13 @@ extra_js: ["community-fx.js"]
 
       <div class="community-hero__media" aria-label="Selected field photographs">
         <figure class="community-hero__photo community-hero__photo--primary">
-          <img src="{{ '/assets/img/community/kofikrom-2023/screening-exercise.jpg' | relative_url }}"
-               alt="Community medical screening at Kofikrom documented in the field record of Valentine Golden Ghanem"
+          <img src="{{ '/assets/img/hero/community-ambulance-portrait-1440.webp' | relative_url }}"
+               srcset="{{ '/assets/img/hero/community-ambulance-portrait-800.webp' | relative_url }} 800w, {{ '/assets/img/hero/community-ambulance-portrait-1440.webp' | relative_url }} 1440w"
+               sizes="(min-width: 1024px) 64vw, 100vw"
+               alt="Valentine Golden Ghanem making a heart sign beside a Cocoa Clinic ambulance"
+               width="1440" height="1080"
                fetchpriority="high">
-          <figcaption><span>Kofikrom</span><strong>Field screening / 2023</strong></figcaption>
+          <figcaption><span>Cocoa Clinic</span><strong>Community health</strong></figcaption>
         </figure>
         <figure class="community-hero__photo community-hero__photo--secondary">
           <img src="{{ '/assets/img/community/agona-swedru-2024/group-pic.jpg' | relative_url }}"
@@ -101,7 +104,7 @@ extra_js: ["community-fx.js"]
            data-community-section="screening"
            data-nav-marker="01"
            data-nav-label="Screening"
-           data-nav-colour="#34D399"
+           data-nav-colour="#4FBF97"
            aria-labelledby="screening-title">
     <div class="community-shell community-section__layout">
       <header class="community-section__header">
@@ -112,7 +115,7 @@ extra_js: ["community-fx.js"]
       </header>
       <div class="community-ledger">
         {% for event in site.data.community_activities.medical_screening %}
-          {% include community-event.html event=event index=event_index filter="screening" category="Medical screening" accent="#34D399" icon="fa-solid fa-stethoscope" open=forloop.first %}
+          {% include community-event.html event=event index=event_index filter="screening" category="Medical screening" accent="#4FBF97" icon="fa-solid fa-stethoscope" open=forloop.first %}
           {%- assign event_index = event_index | plus: 1 -%}
         {% endfor %}
       </div>
@@ -124,7 +127,7 @@ extra_js: ["community-fx.js"]
            data-community-section="learning"
            data-nav-marker="02"
            data-nav-label="Learning"
-           data-nav-colour="#FBBF24"
+           data-nav-colour="#F0B68D"
            aria-labelledby="learning-title">
     <div class="community-shell community-section__layout">
       <header class="community-section__header">
@@ -135,7 +138,7 @@ extra_js: ["community-fx.js"]
       </header>
       <div class="community-ledger">
         {% for event in site.data.community_activities.conferences %}
-          {% include community-event.html event=event index=event_index filter="learning" category="Conference or technical training" accent="#FBBF24" icon="fa-solid fa-microscope" open=forloop.first %}
+          {% include community-event.html event=event index=event_index filter="learning" category="Conference or technical training" accent="#F0B68D" icon="fa-solid fa-microscope" open=forloop.first %}
           {%- assign event_index = event_index | plus: 1 -%}
         {% endfor %}
       </div>
@@ -147,7 +150,7 @@ extra_js: ["community-fx.js"]
            data-community-section="engagement"
            data-nav-marker="03"
            data-nav-label="Engagement"
-           data-nav-colour="#A78BFA"
+           data-nav-colour="#D9C9A3"
            aria-labelledby="engagement-title">
     <div class="community-shell community-section__layout">
       <header class="community-section__header">
@@ -158,7 +161,7 @@ extra_js: ["community-fx.js"]
       </header>
       <div class="community-ledger">
         {% for event in site.data.community_activities.outreach %}
-          {% include community-event.html event=event index=event_index filter="engagement" category="Public engagement" accent="#A78BFA" icon="fa-solid fa-people-group" open=forloop.first %}
+          {% include community-event.html event=event index=event_index filter="engagement" category="Public engagement" accent="#D9C9A3" icon="fa-solid fa-people-group" open=forloop.first %}
           {%- assign event_index = event_index | plus: 1 -%}
         {% endfor %}
       </div>

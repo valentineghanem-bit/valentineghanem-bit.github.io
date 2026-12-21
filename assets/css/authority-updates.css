@@ -1,12 +1,12 @@
 .v3-scope {
-  --authority-midnight: #0b1120;
-  --authority-slate: #1e293b;
+  --authority-midnight: #0E1A16;
+  --authority-slate: #1E302C;
   --authority-paper: #f8fafc;
-  --authority-ink: #0f172a;
+  --authority-ink: #0E1A16;
   --authority-muted: #cbd5e1;
-  --authority-cyan: #22d3ee;
-  --authority-amber: #fbbf24;
-  --authority-violet: #a78bfa;
+  --authority-cyan: #7CDCC3;
+  --authority-amber: #F0B68D;
+  --authority-violet: #D9C9A3;
 }
 .v3-scope .home-authority-awards {
   margin: 32px auto 0;
@@ -14,7 +14,8 @@
   padding: 24px;
   border: 1px solid rgba(148, 163, 184, .22);
   border-left: 3px solid var(--authority-amber);
-  background: rgba(15, 23, 42, .64);
+  background: #0E1A16;
+  border-radius: 20px;
 }
 .v3-scope .home-authority-awards__heading p {
   margin: 0 0 8px;
@@ -40,7 +41,7 @@
   gap: 8px;
   padding: 24px;
   border: 1px solid rgba(148, 163, 184, .24);
-  background: rgba(30, 41, 59, .74);
+  background: rgba(30, 48, 44, .74);
   color: #e2e8f0;
   text-decoration: none;
   transition: border-color .18s ease, background-color .18s ease, transform .18s ease;
@@ -50,10 +51,10 @@
 .v3-scope .home-authority-award small { color: #cbd5e1; font-size: .84rem; line-height: 1.6; }
 .v3-scope .home-authority-award b { margin-top: auto; color: #67e8f9; font-size: .78rem; }
 .v3-scope .home-authority-award--media { border-top: 2px solid var(--authority-cyan); }
-.v3-scope .home-authority-award:hover { border-color: var(--authority-cyan); background: rgba(30, 41, 59, .98); transform: translateY(-2px); }
+.v3-scope .home-authority-award:hover { border-color: var(--authority-cyan); background: rgba(30, 48, 44, .98); transform: translateY(-2px); }
 .v3-scope .home-authority-award:active { transform: translateY(1px); }
 .v3-scope .home-authority-award:focus-visible,
-.v3-scope .home-authority-awards__archive:focus-visible { outline: 3px solid #fbbf24; outline-offset: 3px; }
+.v3-scope .home-authority-awards__archive:focus-visible { outline: 3px solid #F0B68D; outline-offset: 3px; }
 .v3-scope .home-authority-awards__archive {
   display: inline-flex;
   min-height: 44px;
@@ -66,10 +67,10 @@
 }
 
 .v3-scope .certificate-awards { padding: 56px 0; background: #f8fafc; }
-.v3-scope .certificate-awards h2 { margin: 0; color: #0f172a; font: 700 clamp(1.5rem, 3vw, 2.2rem)/1.2 "Space Grotesk", sans-serif; }
+.v3-scope .certificate-awards h2 { margin: 0; color: #0E1A16; font: 700 clamp(1.5rem, 3vw, 2.2rem)/1.2 "Space Grotesk", sans-serif; }
 .v3-scope .certificate-awards__intro { max-width: 780px; margin: 10px 0 24px; color: #526079; line-height: 1.65; }
 .v3-scope .certificate-awards__grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 16px; }
-.v3-scope .certificate-awards__item { display: flex; min-height: 180px; flex-direction: column; gap: 10px; padding: 22px; border: 1px solid #cbd5e1; border-top: 3px solid #f59e0b; background: #fff; color: #0f172a; text-decoration: none; }
+.v3-scope .certificate-awards__item { display: flex; min-height: 180px; flex-direction: column; gap: 10px; padding: 22px; border: 1px solid #cbd5e1; border-top: 3px solid #B85D2B; background: #fff; color: #0E1A16; text-decoration: none; }
 .v3-scope .certificate-awards__item > span { color: #6b21a8; font: 700 .72rem/1.45 "Fira Code", monospace; text-transform: uppercase; }
 .v3-scope .certificate-awards__item strong { font: 700 1.05rem/1.4 "Space Grotesk", sans-serif; }
 .v3-scope .certificate-awards__item small { color: #475569; line-height: 1.6; }

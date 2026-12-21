@@ -1,0 +1,420 @@
+/* Home hero v4 (Dec 2026): full-bleed navy-suit portrait, adapted from the
+   Verdant Meridian study. The portrait sits on the right and fades into the
+   page background through a mask and a scrim, so the copy column stays
+   readable in every theme. The name is the H1; the outbreak-surveillance
+   line becomes the lede; the long bio moved to section 01.
+   The signature is Valentine's own, at his request: drawn on a canvas at
+   web size only (880 px source for sharp high-density display, his blue ink in
+   light themes, a pale blue tint in dark themes), with right-click, drag and selection disabled. */
+
+.v3-scope .home-hero--portrait {
+  --hero-bg: 248, 250, 252;
+  --hero-ink: #0B1A16;
+  --hero-ink-2: #334155;
+  --hero-muted: #3A4742;
+  --hero-accent: #0B5D4B;
+  --hero-accent-ink: #FFFFFF;
+  --hero-rule: rgba(15, 34, 29, 0.14);
+  --hero-pill-bg: rgba(255, 255, 255, 0.72);
+  background: rgb(var(--hero-bg));
+}
+
+html[data-v2-theme="dark"] .v3-scope .home-hero--portrait,
+html[data-v2-theme="dim"] .v3-scope .home-hero--portrait {
+  --hero-bg: 11, 17, 32;
+  --hero-ink: #F8FAFC;
+  --hero-ink-2: #CBD5E1;
+  --hero-muted: #94A3B8;
+  --hero-accent: #4FBF97;
+  --hero-accent-ink: #052E1F;
+  --hero-rule: rgba(248, 250, 252, 0.16);
+  --hero-pill-bg: rgba(15, 34, 29, 0.66);
+}
+
+/* ---- Portrait bleed ---------------------------------------------------- */
+.v3-scope .home-hero__bleed {
+  position: absolute;
+  inset: 0 0 auto auto;
+  height: min(100%, 100svh);
+  width: min(58%, 900px);
+  z-index: 0;
+  overflow: hidden;
+  pointer-events: none;
+  -webkit-mask-image: linear-gradient(90deg, transparent 0%, #000 32%);
+  mask-image: linear-gradient(90deg, transparent 0%, #000 32%);
+}
+
+.v3-scope .home-hero__bleed picture {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.v3-scope .home-hero__bleed img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 55% 12%;
+}
+
+html[data-v2-theme="dark"] .v3-scope .home-hero__bleed img,
+html[data-v2-theme="dim"] .v3-scope .home-hero__bleed img {
+  filter: brightness(0.7) contrast(1.08);
+}
+
+html[data-v2-theme="dark"] .v3-scope .home-hero__scrim,
+html[data-v2-theme="dim"] .v3-scope .home-hero__scrim {
+  box-shadow: inset -120px 80px 160px -40px rgba(var(--hero-bg), 0.85);
+}
+
+/* Stat cards sit over the portrait's lower edge: keep them opaque so all
+   five read the same. */
+.v3-scope .home-hero--portrait .glass-card {
+  background: rgb(var(--hero-bg));
+}
+
+.v3-scope .home-hero__scrim {
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(90deg,
+      rgba(var(--hero-bg), 1) 0%,
+      rgba(var(--hero-bg), 0.82) 26%,
+      rgba(var(--hero-bg), 0.18) 62%,
+      rgba(var(--hero-bg), 0.02) 100%),
+    linear-gradient(180deg,
+      rgba(var(--hero-bg), 0.5) 0%,
+      rgba(var(--hero-bg), 0) 22%,
+      rgba(var(--hero-bg), 0) 62%,
+      rgba(var(--hero-bg), 0.92) 90%,
+      rgba(var(--hero-bg), 1) 100%);
+}
+
+/* ---- Copy column ------------------------------------------------------- */
+.v3-scope .home-hero--portrait .home-hero__content {
+  max-width: 720px;
+  padding-block: clamp(12px, 2vh, 28px);
+}
+
+.v3-scope .home-hero__name {
+  margin: 0 0 16px;
+  color: var(--hero-ink);
+  font-family: "Plus Jakarta Sans", system-ui, sans-serif;
+  font-size: clamp(3rem, 7vw, 6rem);
+  font-weight: 800;
+  letter-spacing: -0.045em;
+  line-height: 0.95;
+}
+
+.v3-scope .home-hero__name-given,
+.v3-scope .home-hero__name-family {
+  display: block;
+}
+
+.v3-scope .home-hero__name-family {
+  color: var(--hero-accent);
+  font-family: "Newsreader", Georgia, serif;
+  font-style: italic;
+  font-weight: 400;
+  letter-spacing: -0.02em;
+  line-height: 1.02;
+}
+
+.v3-scope .home-hero__role {
+  margin: 0 0 16px;
+  color: var(--hero-ink-2);
+  font-family: "Plus Jakarta Sans", system-ui, sans-serif;
+  font-size: 0.9375rem;
+  font-weight: 600;
+  line-height: 1.5;
+}
+
+.v3-scope .home-hero__lede {
+  max-width: 34ch;
+  margin: 0 0 28px;
+  color: var(--hero-ink-2);
+  font-size: clamp(1.125rem, 1.7vw, 1.375rem);
+  font-weight: 400;
+  line-height: 1.5;
+}
+
+.v3-scope .home-hero__lede strong {
+  color: var(--hero-ink);
+  font-weight: 700;
+}
+
+/* Stylised name + registrations */
+.v3-scope .home-hero__sign {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 20px;
+  margin: 0 0 32px;
+}
+
+.v3-scope .sig-container {
+  position: relative;
+  display: inline-block;
+  width: min(440px, 86vw);
+  aspect-ratio: 880 / 466;
+  margin: -8px 0 4px -6px;
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-touch-callout: none;
+}
+
+.v3-scope .sig-container .sig-canvas {
+  width: 100%;
+  height: 100%;
+  display: block;
+  pointer-events: none;
+}
+
+.v3-scope .sig-container .sig-overlay {
+  position: absolute;
+  inset: 0;
+}
+
+.v3-scope .home-hero__registrations {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 18px;
+  margin: 0 0 24px;
+  color: var(--hero-muted);
+  font-family: "Fira Code", monospace;
+  font-size: 0.75rem;
+  letter-spacing: 0.04em;
+  line-height: 1.5;
+}
+
+/* Actions */
+.v3-scope .home-hero__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin: 0 0 24px;
+}
+
+.v3-scope .home-hero__btn {
+  display: inline-flex;
+  min-height: 48px;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 12px 24px;
+  border: 1px solid transparent;
+  border-radius: 999px;
+  font-size: 0.875rem;
+  font-weight: 700;
+  line-height: 1.2;
+  text-decoration: none;
+  transition: transform 160ms ease, background-color 160ms ease, border-color 160ms ease, box-shadow 160ms ease;
+}
+
+.v3-scope .home-hero__btn--primary {
+  background: var(--hero-accent);
+  color: var(--hero-accent-ink);
+  box-shadow: 0 10px 30px -12px rgba(4, 120, 87, 0.55);
+}
+
+.v3-scope .home-hero__btn--outline {
+  border-color: var(--hero-rule);
+  background: var(--hero-pill-bg);
+  color: var(--hero-ink);
+  -webkit-backdrop-filter: blur(8px);
+  backdrop-filter: blur(8px);
+}
+
+.v3-scope .home-hero__btn:hover {
+  transform: translateY(-1px);
+}
+
+.v3-scope .home-hero__btn--outline:hover {
+  border-color: var(--hero-accent);
+}
+
+.v3-scope .home-hero__btn:active {
+  transform: translateY(0);
+}
+
+.v3-scope .home-hero__btn:focus-visible,
+.v3-scope .home-ids a:focus-visible,
+.v3-scope .home-ids__copy:focus-visible {
+  outline: 2px solid var(--hero-accent);
+  outline-offset: 3px;
+}
+
+/* Workplace line */
+.v3-scope .home-hero--portrait .home-hero__workplace {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  margin: 0;
+  color: var(--hero-muted);
+  font-family: "Fira Code", monospace;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+}
+
+.v3-scope .home-hero__workplace-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--hero-accent);
+}
+
+/* ---- Verified identifier strip ---------------------------------------- */
+.v3-scope .home-ids {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px 20px;
+  width: 100%;
+  max-width: 72rem;
+  margin: 32px auto 0;
+  padding-top: 20px;
+  border-top: 1px solid var(--hero-rule);
+}
+
+.v3-scope .home-ids__label {
+  margin: 0;
+  color: var(--hero-accent);
+  font-family: "Fira Code", monospace;
+  font-size: 0.6875rem;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+.v3-scope .home-ids__list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.v3-scope .home-ids a,
+.v3-scope .home-ids__copy {
+  display: inline-flex;
+  min-height: 44px;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 14px;
+  border: 1px solid var(--hero-rule);
+  border-radius: 999px;
+  background: var(--hero-pill-bg);
+  color: var(--hero-ink-2);
+  font-family: "Fira Code", monospace;
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+  transition: border-color 160ms ease, color 160ms ease;
+}
+
+.v3-scope .home-ids a span {
+  color: var(--hero-muted);
+  font-weight: 400;
+}
+
+.v3-scope .home-ids a:hover,
+.v3-scope .home-ids__copy:hover {
+  border-color: var(--hero-accent);
+  color: var(--hero-ink);
+}
+
+.v3-scope .home-ids__copy[data-copied="true"] {
+  border-color: var(--hero-accent);
+  color: var(--hero-accent);
+}
+
+/* Bio, moved from the hero into section 01 */
+.v3-scope .home-bio {
+  max-width: 68ch;
+  margin: 20px 0 0;
+  color: var(--vl-ink-2, #3A4742);
+  font-size: 1.0625rem;
+  line-height: 1.7;
+}
+
+html[data-v2-theme="dark"] .v3-scope .home-bio,
+html[data-v2-theme="dim"] .v3-scope .home-bio {
+  color: #CBD5E1;
+}
+
+/* ---- Responsive -------------------------------------------------------- */
+@media (max-width: 1023px) {
+  .v3-scope .home-hero--portrait {
+    padding-top: calc(min(68vh, 560px) - 40px) !important;
+  }
+
+  .v3-scope .home-hero__bleed {
+    inset: 0 0 auto 0;
+    width: 100%;
+    height: min(68vh, 560px);
+    -webkit-mask-image: linear-gradient(180deg, #000 60%, transparent 100%);
+    mask-image: linear-gradient(180deg, #000 60%, transparent 100%);
+  }
+
+  .v3-scope .home-hero__bleed img {
+    object-position: 50% 6%;
+  }
+
+  .v3-scope .home-hero__scrim {
+    background: linear-gradient(180deg,
+      rgba(var(--hero-bg), 0.35) 0%,
+      rgba(var(--hero-bg), 0) 20%,
+      rgba(var(--hero-bg), 0) 62%,
+      rgba(var(--hero-bg), 1) 100%);
+  }
+
+  html[data-v2-theme="dark"] .v3-scope .home-hero__scrim,
+  html[data-v2-theme="dim"] .v3-scope .home-hero__scrim {
+    box-shadow: none;
+  }
+}
+
+@media (max-width: 639px) {
+  .v3-scope .home-hero__name {
+    font-size: clamp(2.75rem, 14vw, 3.5rem);
+  }
+
+  .v3-scope .home-hero__registrations {
+    flex-direction: column;
+  }
+
+  .v3-scope .home-hero__btn {
+    width: 100%;
+  }
+
+  .v3-scope .home-ids__list {
+    width: 100%;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .v3-scope .home-hero__btn,
+  .v3-scope .home-ids a,
+  .v3-scope .home-ids__copy {
+    transition: none;
+  }
+
+  .v3-scope .home-hero__btn:hover {
+    transform: none;
+  }
+}
+
+/* QA: availability pill text needs a darker emerald on light themes. */
+html:not([data-v2-theme="dark"]):not([data-v2-theme="dim"]) .v3-scope .home-hero__availability .text-emerald-600 {
+  color: #0B5D4B;
+}
+
+/* QA: the old hero's 1024-1439px rule forced 10px under the role line. */
+.v3-scope .home-hero--portrait .home-hero__role {
+  margin-bottom: 16px !important;
+}

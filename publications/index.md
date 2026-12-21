@@ -23,7 +23,7 @@ extra_js: ["publications-v5.js"]
   <section class="publications-hero"
            data-nav-marker="00"
            data-nav-label="Top"
-           data-nav-colour="#A78BFA"
+           data-nav-colour="#D9C9A3"
            aria-labelledby="publicationsHeroTitle">
     <img class="publications-hero__background"
          src="{{ '/assets/img/gallery/portraits/medical-team-dispensing.jpg' | relative_url }}"
@@ -65,7 +65,7 @@ extra_js: ["publications-v5.js"]
            id="scholarly-record"
            data-nav-marker="01"
            data-nav-label="Record"
-           data-nav-colour="#22D3EE"
+           data-nav-colour="#7CDCC3"
            aria-labelledby="scholarlyRecordTitle">
     <div class="publications-shell">
       <header class="publications-section__header">
@@ -195,7 +195,7 @@ extra_js: ["publications-v5.js"]
            id="research-connections"
            data-nav-marker="02"
            data-nav-label="Artifacts"
-           data-nav-colour="#34D399"
+           data-nav-colour="#4FBF97"
            aria-labelledby="researchConnectionsTitle">
     <div class="publications-shell">
       <header class="publications-section__header publications-section__header--dark">
@@ -254,7 +254,7 @@ extra_js: ["publications-v5.js"]
            id="academic-service"
            data-nav-marker="03"
            data-nav-label="Service"
-           data-nav-colour="#FBBF24"
+           data-nav-colour="#F0B68D"
            aria-labelledby="academicServiceTitle">
     <div class="publications-shell">
       <header class="publications-section__header">
@@ -289,7 +289,7 @@ extra_js: ["publications-v5.js"]
            id="research-identifiers"
            data-nav-marker="04"
            data-nav-label="Profiles"
-           data-nav-colour="#A78BFA"
+           data-nav-colour="#D9C9A3"
            aria-labelledby="researchIdentifiersTitle">
     <div class="publications-shell publications-identifiers__layout">
       <header class="publications-section__header publications-section__header--dark">
@@ -302,12 +302,12 @@ extra_js: ["publications-v5.js"]
         </span>
       </header>
       <nav class="publications-profile-list" aria-label="Research profiles of Valentine Golden Ghanem">
-        <a href="https://orcid.org/0009-0002-8332-0220" target="_blank" rel="noopener" style="--profile-accent:#34D399"><i class="fa-brands fa-orcid" aria-hidden="true"></i><span><strong>ORCID</strong><small>0009-0002-8332-0220</small></span></a>
-        <a href="https://scholar.google.com/citations?user=06JdyxMAAAAJ" target="_blank" rel="noopener" style="--profile-accent:#22D3EE"><i class="fa-solid fa-graduation-cap" aria-hidden="true"></i><span><strong>Google Scholar</strong><small>Author profile and citations</small></span></a>
-        <a href="https://www.webofscience.com/wos/author/record/NRA-8276-2025" target="_blank" rel="noopener" style="--profile-accent:#FBBF24"><i class="fa-solid fa-magnifying-glass-chart" aria-hidden="true"></i><span><strong>Web of Science</strong><small>Researcher record NRA-8276-2025</small></span></a>
-        <a href="https://www.semanticscholar.org/author/Valentine-Golden-Ghanem/2368956236" target="_blank" rel="noopener" style="--profile-accent:#A78BFA"><i class="fa-solid fa-book-open-reader" aria-hidden="true"></i><span><strong>Semantic Scholar</strong><small>Author and topic index</small></span></a>
-        <a href="https://www.researchgate.net/profile/Valentine-Ghanem" target="_blank" rel="noopener" style="--profile-accent:#F87171"><i class="fa-brands fa-researchgate" aria-hidden="true"></i><span><strong>ResearchGate</strong><small>Research profile</small></span></a>
-        <a href="https://sciprofiles.com/profile/valentineghanem" target="_blank" rel="noopener" style="--profile-accent:#34D399"><i class="fa-solid fa-id-card-clip" aria-hidden="true"></i><span><strong>SciProfiles</strong><small>Author profile and publication record</small></span></a>
+        <a href="https://orcid.org/0009-0002-8332-0220" target="_blank" rel="noopener" style="--profile-accent:#4FBF97"><i class="fa-brands fa-orcid" aria-hidden="true"></i><span><strong>ORCID</strong><small>0009-0002-8332-0220</small></span></a>
+        <a href="https://scholar.google.com/citations?user=06JdyxMAAAAJ" target="_blank" rel="noopener" style="--profile-accent:#7CDCC3"><i class="fa-solid fa-graduation-cap" aria-hidden="true"></i><span><strong>Google Scholar</strong><small>Author profile and citations</small></span></a>
+        <a href="https://www.webofscience.com/wos/author/record/NRA-8276-2025" target="_blank" rel="noopener" style="--profile-accent:#F0B68D"><i class="fa-solid fa-magnifying-glass-chart" aria-hidden="true"></i><span><strong>Web of Science</strong><small>Researcher record NRA-8276-2025</small></span></a>
+        <a href="https://www.semanticscholar.org/author/Valentine-Golden-Ghanem/2368956236" target="_blank" rel="noopener" style="--profile-accent:#D9C9A3"><i class="fa-solid fa-book-open-reader" aria-hidden="true"></i><span><strong>Semantic Scholar</strong><small>Author and topic index</small></span></a>
+        <a href="https://www.researchgate.net/profile/Valentine-Ghanem" target="_blank" rel="noopener" style="--profile-accent:#E8957A"><i class="fa-brands fa-researchgate" aria-hidden="true"></i><span><strong>ResearchGate</strong><small>Research profile</small></span></a>
+        <a href="https://sciprofiles.com/profile/valentineghanem" target="_blank" rel="noopener" style="--profile-accent:#4FBF97"><i class="fa-solid fa-id-card-clip" aria-hidden="true"></i><span><strong>SciProfiles</strong><small>Author profile and publication record</small></span></a>
         <a href="https://www.lens.org/lens/profile/692738672/scholar" target="_blank" rel="noopener" style="--profile-accent:#63D2FF"><i class="fa-solid fa-database" aria-hidden="true"></i><span><strong>Lens</strong><small>Scholarly works profile</small></span></a>
         <a href="https://papers.ssrn.com/Sol3/Cf_Dev/AbsByAuth.cfm?per_id=10047916" target="_blank" rel="noopener" style="--profile-accent:#FFE87A"><i class="fa-solid fa-file-lines" aria-hidden="true"></i><span><strong>SSRN</strong><small>Author abstract page</small></span></a>
       </nav>

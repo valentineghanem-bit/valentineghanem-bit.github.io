@@ -20,7 +20,7 @@ extra_js: ["skills-v4.js"]
   <section class="skills-hero"
            data-nav-marker="00"
            data-nav-label="Top"
-           data-nav-colour="#22D3EE"
+           data-nav-colour="#7CDCC3"
            aria-labelledby="skillsHeroTitle">
     <img class="skills-hero__background"
          src="{{ '/assets/img/gallery/portraits/outdoor-portrait-green-pattern.jpg' | relative_url }}"
@@ -63,17 +63,17 @@ extra_js: ["skills-v4.js"]
           <span>Methods are linked to interpretation and professional application.</span>
         </header>
         <div class="skills-hero__lanes">
-          <button type="button" data-hero-domain="Public Health" style="--domain-accent:#34D399">
+          <button type="button" data-hero-domain="Public Health" style="--domain-accent:#4FBF97">
             <span class="skills-hero__lane-mark"><i class="fa-solid fa-people-group" aria-hidden="true"></i></span>
             <span><strong>Public Health</strong><small>Surveillance, screening and programme interpretation</small></span>
             <i class="fa-solid fa-arrow-down" aria-hidden="true"></i>
           </button>
-          <button type="button" data-hero-domain="Data Science" style="--domain-accent:#A78BFA">
+          <button type="button" data-hero-domain="Data Science" style="--domain-accent:#D9C9A3">
             <span class="skills-hero__lane-mark"><i class="fa-solid fa-code" aria-hidden="true"></i></span>
             <span><strong>Data Science</strong><small>Modelling, spatial analysis and reproducible systems</small></span>
             <i class="fa-solid fa-arrow-down" aria-hidden="true"></i>
           </button>
-          <button type="button" data-hero-domain="Biomedical Science" style="--domain-accent:#F87171">
+          <button type="button" data-hero-domain="Biomedical Science" style="--domain-accent:#E8957A">
             <span class="skills-hero__lane-mark"><i class="fa-solid fa-flask-vial" aria-hidden="true"></i></span>
             <span><strong>Biomedical Science</strong><small>Chemistry, haematology, immunoassay, microscopy, microbiology and quality systems</small></span>
             <i class="fa-solid fa-arrow-down" aria-hidden="true"></i>
@@ -90,7 +90,7 @@ extra_js: ["skills-v4.js"]
            class="skills-practice"
            data-nav-marker="01"
            data-nav-label="Practice"
-           data-nav-colour="#34D399"
+           data-nav-colour="#4FBF97"
            aria-labelledby="skillsPracticeTitle">
     <div class="skills-v4__inner">
       <header class="skills-v4__section-header">
@@ -105,13 +105,13 @@ extra_js: ["skills-v4.js"]
 
       <div class="skills-practice__workspace">
         <div class="skills-practice__domains" role="tablist" aria-label="Practice domains">
-          <button type="button" id="skills-domain-public-health" role="tab" aria-selected="true" aria-controls="skillsPracticeInspector" tabindex="0" data-practice-domain="Public Health" style="--domain-accent:#34D399">
+          <button type="button" id="skills-domain-public-health" role="tab" aria-selected="true" aria-controls="skillsPracticeInspector" tabindex="0" data-practice-domain="Public Health" style="--domain-accent:#4FBF97">
             <span>01</span><strong>Public Health</strong><small>Population evidence</small>
           </button>
-          <button type="button" id="skills-domain-data-science" role="tab" aria-selected="false" aria-controls="skillsPracticeInspector" tabindex="-1" data-practice-domain="Data Science" style="--domain-accent:#A78BFA">
+          <button type="button" id="skills-domain-data-science" role="tab" aria-selected="false" aria-controls="skillsPracticeInspector" tabindex="-1" data-practice-domain="Data Science" style="--domain-accent:#D9C9A3">
             <span>02</span><strong>Data Science</strong><small>Analytical systems</small>
           </button>
-          <button type="button" id="skills-domain-biomedical-science" role="tab" aria-selected="false" aria-controls="skillsPracticeInspector" tabindex="-1" data-practice-domain="Biomedical Science" style="--domain-accent:#F87171">
+          <button type="button" id="skills-domain-biomedical-science" role="tab" aria-selected="false" aria-controls="skillsPracticeInspector" tabindex="-1" data-practice-domain="Biomedical Science" style="--domain-accent:#E8957A">
             <span>03</span><strong>Biomedical Science</strong><small>Diagnostic evidence</small>
           </button>
         </div>
@@ -185,7 +185,7 @@ extra_js: ["skills-v4.js"]
            class="skills-registry"
            data-nav-marker="02"
            data-nav-label="Methods"
-           data-nav-colour="#A78BFA"
+           data-nav-colour="#D9C9A3"
            aria-labelledby="skillsRegistryTitle">
     <div class="skills-v4__inner">
       <header class="skills-v4__section-header skills-v4__section-header--light">

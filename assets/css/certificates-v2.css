@@ -1,14 +1,14 @@
 .v3-scope .certificates-v2 {
-  --certificates-ink: #0f172a;
+  --certificates-ink: #0E1A16;
   --certificates-body: #526079;
   --certificates-paper: #f8fafc;
   --certificates-line: rgba(100, 116, 139, 0.26);
-  --certificates-dark: #0b1120;
-  --certificates-mint: #34d399;
-  --certificates-cyan: #22d3ee;
-  --certificates-amber: #fbbf24;
-  --certificates-violet: #a78bfa;
-  --certificates-crimson: #f87171;
+  --certificates-dark: #0E1A16;
+  --certificates-mint: #4FBF97;
+  --certificates-cyan: #7CDCC3;
+  --certificates-amber: #F0B68D;
+  --certificates-violet: #D9C9A3;
+  --certificates-crimson: #E8957A;
   color: var(--certificates-ink);
   background: var(--certificates-paper);
   overflow: clip;
@@ -31,8 +31,8 @@
   min-height: min(700px, 100svh);
   color: #f8fafc;
   background:
-    radial-gradient(circle at 76% 22%, rgba(248, 113, 113, 0.13), transparent 28%),
-    radial-gradient(circle at 88% 78%, rgba(167, 139, 250, 0.12), transparent 30%),
+    radial-gradient(circle at 76% 22%, rgba(232, 149, 122, 0.13), transparent 28%),
+    radial-gradient(circle at 88% 78%, rgba(217, 201, 163, 0.12), transparent 30%),
     var(--certificates-dark);
   isolation: isolate;
   overflow: hidden;
@@ -45,8 +45,8 @@
   inset: 0;
   pointer-events: none;
   background:
-    linear-gradient(90deg, rgba(6, 12, 25, 0.99) 0%, rgba(6, 12, 25, 0.97) 38%, rgba(6, 12, 25, 0.7) 58%, rgba(6, 12, 25, 0.1) 100%),
-    linear-gradient(0deg, rgba(6, 12, 25, 0.96) 0%, transparent 42%);
+    linear-gradient(90deg, rgba(6, 20, 16, 0.99) 0%, rgba(6, 20, 16, 0.97) 38%, rgba(6, 20, 16, 0.7) 58%, rgba(6, 20, 16, 0.1) 100%),
+    linear-gradient(0deg, rgba(6, 20, 16, 0.96) 0%, transparent 42%);
 }
 
 .v3-scope .certificates-hero::after {
@@ -173,13 +173,13 @@
 .v3-scope .certificates-hero__actions .certificates-action--secondary {
   border-color: rgba(203, 213, 225, 0.42);
   color: #f8fafc;
-  background: rgba(15, 23, 42, 0.54);
+  background: rgba(15, 34, 29, 0.54);
 }
 
 .v3-scope .certificates-hero__actions a:hover {
   border-color: var(--certificates-cyan);
   background: var(--certificates-cyan);
-  color: #07111f;
+  color: #0A1411;
   transform: translateY(-2px);
 }
 
@@ -271,7 +271,7 @@
   position: absolute;
   z-index: -1;
   inset: 12% -4% -10% 7%;
-  background: rgba(2, 6, 23, 0.72);
+  background: rgba(2, 19, 13, 0.72);
   filter: blur(30px);
 }
 
@@ -279,7 +279,7 @@
   width: 100%;
   height: auto;
   display: block;
-  border: 1px solid rgba(251, 191, 36, 0.42);
+  border: 1px solid rgba(240, 182, 141, 0.42);
   box-shadow: 0 26px 70px rgba(0, 0, 0, 0.4);
   filter: saturate(0.92) contrast(1.03) brightness(0.96);
 }
@@ -402,7 +402,7 @@
 
 .v3-scope .certificates-year-index button:hover,
 .v3-scope .certificates-year-index button[aria-current="true"] {
-  color: #07111f;
+  color: #0A1411;
   background: var(--year-accent, var(--certificates-cyan));
 }
 
@@ -444,8 +444,8 @@
   position: relative;
   padding: 108px 0 120px;
   background:
-    linear-gradient(125deg, rgba(248, 113, 113, 0.05), transparent 32%),
-    linear-gradient(300deg, rgba(167, 139, 250, 0.07), transparent 38%),
+    linear-gradient(125deg, rgba(232, 149, 122, 0.05), transparent 32%),
+    linear-gradient(300deg, rgba(217, 201, 163, 0.07), transparent 38%),
     var(--certificates-paper);
 }
 
@@ -571,7 +571,7 @@
 .v3-scope .cpd-control input:focus-visible,
 .v3-scope .cpd-control select:focus-visible {
   border-color: var(--certificates-cyan);
-  box-shadow: 0 0 0 3px rgba(34, 211, 238, 0.2);
+  box-shadow: 0 0 0 3px rgba(124, 220, 195, 0.2);
 }
 
 .v3-scope .cpd-register__reset {
@@ -599,7 +599,7 @@
 .v3-scope .cpd-register__reset:hover {
   border-color: var(--certificates-crimson);
   color: #7f1d1d;
-  background: rgba(248, 113, 113, 0.09);
+  background: rgba(232, 149, 122, 0.09);
 }
 
 .v3-scope .cpd-register__reset:active {
@@ -677,7 +677,7 @@
   padding: 13px 16px;
   border-top: 1px solid var(--certificates-line);
   color: var(--certificates-ink);
-  background: rgba(15, 23, 42, 0.035);
+  background: rgba(15, 34, 29, 0.035);
   font-family: "Fira Code", monospace;
   font-size: 0.72rem;
   font-weight: 800;
@@ -714,15 +714,15 @@
 }
 
 .v3-scope [data-cpd-record-trigger]:hover {
-  background: rgba(34, 211, 238, 0.08);
+  background: rgba(124, 220, 195, 0.08);
 }
 
 .v3-scope [data-cpd-record-trigger][aria-expanded="true"] {
-  color: #07111f;
+  color: #0A1411;
   background: linear-gradient(
     100deg,
-    rgba(52, 211, 153, 0.82),
-    rgba(34, 211, 238, 0.55)
+    rgba(79, 191, 151, 0.82),
+    rgba(124, 220, 195, 0.55)
   );
 }
 
@@ -820,7 +820,7 @@
 }
 
 .v3-scope [data-cpd-record-trigger][aria-expanded="true"] .cpd-record__source {
-  color: #0f172a;
+  color: #0E1A16;
 }
 
 .v3-scope .cpd-register__inspector {
@@ -842,8 +842,8 @@
   border-radius: 6px;
   color: #e2e8f0;
   background:
-    radial-gradient(circle at 92% 8%, rgba(167, 139, 250, 0.15), transparent 26%),
-    #0b1120;
+    radial-gradient(circle at 92% 8%, rgba(217, 201, 163, 0.15), transparent 26%),
+    #0E1A16;
   overflow: hidden;
 }
 
@@ -970,7 +970,7 @@
   padding: 0 16px;
   border: 1px solid var(--certificates-mint);
   border-radius: 5px;
-  color: #07111f;
+  color: #0A1411;
   background: var(--certificates-mint);
   font-size: 0.75rem;
   font-weight: 800;
@@ -1054,7 +1054,7 @@
   display: grid;
   place-items: center;
   border-radius: 50%;
-  color: #07111f;
+  color: #0A1411;
   background: var(--certificates-amber);
 }
 
@@ -1074,16 +1074,16 @@ html[data-v2-theme="dark"] .v3-scope .certificates-v2,
 html[data-v2-theme="dim"] .v3-scope .certificates-v2 {
   --certificates-ink: #f1f5f9;
   --certificates-body: #b8c3d5;
-  --certificates-paper: #0b1120;
+  --certificates-paper: #0E1A16;
   --certificates-line: rgba(148, 163, 184, 0.24);
 }
 
 html[data-v2-theme="dark"] .v3-scope .certificates-archive,
 html[data-v2-theme="dim"] .v3-scope .certificates-archive {
   background:
-    linear-gradient(125deg, rgba(248, 113, 113, 0.07), transparent 32%),
-    linear-gradient(300deg, rgba(167, 139, 250, 0.08), transparent 38%),
-    #0b1120;
+    linear-gradient(125deg, rgba(232, 149, 122, 0.07), transparent 32%),
+    linear-gradient(300deg, rgba(217, 201, 163, 0.08), transparent 38%),
+    #0E1A16;
 }
 
 html[data-v2-theme="dark"] .v3-scope .cpd-control input,
@@ -1091,7 +1091,7 @@ html[data-v2-theme="dim"] .v3-scope .cpd-control input,
 html[data-v2-theme="dark"] .v3-scope .cpd-control select,
 html[data-v2-theme="dim"] .v3-scope .cpd-control select {
   color: #e2e8f0;
-  background: rgba(15, 23, 42, 0.82);
+  background: rgba(15, 34, 29, 0.82);
 }
 
 html[data-v2-theme="dark"] .v3-scope .cpd-register__reset,
@@ -1171,7 +1171,7 @@ html[data-v2-theme="dim"] .v3-scope .cpd-record__brief {
 
   .v3-scope .certificates-hero::before {
     background:
-      linear-gradient(0deg, rgba(6, 12, 25, 1) 0%, rgba(6, 12, 25, 0.97) 52%, rgba(6, 12, 25, 0.58) 100%);
+      linear-gradient(0deg, rgba(6, 20, 16, 1) 0%, rgba(6, 20, 16, 0.97) 52%, rgba(6, 20, 16, 0.58) 100%);
   }
 
   .v3-scope .certificates-hero__document {

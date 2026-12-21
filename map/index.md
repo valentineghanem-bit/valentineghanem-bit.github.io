@@ -11,13 +11,15 @@ extra_js: ["vendor/echarts.min.js", "home-district-engine.js", "field-map.js", "
 {% include nav-v3.html %}
 
 <main class="map9" data-map9-root>
-  <section class="map9-hero" data-nav-marker="00" data-nav-label="Atlas" data-nav-colour="#63D2FF" aria-labelledby="map9-title">
+  <section class="map9-hero" data-nav-marker="00" data-nav-label="Atlas" data-nav-colour="#7CDCC3" aria-labelledby="map9-title">
     <img
       class="map9-hero__image"
-      src="{{ '/assets/img/community/goaso-2024/with-ceo.jpg' | relative_url }}"
-      alt="Valentine Golden Ghanem with the Cocoa Clinic medical team and cocoa-sector community members during the 2024 Goaso health screening"
-      width="1080"
-      height="1350"
+      src="{{ '/assets/img/hero/map-street-portrait-1440.webp' | relative_url }}"
+      srcset="{{ '/assets/img/hero/map-street-portrait-800.webp' | relative_url }} 800w, {{ '/assets/img/hero/map-street-portrait-1440.webp' | relative_url }} 1254w"
+      sizes="(min-width: 1024px) 72vw, 100vw"
+      alt="Valentine Golden Ghanem in a blue shirt and tie on a residential street"
+      width="1254"
+      height="1254"
       fetchpriority="high">
     <div class="map9-hero__veil" aria-hidden="true"></div>
     <div class="map9-shell map9-hero__content">
@@ -45,13 +47,13 @@ extra_js: ["vendor/echarts.min.js", "home-district-engine.js", "field-map.js", "
       </dl>
     </div>
     <div class="map9-hero__caption">
-      <span>Cocoa-farmers medical screening</span>
+      <span>Spatial epidemiology</span>
       <strong>Valentine Golden Ghanem</strong>
-      <small>Goaso / 6 November 2024</small>
+      <small>Epidemiologist / Ghana</small>
     </div>
   </section>
 
-  <section id="national-atlas" class="map9-atlas district-intelligence-section" data-nav-marker="01" data-nav-label="Explore" data-nav-colour="#9766E1" aria-labelledby="map9-atlas-title">
+  <section id="national-atlas" class="map9-atlas district-intelligence-section" data-nav-marker="01" data-nav-label="Explore" data-nav-colour="#D9C9A3" aria-labelledby="map9-atlas-title">
     <div class="map9-shell">
       <header class="map9-heading">
         <span class="map9-heading__number" aria-hidden="true">01</span>
@@ -163,7 +165,7 @@ extra_js: ["vendor/echarts.min.js", "home-district-engine.js", "field-map.js", "
     </div>
   </section>
 
-  <section id="comparative-context" class="map9-comparison" data-nav-marker="02" data-nav-label="Compare" data-nav-colour="#FFE87A" aria-labelledby="map9-comparison-title">
+  <section id="comparative-context" class="map9-comparison" data-nav-marker="02" data-nav-label="Compare" data-nav-colour="#F0B68D" aria-labelledby="map9-comparison-title">
     <div class="map9-shell">
       <header class="map9-heading map9-heading--dark">
         <span class="map9-heading__number" aria-hidden="true">02</span>
@@ -207,7 +209,7 @@ extra_js: ["vendor/echarts.min.js", "home-district-engine.js", "field-map.js", "
     </div>
   </section>
 
-  <section id="field-evidence" class="map9-field" data-nav-marker="03" data-nav-label="Field" data-nav-colour="#FF5964" aria-labelledby="map9-field-title">
+  <section id="field-evidence" class="map9-field" data-nav-marker="03" data-nav-label="Field" data-nav-colour="#E8957A" aria-labelledby="map9-field-title">
     <div class="map9-shell">
       <header class="map9-heading map9-heading--dark">
         <span class="map9-heading__number" aria-hidden="true">03</span>
@@ -284,7 +286,7 @@ extra_js: ["vendor/echarts.min.js", "home-district-engine.js", "field-map.js", "
     </div>
   </section>
 
-  <section id="evidence-provenance" class="map9-provenance" data-nav-marker="04" data-nav-label="Sources" data-nav-colour="#34D399" aria-labelledby="map9-provenance-title">
+  <section id="evidence-provenance" class="map9-provenance" data-nav-marker="04" data-nav-label="Sources" data-nav-colour="#4FBF97" aria-labelledby="map9-provenance-title">
     <div class="map9-shell map9-provenance__layout">
       <div class="map9-provenance__summary">
         <header class="map9-heading">

@@ -18,7 +18,7 @@ extra_js: ["gallery-morph.js", "fan-carousel.js"]
            aria-labelledby="gallery10-title"
            data-nav-marker="00"
            data-nav-label="Archive"
-           data-nav-colour="#9766E1">
+           data-nav-colour="#D9C9A3">
     <div class="gallery-morph__scroller">
       <div class="gallery-morph__stage">
         <div class="gallery-morph__collage" aria-hidden="true">
@@ -85,7 +85,7 @@ extra_js: ["gallery-morph.js", "fan-carousel.js"]
            class="gallery10-section gallery10-section--portraits"
            data-nav-marker="01"
            data-nav-label="Portraits"
-           data-nav-colour="#63D2FF"
+           data-nav-colour="#7CDCC3"
            aria-labelledby="gallery10-portraits-title">
     <div class="gallery10-shell">
       <header class="gallery10-heading">
@@ -141,7 +141,7 @@ extra_js: ["gallery-morph.js", "fan-carousel.js"]
            class="gallery10-section gallery10-section--field"
            data-nav-marker="02"
            data-nav-label="Field"
-           data-nav-colour="#FF5964"
+           data-nav-colour="#E8957A"
            aria-labelledby="gallery10-field-title">
     <div class="gallery10-shell">
       <header class="gallery10-heading gallery10-heading--dark">

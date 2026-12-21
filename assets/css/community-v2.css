@@ -1,15 +1,15 @@
 .community-v2 {
-  --community-ink: #10182b;
+  --community-ink: #10231D;
   --community-body: #526079;
   --community-paper: #f7fafc;
   --community-surface: rgba(255, 255, 255, 0.78);
   --community-line: rgba(100, 116, 139, 0.24);
-  --community-dark: #0b1120;
-  --community-dark-soft: #152038;
-  --community-mint: #34d399;
-  --community-cyan: #22d3ee;
-  --community-amber: #fbbf24;
-  --community-violet: #a78bfa;
+  --community-dark: #0E1A16;
+  --community-dark-soft: #162A24;
+  --community-mint: #4FBF97;
+  --community-cyan: #7CDCC3;
+  --community-amber: #F0B68D;
+  --community-violet: #D9C9A3;
   color: var(--community-ink);
   background: var(--community-paper);
 }
@@ -18,8 +18,8 @@ html[data-v2-theme="dark"] .community-v2,
 html[data-v2-theme="dim"] .community-v2 {
   --community-ink: #f1f5f9;
   --community-body: #b8c3d5;
-  --community-paper: #0b1120;
-  --community-surface: rgba(21, 32, 56, 0.78);
+  --community-paper: #0E1A16;
+  --community-surface: rgba(21, 46, 39, 0.78);
   --community-line: rgba(148, 163, 184, 0.24);
 }
 
@@ -48,8 +48,8 @@ html[data-v2-theme="dim"] .community-v2 {
   inset: 0;
   pointer-events: none;
   background:
-    linear-gradient(90deg, rgba(11, 17, 32, 0.97) 0%, rgba(11, 17, 32, 0.91) 34%, rgba(11, 17, 32, 0.52) 64%, rgba(11, 17, 32, 0.2) 100%),
-    linear-gradient(0deg, rgba(11, 17, 32, 0.94) 0%, transparent 42%);
+    linear-gradient(90deg, rgba(14, 26, 22, 0.97) 0%, rgba(14, 26, 22, 0.91) 34%, rgba(14, 26, 22, 0.52) 64%, rgba(14, 26, 22, 0.2) 100%),
+    linear-gradient(0deg, rgba(14, 26, 22, 0.94) 0%, transparent 42%);
 }
 
 .community-hero::after {
@@ -60,7 +60,7 @@ html[data-v2-theme="dim"] .community-v2 {
   right: 0;
   left: 0;
   height: 5px;
-  background: linear-gradient(90deg, var(--community-mint), var(--community-cyan), var(--community-amber), var(--community-violet), #f87171);
+  background: linear-gradient(90deg, var(--community-mint), var(--community-cyan), var(--community-amber), var(--community-violet), #E8957A);
 }
 
 .community-hero__layout {
@@ -155,13 +155,13 @@ html[data-v2-theme="dim"] .community-v2 {
 }
 
 .community-action--primary {
-  color: #071018;
+  color: #071412;
   border-color: var(--community-mint);
   background: var(--community-mint);
 }
 
 .community-action:hover {
-  color: #071018;
+  color: #071412;
   border-color: var(--community-cyan);
   background: var(--community-cyan);
   transform: translateY(-2px);
@@ -276,7 +276,7 @@ html[data-v2-theme="dim"] .community-v2 {
   inset: auto 0 0;
   padding: 22px 10px 9px;
   color: #f8fafc;
-  background: linear-gradient(0deg, rgba(2, 6, 23, 0.92), transparent);
+  background: linear-gradient(0deg, rgba(2, 19, 13, 0.92), transparent);
 }
 
 .community-hero__photo figcaption span,
@@ -355,13 +355,13 @@ html[data-v2-theme="dim"] .community-v2 {
 
 .community-filter button:hover {
   color: var(--community-ink);
-  background: rgba(34, 211, 238, 0.09);
+  background: rgba(124, 220, 195, 0.09);
 }
 
 .community-filter button[aria-pressed="true"] {
-  color: #071018;
+  color: #071412;
   background: var(--community-mint);
-  box-shadow: 0 8px 18px rgba(52, 211, 153, 0.18);
+  box-shadow: 0 8px 18px rgba(79, 191, 151, 0.18);
 }
 
 .community-filter__status {
@@ -492,7 +492,7 @@ html[data-v2-theme="dim"] .community-section--engagement .community-eyebrow {
   border-left: 3px solid var(--record-accent);
   border-radius: 8px;
   background: var(--community-surface);
-  box-shadow: 0 16px 36px -28px rgba(15, 23, 42, 0.35);
+  box-shadow: 0 16px 36px -28px rgba(15, 34, 29, 0.35);
   scroll-margin-top: 24px;
 }
 
@@ -578,7 +578,7 @@ html[data-v2-theme="dim"] .community-section--engagement .community-eyebrow {
 }
 
 .community-record summary:hover .community-record__toggle {
-  color: #071018;
+  color: #071412;
   border-color: var(--record-accent);
   background: var(--record-accent);
 }
@@ -711,7 +711,7 @@ html[data-v2-theme="dim"] .community-section--engagement .community-eyebrow {
   padding: 0 14px;
   border-radius: 999px;
   color: #fff;
-  background: rgba(12, 18, 25, .9);
+  background: rgba(12, 20, 19, .9);
   font-weight: 650;
 }
 
@@ -780,8 +780,8 @@ html[data-v2-theme="dim"] .community-section--engagement .community-eyebrow {
 
   .community-hero::before {
     background:
-      linear-gradient(90deg, rgba(11, 17, 32, 0.94), rgba(11, 17, 32, 0.62)),
-      linear-gradient(0deg, rgba(11, 17, 32, 0.96), transparent 64%);
+      linear-gradient(90deg, rgba(14, 26, 22, 0.94), rgba(14, 26, 22, 0.62)),
+      linear-gradient(0deg, rgba(14, 26, 22, 0.96), transparent 64%);
   }
 
   .community-breadcrumb {
@@ -808,9 +808,17 @@ html[data-v2-theme="dim"] .community-section--engagement .community-eyebrow {
   }
 
   .community-section__number {
+    position: relative;
+    top: 0;
+    grid-column: 1;
     grid-row: 1 / 5;
     height: auto;
     font-size: 6rem;
+  }
+
+  /* every text block in the right column; the numeral alone holds the left */
+  .community-section__header > *:not(.community-section__number) {
+    grid-column: 2;
   }
 
   .community-section__header h2,
@@ -957,7 +965,7 @@ html[data-v2-theme="dim"] .community-section--engagement .community-eyebrow {
     max-width: none;
     padding: 18px 7px 6px;
     white-space: normal;
-    background: linear-gradient(0deg, rgba(2, 6, 23, 0.86), transparent);
+    background: linear-gradient(0deg, rgba(2, 19, 13, 0.86), transparent);
     transform: none;
   }
 

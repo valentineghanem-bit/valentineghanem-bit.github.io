@@ -27,7 +27,7 @@ extra_js: ["portfolio-fx.js"]
   <section class="portfolio-hero"
            data-nav-marker="00"
            data-nav-label="Systems"
-           data-nav-colour="#FBBF24"
+           data-nav-colour="#F0B68D"
            aria-labelledby="portfolioHeroTitle">
     <img class="portfolio-hero__background"
          src="{{ '/assets/img/gallery/portraits/cocoa-clinic-locations-map.jpg' | relative_url }}"
@@ -64,30 +64,6 @@ extra_js: ["portfolio-fx.js"]
         </dl>
       </div>
 
-      <aside class="portfolio-hero__domains" aria-labelledby="portfolioDomainsTitle">
-        <header>
-          <p>Research domains</p>
-          <h2 id="portfolioDomainsTitle">Browse the portfolio by health question</h2>
-        </header>
-        <div>
-          <button type="button" data-portfolio-domain-jump="infectious-disease" style="--domain-accent:#F87171">
-            <span>01</span><strong>Infectious disease</strong><small>{{ infectious_count }} repositories</small><i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
-          </button>
-          <button type="button" data-portfolio-domain-jump="maternal-child" style="--domain-accent:#34D399">
-            <span>02</span><strong>Maternal &amp; child health</strong><small>{{ maternal_count }} repositories</small><i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
-          </button>
-          <button type="button" data-portfolio-domain-jump="health-systems" style="--domain-accent:#22D3EE">
-            <span>03</span><strong>Health systems &amp; equity</strong><small>{{ systems_count }} repositories</small><i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
-          </button>
-          <button type="button" data-portfolio-domain-jump="forecasting-ncd" style="--domain-accent:#FBBF24">
-            <span>04</span><strong>Forecasting &amp; NCDs</strong><small>{{ ncd_count }} repositories</small><i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
-          </button>
-          <button type="button" data-portfolio-domain-jump="evidence-synthesis" style="--domain-accent:#A78BFA">
-            <span>05</span><strong>Evidence synthesis</strong><small>{{ synthesis_count }} repositor{% if synthesis_count == 1 %}y{% else %}ies{% endif %}</small><i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
-          </button>
-        </div>
-        <p>Counts refer to public repositories, not publications.</p>
-      </aside>
     </div>
   </section>
 
@@ -95,7 +71,7 @@ extra_js: ["portfolio-fx.js"]
            class="portfolio-observatory"
            data-nav-marker="01"
            data-nav-label="Repositories"
-           data-nav-colour="#34D399"
+           data-nav-colour="#4FBF97"
            aria-labelledby="portfolioObservatoryTitle">
     <div class="portfolio-v3__inner">
       <header class="portfolio-v3__section-header">
@@ -204,7 +180,7 @@ extra_js: ["portfolio-fx.js"]
            class="portfolio-archive"
            data-nav-marker="02"
            data-nav-label="Archive"
-           data-nav-colour="#A78BFA"
+           data-nav-colour="#D9C9A3"
            aria-labelledby="portfolioArchiveTitle">
     <div class="portfolio-v3__inner">
       <header class="portfolio-v3__section-header portfolio-v3__section-header--dark">

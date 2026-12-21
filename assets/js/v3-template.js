@@ -276,7 +276,7 @@
       sectionMarkers.forEach(function (section) {
         if (section.getBoundingClientRect().top <= probe) active = section;
       });
-      var colour = active.dataset.navColour || '#22D3EE';
+      var colour = active.dataset.navColour || '#7CDCC3';
       toggle.style.setProperty('--section-colour', colour);
       if (sectionNumber) sectionNumber.textContent = active.dataset.navMarker || '00';
       if (sectionLabel) sectionLabel.textContent = active.dataset.navLabel || 'Section';
@@ -617,7 +617,7 @@
     var ctx = document.getElementById('radarChart');
     if (!ctx || typeof Chart === 'undefined') return;
     var radar = DATA.radar || { labels: [], values: [] };
-    var radarPointColors = ['#22D3EE', '#34D399', '#FBBF24', '#8B5CF6', '#EF4444', '#14B8A6', '#A78BFA'];
+    var radarPointColors = ['#7CDCC3', '#4FBF97', '#F0B68D', '#8F6E3B', '#B85D2B', '#0F7B64', '#D9C9A3'];
     var components = radar.components || radar.labels.map(function (label, index) {
       return { label: label, score: radar.values[index], domain: 'Expertise component', engine: 'HI-EI Component ' + String(index + 1).padStart(2, '0'), interpretation: label + ' emphasis within the professional matrix.', evidence: 'Evidence available in the portfolio record.', output: 'Applied output shown across the site.' };
     });
@@ -801,7 +801,7 @@
         marker: {
           size: 7,
           color: districts.map(function (_, index) { return index; }),
-          colorscale: [[0, '#34D399'], [0.33, '#22D3EE'], [0.66, '#8B5CF6'], [1, '#FBBF24']],
+          colorscale: [[0, '#4FBF97'], [0.33, '#7CDCC3'], [0.66, '#8F6E3B'], [1, '#F0B68D']],
           opacity: 0.82,
           line: { width: 0.8, color: '#FFFFFF' }
         },
@@ -952,7 +952,7 @@
         angle: Math.random() * Math.PI * 2,
         speed: Math.random() * 0.6 + 0.4,
         rotSpeed: (Math.random() - 0.5) * 0.02,
-        color: Math.random() > 0.4 ? '#34D399' : '#22D3EE'
+        color: Math.random() > 0.4 ? '#4FBF97' : '#7CDCC3'
       };
     });
 
@@ -1011,7 +1011,7 @@
           ctx.beginPath();
           ctx.arc(fx, fy, 4, 0, Math.PI * 2);
           ctx.fillStyle = 'rgba(239, 68, 68, 0.8)';
-          ctx.shadowColor = '#EF4444';
+          ctx.shadowColor = '#B85D2B';
           ctx.shadowBlur = 10;
           ctx.fill();
           ctx.shadowBlur = 0;
@@ -1080,8 +1080,8 @@
         chain.nodes.forEach(function (node, idx) {
           ctx.beginPath();
           ctx.arc(node.x, node.y, chain.radius, 0, Math.PI * 2);
-          ctx.fillStyle = idx % 2 === 0 ? '#FBBF24' : '#EF4444';
-          ctx.shadowColor = '#FBBF24';
+          ctx.fillStyle = idx % 2 === 0 ? '#F0B68D' : '#B85D2B';
+          ctx.shadowColor = '#F0B68D';
           ctx.shadowBlur = 6;
           ctx.fill();
           ctx.shadowBlur = 0;

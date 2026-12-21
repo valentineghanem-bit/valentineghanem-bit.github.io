@@ -1,6 +1,6 @@
 .video-watch {
   min-height: 100vh;
-  background: #0b1120;
+  background: #0E1A16;
   color: #f8fafc;
 }
 
@@ -65,7 +65,7 @@
   object-fit: cover;
   border: 1px solid #334155;
   border-radius: 8px;
-  background: #020617;
+  background: #02130D;
 }
 
 .video-watch__record {
@@ -92,7 +92,7 @@
 }
 
 .video-watch__facts dt {
-  color: #a78bfa;
+  color: #D9C9A3;
 }
 
 .video-watch__facts dd {
@@ -106,7 +106,7 @@
   align-items: center;
   gap: 8px;
   margin-top: 12px;
-  color: #22d3ee;
+  color: #7CDCC3;
   font-weight: 700;
 }
 
@@ -149,7 +149,7 @@
   overflow: hidden;
   border: 1px solid #334155;
   border-radius: 8px;
-  background: #020617;
+  background: #02130D;
 }
 .video-index__thumb img {
   width: 100%;
@@ -165,13 +165,13 @@
   width: 44px;
   height: 44px;
   border-radius: 50%;
-  color: #0b1120;
-  background: #22d3ee;
+  color: #0E1A16;
+  background: #7CDCC3;
 }
 .video-index__meta { color: #94a3b8; font-size: 0.8rem; }
 .video-index__title { color: #f8fafc; font-family: "Space Grotesk", sans-serif; font-weight: 700; line-height: 1.3; }
 .video-index__link:hover img { transform: scale(1.03); }
-.video-index__link:focus-visible { outline: 3px solid #22d3ee; outline-offset: 4px; border-radius: 8px; }
+.video-index__link:focus-visible { outline: 3px solid #7CDCC3; outline-offset: 4px; border-radius: 8px; }
 @media (prefers-reduced-motion: reduce) {
   .video-index__thumb img { transition: none; }
   .video-index__link:hover img { transform: none; }

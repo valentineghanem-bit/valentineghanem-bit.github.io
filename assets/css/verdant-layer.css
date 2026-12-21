@@ -1,0 +1,441 @@
+/* Verdant layer (Dec 2026)
+   Site-wide design layer adapted from the Verdant Meridian study. Loaded
+   after every page stylesheet so each section on every page picks up the
+   same system:
+   - porcelain / linen surfaces, ink-green dark slabs (palette literals were
+     recoloured in the page CSS; this file sets the shared tokens),
+   - heading emphasis in Newsreader italic instead of gradient text,
+   - emerald mono eyebrows with a leading rule,
+   - copper serif section numerals,
+   - pill buttons and hairline cards,
+   - Tailwind accent utilities narrowed to emerald / copper / sand.
+   Nothing here touches content, JSON-LD or meta tags. */
+
+:root {
+  --vl-bg: #FBFBF8;
+  --vl-linen: #F2EFE9;
+  --vl-card: #FFFFFF;
+  --vl-ink: #0E1A16;
+  --vl-ink-2: #3A4742;
+  --vl-ink-3: #5A6862;
+  --vl-emerald: #0B5D4B;
+  --vl-emerald-hi: #0F7B64;
+  --vl-emerald-soft: rgba(11, 93, 75, 0.08);
+  --vl-mint: #7CDCC3;
+  --vl-copper: #B85D2B;
+  --vl-copper-ink: #8F451C;
+  --vl-copper-light: #F0B68D;
+  --vl-sand: #D9C9A3;
+  --vl-line: rgba(14, 26, 22, 0.1);
+  --vl-line-hi: rgba(14, 26, 22, 0.22);
+  --vl-dark: #0E1A16;
+  --vl-dark-2: #14241F;
+  --vl-serif: "Newsreader", Georgia, serif;
+  --vl-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --vl-ease: cubic-bezier(0.16, 1, 0.3, 1);
+  /* emphasis colour for the current surface; dark slabs switch it below */
+  --vl-em: var(--vl-emerald);
+  --vl-kicker: var(--vl-emerald);
+
+  --bg-canvas: var(--vl-bg);
+  --border-color: var(--vl-line);
+  --card-bg: rgba(255, 255, 255, 0.92);
+  --accent-glow: rgba(11, 93, 75, 0.1);
+}
+
+html[data-v2-theme="bright"] {
+  --bg-canvas: #FFFFFF;
+  --border-color: var(--vl-line);
+}
+
+html[data-v2-theme="dark"] {
+  --bg-canvas: #09120F;
+  --card-bg: rgba(20, 36, 31, 0.86);
+  --border-color: rgba(124, 220, 195, 0.14);
+  --accent-glow: rgba(124, 220, 195, 0.12);
+  --vl-em: var(--vl-mint);
+  --vl-kicker: var(--vl-mint);
+  --vl-line: rgba(248, 250, 252, 0.12);
+  --vl-line-hi: rgba(248, 250, 252, 0.22);
+}
+
+html[data-v2-theme="dim"] {
+  --bg-canvas: #12201B;
+  --card-bg: rgba(26, 44, 38, 0.86);
+  --border-color: rgba(124, 220, 195, 0.14);
+  --accent-glow: rgba(124, 220, 195, 0.1);
+  --vl-em: var(--vl-mint);
+  --vl-kicker: var(--vl-mint);
+  --vl-line: rgba(248, 250, 252, 0.12);
+  --vl-line-hi: rgba(248, 250, 252, 0.22);
+}
+
+/* Dark slabs in every theme: mint emphasis, light kickers. */
+.v3-scope .bg-slate-900,
+.v3-scope .bg-slate-950,
+.v3-scope footer#contact,
+.v3-scope .home-expertise-section,
+.v3-scope .publications-hero,
+.v3-scope .skills-hero,
+.v3-scope .press-hero,
+.v3-scope .portfolio-hero,
+.v3-scope .about-profile-hero,
+.v3-scope .certificates-hero,
+.v3-scope .community-hero,
+.v3-scope .map9-hero,
+.v3-scope .gallery-morph,
+.v3-scope .map9-heading--dark,
+.v3-scope .gallery10-heading--dark,
+.v3-scope .video-watch {
+  --vl-em: var(--vl-mint);
+  --vl-kicker: var(--vl-mint);
+}
+
+/* ---- Surfaces ---------------------------------------------------------- */
+.v3-scope .bg-slate-900 { background-color: var(--vl-dark) !important; }
+.v3-scope .bg-slate-950 { background-color: #0A1411 !important; }
+.v3-scope .bg-slate-800\/60 { background-color: rgba(20, 36, 31, 0.6) !important; }
+.v3-scope .border-slate-700 { border-color: rgba(124, 220, 195, 0.16) !important; }
+
+.v3-scope .glass-card {
+  border-radius: 20px;
+  border-color: var(--border-color);
+  transition: border-color 0.22s var(--vl-ease), box-shadow 0.28s var(--vl-ease), transform 0.28s var(--vl-ease);
+}
+
+html:not([data-v2-theme="dark"]):not([data-v2-theme="dim"]) .v3-scope .glass-card {
+  box-shadow: 0 14px 40px rgba(14, 26, 22, 0.05);
+}
+
+.v3-scope a.glass-card:hover,
+.v3-scope .glass-card:focus-within {
+  border-color: var(--vl-em);
+}
+
+/* ---- Typography -------------------------------------------------------- */
+.v3-scope .font-heading,
+.v3-scope main h1,
+.v3-scope main h2,
+.v3-scope main h3 {
+  font-family: var(--vl-sans);
+}
+
+.v3-scope main h1 {
+  letter-spacing: -0.045em;
+}
+
+.v3-scope .font-heading.font-black,
+.v3-scope main h3.font-black {
+  font-weight: 800;
+  letter-spacing: -0.04em;
+}
+
+/* Heading emphasis: page-hero <h1> spans and Tailwind gradient text become
+   Verdant's serif italic, in one solid colour per surface. */
+.v3-scope .publications-hero h1 > span,
+.v3-scope .skills-hero h1 > span,
+.v3-scope .press-hero h1 > span,
+.v3-scope .portfolio-hero h1 > span,
+.v3-scope .certificates-hero h1 > span,
+.v3-scope .community-hero h1 > span,
+.v3-scope .map9-hero h1 > span,
+.v3-scope .gallery-morph h1 > span,
+.v3-scope .about-profile-hero h1 > span:last-child,
+.v3-scope .bg-clip-text.text-transparent {
+  background: none !important;
+  -webkit-background-clip: border-box !important;
+  background-clip: border-box !important;
+  -webkit-text-fill-color: currentColor !important;
+  color: var(--vl-em) !important;
+  font-family: var(--vl-serif) !important;
+  font-style: italic;
+  font-weight: 400 !important;
+  letter-spacing: -0.015em;
+  text-shadow: none !important;
+  filter: none !important;
+}
+
+/* Eyebrows and kickers: emerald mono with a short leading rule. */
+.v3-scope main [class*="__eyebrow"]:not([class*="side-nav"]),
+.v3-scope main [class*="__kicker"],
+.v3-scope main h2.text-xs.uppercase {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--vl-kicker) !important;
+  font-family: "Fira Code", ui-monospace, monospace;
+  letter-spacing: 0.16em;
+}
+
+.v3-scope main [class*="__eyebrow"]:not([class*="side-nav"])::before,
+.v3-scope main [class*="__kicker"]::before,
+.v3-scope main h2.text-xs.uppercase::before {
+  content: "";
+  flex: 0 0 18px;
+  width: 18px;
+  height: 1.5px;
+  background: currentColor;
+}
+
+/* Section numerals: copper serif italic instead of grey grotesk. */
+.v3-scope .section__ghost-wrap .section__ghost-num {
+  color: rgba(184, 93, 43, 0.16);
+  font-family: var(--vl-serif);
+  font-style: italic;
+  font-weight: 400;
+}
+
+html[data-v2-theme="dark"] .v3-scope .section__ghost-wrap .section__ghost-num,
+html[data-v2-theme="dim"] .v3-scope .section__ghost-wrap .section__ghost-num {
+  color: rgba(240, 182, 141, 0.14);
+}
+
+/* ---- Buttons ----------------------------------------------------------- */
+.v3-scope .magnetic-btn,
+.v3-scope main [class*="hero__actions"] a,
+.v3-scope main [class*="hero__actions"] button {
+  border-radius: 999px !important;
+}
+
+.v3-scope .bg-gradient-to-r.from-cyan-500,
+.v3-scope .bg-gradient-to-r.from-emerald-500 {
+  background: var(--vl-emerald) !important;
+  color: #FFFFFF !important;
+  box-shadow: 0 10px 26px rgba(11, 93, 75, 0.22);
+}
+
+.v3-scope .bg-gradient-to-r.from-cyan-500:hover,
+.v3-scope .bg-gradient-to-r.from-emerald-500:hover {
+  background: var(--vl-emerald-hi) !important;
+}
+
+/* ---- Tailwind accent utilities, narrowed to the Verdant family ---------- */
+html:not([data-v2-theme="dark"]):not([data-v2-theme="dim"]) .v3-scope :is(.text-cyan-500, .text-cyan-600) { color: var(--vl-emerald) !important; }
+html:not([data-v2-theme="dark"]):not([data-v2-theme="dim"]) .v3-scope :is(.text-emerald-500, .text-emerald-600) { color: var(--vl-emerald-hi) !important; }
+html:not([data-v2-theme="dark"]):not([data-v2-theme="dim"]) .v3-scope :is(.text-amber-500, .text-amber-600) { color: var(--vl-copper) !important; }
+html:not([data-v2-theme="dark"]):not([data-v2-theme="dim"]) .v3-scope :is(.text-violet-500, .text-violet-600) { color: #7A5C2E !important; }
+html:not([data-v2-theme="dark"]):not([data-v2-theme="dim"]) .v3-scope :is(.text-red-500, .text-red-600) { color: #A4471F !important; }
+
+html:is([data-v2-theme="dark"], [data-v2-theme="dim"]) .v3-scope :is(.text-cyan-400, .text-cyan-500, .dark\:text-cyan-400) { color: var(--vl-mint) !important; }
+html:is([data-v2-theme="dark"], [data-v2-theme="dim"]) .v3-scope :is(.text-emerald-400, .text-emerald-500, .dark\:text-emerald-400) { color: #4FBF97 !important; }
+html:is([data-v2-theme="dark"], [data-v2-theme="dim"]) .v3-scope :is(.text-amber-400, .text-amber-500, .dark\:text-amber-400) { color: var(--vl-copper-light) !important; }
+html:is([data-v2-theme="dark"], [data-v2-theme="dim"]) .v3-scope :is(.text-violet-400, .text-violet-500, .dark\:text-violet-400) { color: var(--vl-sand) !important; }
+html:is([data-v2-theme="dark"], [data-v2-theme="dim"]) .v3-scope :is(.text-red-400, .text-red-500, .dark\:text-red-400) { color: #E8957A !important; }
+
+/* Accent text sitting on a dark slab in the light themes. */
+html:not([data-v2-theme="dark"]):not([data-v2-theme="dim"]) .v3-scope :is(.bg-slate-900, .bg-slate-950, footer#contact, .home-expertise-section) :is(.text-cyan-400, .text-cyan-500, .text-cyan-600) { color: var(--vl-mint) !important; }
+html:not([data-v2-theme="dark"]):not([data-v2-theme="dim"]) .v3-scope :is(.bg-slate-900, .bg-slate-950, footer#contact, .home-expertise-section) :is(.text-emerald-400, .text-emerald-500, .text-emerald-600) { color: #4FBF97 !important; }
+html:not([data-v2-theme="dark"]):not([data-v2-theme="dim"]) .v3-scope :is(.bg-slate-900, .bg-slate-950, footer#contact, .home-expertise-section) :is(.text-amber-400, .text-amber-500, .text-amber-600) { color: var(--vl-copper-light) !important; }
+html:not([data-v2-theme="dark"]):not([data-v2-theme="dim"]) .v3-scope :is(.bg-slate-900, .bg-slate-950, footer#contact, .home-expertise-section) :is(.text-violet-400, .text-violet-500, .text-violet-600) { color: var(--vl-sand) !important; }
+
+/* Links inside body copy */
+.v3-scope main p a.text-cyan-500 {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .v3-scope .glass-card { transition: none; }
+}
+
+/* ---- Portrait heroes (Dec 2026) ----------------------------------------
+   Each page hero carries its own portrait. Pages whose hero already worked
+   (Publications, Portfolio, Press, Gallery, About, Skills) are unchanged;
+   these rules place the new portraits on Community, Certificates and Atlas
+   in the right-hand field, faded into the ink slab the Verdant way. */
+
+/* Community: portrait in the right field, collage photos stay on top. */
+.v3-scope .community-hero__photo--primary {
+  inset: 0 0 0 auto;
+  width: 64%;
+  -webkit-mask-image: linear-gradient(90deg, transparent 0%, #000 34%);
+  mask-image: linear-gradient(90deg, transparent 0%, #000 34%);
+}
+.v3-scope .community-hero__photo--primary img {
+  object-position: 30% 30%;
+  filter: saturate(0.96) contrast(1.03);
+}
+.v3-scope .community-hero::before {
+  background:
+    linear-gradient(90deg, rgba(14, 26, 22, 0.98) 0%, rgba(14, 26, 22, 0.94) 34%, rgba(14, 26, 22, 0.36) 60%, rgba(14, 26, 22, 0.06) 100%),
+    linear-gradient(0deg, rgba(14, 26, 22, 0.94) 0%, transparent 38%);
+}
+
+/* Certificates: graduation portrait in the right field. */
+.v3-scope .certificates-hero__portrait {
+  position: absolute;
+  z-index: 0;
+  inset: 0 0 0 auto;
+  width: 54%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 50% 18%;
+  -webkit-mask-image: linear-gradient(90deg, transparent 0%, #000 36%);
+  mask-image: linear-gradient(90deg, transparent 0%, #000 36%);
+}
+.v3-scope .certificates-hero::before {
+  background:
+    linear-gradient(90deg, rgba(14, 26, 22, 0.99) 0%, rgba(14, 26, 22, 0.96) 38%, rgba(14, 26, 22, 0.3) 62%, rgba(14, 26, 22, 0.04) 100%),
+    linear-gradient(0deg, rgba(14, 26, 22, 0.96) 0%, transparent 34%);
+}
+
+/* Atlas: portrait framing on the square street photograph. */
+.v3-scope .map9-hero__image {
+  width: 56%;
+  object-position: 50% 26%;
+  -webkit-mask-image: linear-gradient(90deg, transparent 0%, #000 30%);
+  mask-image: linear-gradient(90deg, transparent 0%, #000 30%);
+}
+.v3-scope .map9-hero__veil {
+  background:
+    linear-gradient(90deg, #0A1411 0%, rgba(14, 26, 22, 0.96) 34%, rgba(14, 26, 22, 0.5) 58%, rgba(14, 26, 22, 0.08) 86%, rgba(14, 26, 22, 0.16) 100%),
+    linear-gradient(0deg, rgba(14, 26, 22, 0.8), transparent 44%);
+}
+
+@media (max-width: 900px) {
+  /* stacked: portrait as a top band, copy below on solid ink */
+  .v3-scope .community-hero__photo--primary {
+    inset: 0 0 auto 0;
+    width: 100%;
+    height: 420px;
+    -webkit-mask-image: linear-gradient(180deg, #000 62%, transparent 100%);
+    mask-image: linear-gradient(180deg, #000 62%, transparent 100%);
+  }
+  .v3-scope .community-hero::before {
+    background: linear-gradient(0deg, rgba(14, 26, 22, 1) 0%, rgba(14, 26, 22, 0.97) 48%, rgba(14, 26, 22, 0.2) 70%, rgba(14, 26, 22, 0) 100%);
+  }
+  .v3-scope .certificates-hero__portrait {
+    inset: 0 0 auto 0;
+    width: 100%;
+    height: 440px;
+    object-position: 50% 14%;
+    -webkit-mask-image: linear-gradient(180deg, #000 62%, transparent 100%);
+    mask-image: linear-gradient(180deg, #000 62%, transparent 100%);
+  }
+  .v3-scope .certificates-hero::before {
+    background: linear-gradient(0deg, rgba(14, 26, 22, 1) 0%, rgba(14, 26, 22, 0.97) 46%, rgba(14, 26, 22, 0.1) 72%, transparent 100%);
+  }
+  .v3-scope .map9-hero__image {
+    inset: 0 0 auto 0;
+    width: 100%;
+    height: 400px;
+    object-position: 50% 16%;
+    -webkit-mask-image: linear-gradient(180deg, #000 60%, transparent 100%);
+    mask-image: linear-gradient(180deg, #000 60%, transparent 100%);
+  }
+  .v3-scope .map9-hero__veil {
+    background: linear-gradient(0deg, #0A1411 0%, rgba(14, 26, 22, 0.97) 52%, rgba(14, 26, 22, 0.15) 76%, rgba(14, 26, 22, 0.05) 100%);
+  }
+  .v3-scope .map9-hero { align-items: flex-start; }
+  .v3-scope .map9-hero__content { padding-top: 330px !important; }
+  .v3-scope .community-hero__copy { padding-top: 300px; }
+}
+
+/* Videos index: portrait hero beside the heading. */
+.v3-scope .video-watch__hero {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(260px, 0.62fr);
+  align-items: end;
+  gap: 48px;
+  margin-bottom: 48px;
+}
+.v3-scope .video-watch__hero .video-watch__header { grid-column: 1; grid-row: 1; margin-bottom: 0; padding-bottom: 24px; }
+.v3-scope .video-watch__portrait {
+  grid-column: 2;
+  grid-row: 1;
+  margin: 0;
+  aspect-ratio: 4 / 5;
+  overflow: hidden;
+  border-radius: 20px;
+  border: 1px solid rgba(124, 220, 195, 0.16);
+}
+.v3-scope .video-watch__portrait img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+  object-position: 50% 14%;
+}
+.v3-scope .video-watch__header h1 {
+  font-family: var(--vl-sans);
+  font-weight: 800;
+  letter-spacing: -0.045em;
+}
+
+/* Hero breadcrumbs clear the fixed side rail on wide screens. */
+@media (min-width: 1024px) {
+  .v3-scope .community-breadcrumb,
+  .v3-scope .press-breadcrumb { padding-left: 40px; }
+}
+
+@media (max-width: 900px) {
+  .v3-scope .video-watch__hero { grid-template-columns: 1fr; gap: 24px; }
+  .v3-scope .video-watch__portrait { grid-column: 1; grid-row: 1; aspect-ratio: 4 / 3.4; }
+  .v3-scope .video-watch__hero .video-watch__header { grid-row: 2; padding-bottom: 0; }
+}
+
+/* ---- QA contrast fixes (Dec 2026) -------------------------------------- */
+html:is([data-v2-theme="dark"], [data-v2-theme="dim"]) .v3-scope .publications-section__header > p { color: var(--vl-mint) !important; }
+/* these sit on light surfaces in every theme */
+.v3-scope .skills-matrix-v4__table button strong,
+.v3-scope .about-v3__section-header > p,
+.v3-scope .certificates-section-kicker { color: var(--vl-emerald) !important; }
+
+html:not([data-v2-theme="dark"]):not([data-v2-theme="dim"]) .v3-scope .about-v3__section-header > p,
+html:not([data-v2-theme="dark"]):not([data-v2-theme="dim"]) .v3-scope .certificates-section-kicker,
+html:not([data-v2-theme="dark"]):not([data-v2-theme="dim"]) .v3-scope .home-section-heading h2,
+html:not([data-v2-theme="dark"]):not([data-v2-theme="dim"]) .v3-scope .home-section-link,
+html:not([data-v2-theme="dark"]):not([data-v2-theme="dim"]) .v3-scope .academic-provenance > a { color: var(--vl-emerald) !important; }
+
+html:is([data-v2-theme="dark"], [data-v2-theme="dim"]) .v3-scope .home-section-link,
+html:is([data-v2-theme="dark"], [data-v2-theme="dim"]) .v3-scope .academic-provenance > a,
+html:not(#vl) .v3-scope :is(.home-portfolio-section, .bg-slate-900, .bg-slate-950) .home-section-link { color: var(--vl-mint) !important; }
+
+.v3-scope .academic-record-list button[aria-selected="true"] b,
+.v3-scope .academic-record-list button.is-active b { color: #CBD5E1 !important; }
+
+/* Atlas inspector on dark surfaces */
+html:is([data-v2-theme="dark"], [data-v2-theme="dim"]) .v3-scope .map9-explorer .district-inspector:is(.is-middle, .is-coldspot) {
+  --district-ink: #F8FAFC;
+  --district-muted: #94A3B8;
+}
+
+.v3-scope .district-metric-control button.is-active { color: #FFFFFF !important; }
+.v3-scope .district-map-kicker { color: var(--vl-kicker) !important; }
+.v3-scope .geo-zoom__btn:hover { color: var(--vl-ink) !important; }
+
+/* small slate-500 text on ink slabs */
+.v3-scope footer#contact .text-slate-500,
+.v3-scope .portfolio-v3__breadcrumb,
+.v3-scope .skills-registry__status,
+.v3-scope .map9-ranking__label,
+.v3-scope .geo-timeline__year { color: #94A3B8 !important; }
+.v3-scope .video-watch__header h1 > span {
+  color: var(--vl-mint);
+  font-family: var(--vl-serif);
+  font-style: italic;
+  font-weight: 400;
+  letter-spacing: -0.015em;
+}
+
+/* ---- Final QA round (Dec 2026) ----------------------------------------- */
+/* about/skills: these sit on the dark canvas in dark themes */
+html:is([data-v2-theme="dark"], [data-v2-theme="dim"]) .v3-scope .skills-matrix-v4__table button strong,
+html:is([data-v2-theme="dark"], [data-v2-theme="dim"]) .v3-scope .about-v3__section-header > p { color: var(--vl-mint) !important; }
+
+/* evidence-card kicker: the card stays white except the dark Atlas states */
+.v3-scope .district-map-kicker { color: var(--vl-emerald) !important; }
+html:is([data-v2-theme="dark"], [data-v2-theme="dim"]) .v3-scope .map9-explorer .district-inspector:is(.is-middle, .is-coldspot) .district-map-kicker { color: var(--vl-mint) !important; }
+html:is([data-v2-theme="dark"], [data-v2-theme="dim"]) .v3-scope .map9-explorer .district-inspector:is(.is-middle, .is-coldspot) :is(#districtCopySummary, .district-inspector-tabs button:not(.is-active):not([aria-selected="true"])) { color: #CBD5E1 !important; }
+
+/* gallery sections keep a light surface in every theme */
+.v3-scope .gallery10-heading:not(.gallery10-heading--dark) .gallery10-heading__kicker,
+html:not(#vl) .v3-scope .gallery10-rights .gallery10-rights__eyebrow { color: var(--vl-emerald) !important; }
+
+/* community record accents: colour the marks, keep the text readable */
+.v3-scope .community-record__year { color: var(--community-ink, var(--vl-ink)) !important; }
+.v3-scope .community-record__category { color: var(--vl-emerald) !important; }
+html:is([data-v2-theme="dark"], [data-v2-theme="dim"]) .v3-scope .community-record__category { color: var(--vl-mint) !important; }
+
+html:is([data-v2-theme="dark"], [data-v2-theme="dim"]) .v3-scope :is(.publications-search label, .publications-controls__status) { color: #94A3B8 !important; }

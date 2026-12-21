@@ -23,21 +23,21 @@
 
   var domainMeta = {
     "Public Health": {
-      accent: "#34D399",
+      accent: "#4FBF97",
       title: "Public-health",
       summary: "Laboratory-informed surveillance, community screening and interpretation of diagnostic evidence for population-health reporting.",
       route: "/community/",
       routeLabel: "View field-practice evidence"
     },
     "Data Science": {
-      accent: "#A78BFA",
+      accent: "#D9C9A3",
       title: "Data-science",
       summary: "Reproducible analysis, epidemiological modelling, spatial methods and interactive systems for research and public-health interpretation.",
       route: "/portfolio/",
       routeLabel: "Inspect models and analytical systems"
     },
     "Biomedical Science": {
-      accent: "#F87171",
+      accent: "#E8957A",
       title: "Biomedical-science",
       summary: "Cross-disciplinary diagnostic practice spanning clinical chemistry, haematology, immunoassay, microscopy, bacteriology, molecular diagnostics, histopathology and laboratory quality systems.",
       route: "/about/#career-record",

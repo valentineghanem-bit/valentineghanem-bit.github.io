@@ -13,7 +13,7 @@ extra_js: ["press-fx.js"]
 {%- assign press_types = site.data.press | map: "type_key" | uniq -%}
 
 <main class="press-v2" data-press-root>
-  <section class="press-hero" data-nav-marker="00" data-nav-label="Press" data-nav-colour="#FBBF24" aria-labelledby="press-title">
+  <section class="press-hero" data-nav-marker="00" data-nav-label="Press" data-nav-colour="#F0B68D" aria-labelledby="press-title">
     <img
       class="press-hero__image"
       src="{{ '/assets/img/press/valentine-ghanem-wikimedia-profile.jpg' | relative_url }}"
@@ -58,7 +58,7 @@ extra_js: ["press-fx.js"]
     </div>
   </section>
 
-  <section id="coverage-register" class="press-register" data-nav-marker="01" data-nav-label="Archive" data-nav-colour="#34D399" aria-labelledby="coverage-title">
+  <section id="coverage-register" class="press-register" data-nav-marker="01" data-nav-label="Archive" data-nav-colour="#4FBF97" aria-labelledby="coverage-title">
     <div class="press-shell">
       <header class="press-section-heading">
         <span class="press-section-heading__number" aria-hidden="true">01</span>
