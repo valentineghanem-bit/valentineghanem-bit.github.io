@@ -42,6 +42,24 @@ module GitLastModified
     paths
   end
 
+  # { "/assets/files/x.pdf" => "YYYY-MM-DD" } for document-sitemap.xml.
+  def self.file_dates(site_source)
+    out, _err, status = Open3.capture3(
+      "git", "log", "--format=@%cs", "--name-only", "--", "assets/files",
+      chdir: site_source
+    )
+    return {} unless status.success?
+
+    date = nil
+    out.each_line(chomp: true).with_object({}) do |line, dates|
+      if line.start_with?("@")
+        date = line[1..]
+      elsif !line.empty?
+        dates["/#{line}"] ||= date
+      end
+    end
+  end
+
   def self.reset
     @cache = {}
   end
@@ -49,6 +67,7 @@ end
 
 Jekyll::Hooks.register :site, :pre_render do |site|
   GitLastModified.reset
+  site.data["file_last_modified"] = GitLastModified.file_dates(site.source)
   site.pages.each do |page|
     next if page.data.key?("last_modified_at")
     next unless page.html? || page.output_ext == ".html"

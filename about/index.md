@@ -92,6 +92,26 @@ extra_js: ["about-fx.js"]
     </div>
   </section>
 
+  <section id="portraits" class="about-v3__section about-portraits" aria-labelledby="portraitsTitle">
+    <div class="about-v3__inner">
+      <header class="about-v3__section-header reveal">
+        <p>Official photographs</p>
+        <h2 id="portraitsTitle">Portraits of Valentine Golden Ghanem</h2>
+        <span>Valentine Ghanem and Valentine Golden Ghanem are the same person. Each photograph links to its own page in the gallery.</span>
+      </header>
+      <ul class="about-portraits__grid reveal">
+        {%- for img in site.data.images -%}{%- if img.about_caption %}
+        <li>
+          <a href="{{ '/gallery/photos/' | append: img.gallery_slug | append: '/' | relative_url }}">
+            <img src="{{ img.content_url | relative_url }}" alt="Valentine Golden Ghanem: {{ img.about_caption | escape }}" width="{{ img.width }}" height="{{ img.height }}" loading="lazy" decoding="async">
+            <span>{{ img.about_caption }}</span>
+          </a>
+        </li>
+        {%- endif -%}{%- endfor %}
+      </ul>
+    </div>
+  </section>
+
   <section id="professional-remit" class="about-v3__section about-identity" aria-labelledby="aboutRemitTitle" data-nav-marker="01" data-nav-label="Identity" data-nav-colour="#4FBF97">
     <div class="about-v3__inner">
       <header class="about-identity__header reveal">

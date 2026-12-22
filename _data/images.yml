@@ -7,6 +7,8 @@
 - id_url: "https://www.valentineghanem.com/assets/img/knowledge-panel/press/valentine-golden-ghanem-navy-suit-portrait.jpg#image"
   page_url: "https://commons.wikimedia.org/wiki/File:Valentine_Golden_Ghanem_Ghanaian_medical_scientist_public_health_researcher_and_epidemiologist_Official_Portrait_Navy_Suit.jpg"
   content_url: "/assets/img/knowledge-panel/press/valentine-golden-ghanem-navy-suit-portrait.jpg"
+  about_caption: "Official portrait, navy double-breasted suit"
+  gallery_slug: "studio-portrait-navy-double-breasted-suit-patterned"
   name: "Official portrait of Valentine Golden Ghanem"
   caption: "Valentine Golden Ghanem, Principal Biomedical Scientist, Epidemiologist and Public Health Researcher."
   width: 1200
@@ -17,6 +19,8 @@
 - id_url: "https://www.valentineghanem.com/assets/img/knowledge-panel/valentine-golden-ghanem-official-portrait.jpg#image"
   page_url: "https://commons.wikimedia.org/wiki/File:Valentine_Golden_Ghanem_Ghanaian_medical_scientist_public_health_researcher_and_epidemiologist_Official_Portrait4.jpg"
   content_url: "/assets/img/knowledge-panel/valentine-golden-ghanem-official-portrait.jpg"
+  about_caption: "Seated portrait, Ghana COCOBOD 70th Anniversary shirt"
+  gallery_slug: "seated-portrait-ghana-cocobod-70th-anniversary-patterned"
   name: "Official portrait of Valentine Golden Ghanem"
   caption: "Official professional portrait of Valentine Golden Ghanem."
   width: 1200
@@ -49,6 +53,8 @@
 - id_url: "https://www.valentineghanem.com/assets/img/knowledge-panel/commons/valentine-golden-ghanem-conference-participant.jpg#image"
   page_url: "https://commons.wikimedia.org/wiki/File:Valentine_Golden_Ghanem_Ghanaian_medical_scientist_public_health_researcher_and_epidemiologist_Conference_Participant.jpg"
   content_url: "/assets/img/knowledge-panel/commons/valentine-golden-ghanem-conference-participant.jpg"
+  about_caption: "GAMLS congress, Bolgatanga, 2021"
+  gallery_slug: "registered-participant-gamls-congress-2021"
   name: "Valentine Golden Ghanem conference photograph"
   caption: "Valentine Golden Ghanem participating in a professional conference."
   width: 1200
@@ -65,6 +71,8 @@
 - id_url: "https://www.valentineghanem.com/assets/img/knowledge-panel/commons/valentine-golden-ghanem-lab-portrait.jpg#image"
   page_url: "https://commons.wikimedia.org/wiki/File:Valentine_Golden_Ghanem_Ghanaian_medical_scientist_public_health_researcher_and_epidemiologist_Lab_Portrait.jpg"
   content_url: "/assets/img/knowledge-panel/commons/valentine-golden-ghanem-lab-portrait.jpg"
+  about_caption: "At the laboratory workstation"
+  gallery_slug: "white-lab-coat-laboratory-workstation-microscope-monitor"
   name: "Valentine Golden Ghanem laboratory portrait"
   caption: "Laboratory portrait of Valentine Golden Ghanem."
   width: 1200
@@ -73,6 +81,8 @@
 - id_url: "https://www.valentineghanem.com/assets/img/knowledge-panel/commons/valentine-golden-ghanem-studio-portrait.jpg#image"
   page_url: "https://commons.wikimedia.org/wiki/File:Valentine_Golden_Ghanem_Ghanaian_medical_scientist_public_health_researcher_and_epidemiologist_Studio.jpg"
   content_url: "/assets/img/knowledge-panel/commons/valentine-golden-ghanem-studio-portrait.jpg"
+  about_caption: "Studio portrait, red patterned shirt"
+  gallery_slug: "studio-portrait-seated-red-patterned-shirt"
   name: "Valentine Golden Ghanem studio portrait"
   caption: "Studio portrait of Valentine Golden Ghanem."
   width: 1200
@@ -81,6 +91,8 @@
 - id_url: "https://www.valentineghanem.com/assets/img/knowledge-panel/commons/valentine-golden-ghanem-workstation.jpg#image"
   page_url: "https://commons.wikimedia.org/wiki/File:Valentine_Golden_Ghanem_Ghanaian_medical_scientist_public_health_researcher_and_epidemiologist.jpg"
   content_url: "/assets/img/knowledge-panel/commons/valentine-golden-ghanem-workstation.jpg"
+  about_caption: "In the laboratory, Cocoa Clinic"
+  gallery_slug: "smiling-cocoa-clinic-lab-coat-writing-laboratory"
   name: "Valentine Golden Ghanem at his professional workstation"
   caption: "Valentine Golden Ghanem, Ghanaian Epidemiologist and Medical Laboratory Scientist, at his workstation."
   width: 1280

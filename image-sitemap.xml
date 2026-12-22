@@ -20,11 +20,13 @@ permalink: /image-sitemap.xml
   </url>
   <url>
     <loc>{{ '/about/' | absolute_url | xml_escape }}</loc>
+    {%- for img in site.data.images -%}{%- if img.about_caption %}
     <image:image>
-      <image:loc>{{ representative.content_url | absolute_url | replace: " ", "%20" | xml_escape }}</image:loc>
-      <image:title>{{ representative.name | xml_escape }}</image:title>
-      <image:caption>{{ representative.caption | xml_escape }}</image:caption>
+      <image:loc>{{ img.content_url | absolute_url | xml_escape }}</image:loc>
+      <image:title>{{ img.name | xml_escape }}</image:title>
+      <image:caption>{{ img.caption | xml_escape }}</image:caption>
     </image:image>
+    {%- endif -%}{%- endfor %}
     <image:image>
       <image:loc>{{ '/assets/img/hero/about-cocobod-70-portrait-1086.webp' | absolute_url | xml_escape }}</image:loc>
       <image:title>Valentine Golden Ghanem</image:title>

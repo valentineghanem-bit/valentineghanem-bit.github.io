@@ -9,7 +9,7 @@ permalink: /document-sitemap.xml
       {%- if record.certificate_url %}
   <url>
     <loc>{{ record.certificate_url | absolute_url | replace: " ", "%20" | xml_escape }}</loc>
-    <lastmod>2026-08-02</lastmod>
+    <lastmod>{{ site.data.file_last_modified[record.certificate_url] | default: '2026-08-02' }}</lastmod>
   </url>
       {%- endif -%}
     {%- endfor -%}
@@ -18,7 +18,7 @@ permalink: /document-sitemap.xml
     {%- if role.certificate_url %}
   <url>
     <loc>{{ role.certificate_url | absolute_url | replace: " ", "%20" | xml_escape }}</loc>
-    <lastmod>2026-08-02</lastmod>
+    <lastmod>{{ site.data.file_last_modified[role.certificate_url] | default: '2026-08-02' }}</lastmod>
   </url>
     {%- endif -%}
   {%- endfor -%}
@@ -27,13 +27,13 @@ permalink: /document-sitemap.xml
       {%- if link.url contains '.pdf' %}
   <url>
     <loc>{{ link.url | absolute_url | replace: " ", "%20" | xml_escape }}</loc>
-    <lastmod>2026-08-02</lastmod>
+    <lastmod>{{ site.data.file_last_modified[link.url] | default: '2026-08-02' }}</lastmod>
   </url>
       {%- endif -%}
     {%- endfor -%}
   {%- endfor -%}
   <url>
     <loc>{{ site.data.profile.cv_download_url | absolute_url | replace: " ", "%20" | xml_escape }}</loc>
-    <lastmod>2026-08-02</lastmod>
+    <lastmod>{{ site.data.file_last_modified[site.data.profile.cv_download_url] | default: '2026-08-02' }}</lastmod>
   </url>
 </urlset>

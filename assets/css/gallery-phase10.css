@@ -999,6 +999,7 @@ body.fan-lightbox-open {
   height: 56px;
   flex: none;
   object-fit: cover;
+  object-position: 50% 12%;
   border-radius: 6px;
 }
 .v3-scope .gallery10-index__list small {
