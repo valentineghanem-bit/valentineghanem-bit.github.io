@@ -153,6 +153,11 @@ memberships:
     abbreviation: "GAMLS"
     country: "Ghana"
     reg_no: "AS 1206"
+  - name: "EFLM Academy, European Federation of Clinical Chemistry and Laboratory Medicine"
+    role: "Member"
+    abbreviation: "EFLM Academy"
+    country: "Europe"
+    note: "Registered through ACSLM (Ireland); membership runs 1 January to 31 December 2027"
 licensure:
   - credential: "Medical Scientist"
     jurisdiction: "Ghana"

@@ -292,7 +292,7 @@ extra_js: ["about-fx.js"]
                   </div>
                   <h4>{% if membership.role %}{{ membership.role }}, {% endif %}{{ membership.name }}</h4>
                   {% if membership.note %}<strong>{{ membership.note }}</strong>{% endif %}
-                  <code>{{ membership.reg_no }}</code>
+                  {% if membership.reg_no %}<code>{{ membership.reg_no }}</code>{% endif %}
                 </article>
                 {% endfor %}
               </div>
