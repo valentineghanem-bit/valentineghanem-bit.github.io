@@ -38,7 +38,7 @@ description: >
   University; the degree is in progress. He received the Unicaf Africa Prize for
   Academic Excellence. He also received The Industry of the Future Award at the
   University of East London's 2026 Alumni Achievement Awards. He is a Fellow of the Royal Society for
-  Public Health and is registered as a medical scientist
+  Public Health and is registered as a medical laboratory scientist
   in Ghana and Ireland and as an Epidemiologist A with the Vereniging voor
   Epidemiologie in the Netherlands.
 disambiguating_description: >
@@ -58,7 +58,7 @@ homepage_bio: >
   the University of East London's 2026 Alumni Achievement Awards. He is a Fellow of the
   Royal Society
   for Public Health and is registered as a
-  medical scientist in Ghana and Ireland and as an Epidemiologist A in the Netherlands.
+  medical laboratory scientist in Ghana and Ireland and as an Epidemiologist A in the Netherlands.
 profile_date_modified: "2026-12-08T00:00:00Z"
 about_hero_description: >
   A Ghanaian Epidemiologist and Medical Laboratory Scientist,
@@ -159,7 +159,7 @@ memberships:
     country: "Europe"
     note: "Registered through ACSLM (Ireland); membership runs 1 January to 31 December 2027"
 licensure:
-  - credential: "Medical Scientist"
+  - credential: "Medical Laboratory Scientist"
     jurisdiction: "Ghana"
     body: "Allied Health Professions Council"
     abbreviation: "AHPC"

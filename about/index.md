@@ -207,14 +207,14 @@ extra_js: ["about-fx.js"]
           <h3>Professional standing and current credential status</h3>
           <p>Each record names the responsible organisation, jurisdiction and reference number. Pending credentials remain clearly separated from completed registration.</p>
           <div class="about-verification__summary" aria-label="Professional verification summary">
-            <span><strong>{{ site.data.profile.licensure | size }}</strong> medical-scientist registrations</span>
+            <span><strong>{{ site.data.profile.licensure | size }}</strong> medical laboratory scientist registrations</span>
             <span><strong>{{ site.data.profile.professional_registrations | size }}</strong> professional registrations</span>
             <span><strong>{{ site.data.profile.memberships | size }}</strong> memberships</span>
             {% if site.data.profile.certifications_in_progress.size > 0 %}<span><strong>{{ site.data.profile.certifications_in_progress | size }}</strong> in progress</span>{% endif %}
           </div>
           <div class="about-home-panel__controls" role="group" aria-label="Filter professional verification records">
             <button type="button" class="is-active" data-verify-filter="all" aria-pressed="true">All evidence</button>
-            <button type="button" data-verify-filter="licensure" aria-pressed="false">Medical-scientist licences</button>
+            <button type="button" data-verify-filter="licensure" aria-pressed="false">Medical laboratory scientist licences</button>
             <button type="button" data-verify-filter="professional-registration" aria-pressed="false">Professional registrations</button>
             <button type="button" data-verify-filter="membership" aria-pressed="false">Memberships</button>
             {% if site.data.profile.certifications_in_progress.size > 0 %}<button type="button" data-verify-filter="pending" aria-pressed="false">In progress</button>{% endif %}
@@ -232,7 +232,7 @@ extra_js: ["about-fx.js"]
             <section class="about-verification__group about-verification__group--licensure" data-verify-group="licensure" aria-labelledby="licensureHeading">
               <header>
                 <p>Licensure</p>
-                <h3 id="licensureHeading">Medical scientist registrations</h3>
+                <h3 id="licensureHeading">Medical laboratory scientist registrations</h3>
                 <span>Active professional registration in Ghana and Ireland.</span>
               </header>
               <div>
@@ -252,7 +252,7 @@ extra_js: ["about-fx.js"]
               <header>
                 <p>Professional registration</p>
                 <h3 id="professionalRegistrationHeading">Epidemiologist A registration</h3>
-                <span>Professional epidemiology registration; separate from medical-scientist licensure.</span>
+                <span>Professional epidemiology registration; separate from medical laboratory scientist licensure.</span>
               </header>
               <div>
                 {% for registration in site.data.profile.professional_registrations %}
