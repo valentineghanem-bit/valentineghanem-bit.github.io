@@ -170,7 +170,7 @@ real _data/*.yml files, not the reference template's fabricated arrays. {%- endc
         <span class="home-hero__name-family">{{ hero_p.additional_name }} {{ hero_p.family_name }}</span>
       </h1>
 
-      <p class="home-hero__role">Principal Biomedical Scientist, Epidemiologist and Public Health Researcher</p>
+      <p class="home-hero__role">Ghanaian Epidemiologist and Medical Laboratory Scientist</p>
 
       <ul class="home-hero__registrations" aria-label="Professional registrations and fellowship">
         <li>{{ hero_p.licensure[1].abbreviation }} ({{ hero_p.licensure[1].jurisdiction }}) {{ hero_p.licensure[1].reg_no }}</li>

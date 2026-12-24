@@ -49,7 +49,7 @@ extra_js: ["vendor/echarts.min.js", "home-district-engine.js", "field-map.js", "
     <div class="map9-hero__caption">
       <span>Spatial epidemiology</span>
       <strong>Valentine Golden Ghanem</strong>
-      <small>Epidemiologist / Ghana</small>
+      <small>Ghanaian Epidemiologist and Medical Laboratory Scientist</small>
     </div>
   </section>
 

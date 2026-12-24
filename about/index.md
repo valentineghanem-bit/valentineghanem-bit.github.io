@@ -24,7 +24,7 @@ extra_js: ["about-fx.js"]
         <p class="about-v3__breadcrumb"><a href="{{ '/' | relative_url }}">Home</a><span>/</span>About</p>
         <p class="about-v3__eyebrow">Medical science <b>&bull;</b> Epidemiology <b>&bull;</b> Public health</p>
         <h1 id="aboutTitle"><span>Valentine</span> <span>Golden Ghanem</span></h1>
-        <p class="about-profile-hero__role">{{ site.data.profile.job_titles | join: " / " }}</p>
+        <p class="about-profile-hero__role">Ghanaian Epidemiologist and Medical Laboratory Scientist</p>
         <p class="about-profile-hero__aka">Also known as Valentine Ghanem; published as Valentine G. Ghanem (Ghanem VG).</p>
         <p class="about-profile-hero__summary">{{ site.data.profile.about_hero_description | strip_newlines }}</p>
         <div class="about-profile-hero__actions" aria-label="About page actions">
@@ -32,7 +32,7 @@ extra_js: ["about-fx.js"]
           <a href="#professional-verification"><i class="fa-solid fa-shield-halved" aria-hidden="true"></i> View verified credentials</a>
         </div>
         <div class="about-profile-hero__status" aria-label="Current professional scope">
-          <span><i class="fa-solid fa-flask-vial" aria-hidden="true"></i> Principal Biomedical Scientist</span>
+          <span><i class="fa-solid fa-flask-vial" aria-hidden="true"></i> Ghanaian Epidemiologist and Medical Laboratory Scientist</span>
           <span><i class="fa-solid fa-earth-africa" aria-hidden="true"></i> Accra, Ghana</span>
           <span><i class="fa-solid fa-id-card-clip" aria-hidden="true"></i> Ghana, Ireland and Netherlands</span>
         </div>
@@ -52,7 +52,7 @@ extra_js: ["about-fx.js"]
                onerror="this.closest('figure').style.display='none'">
         </div>
         <figcaption>
-          <span>Valentine Golden Ghanem, Principal Biomedical Scientist, Epidemiologist and Public Health Researcher</span>
+          <span>Valentine Golden Ghanem, Ghanaian Epidemiologist and Medical Laboratory Scientist</span>
           <b>Cocoa Clinic, Ghana COCOBOD</b>
         </figcaption>
       </figure>
